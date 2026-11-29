@@ -1,18 +1,70 @@
 {
- "updated": "2026-11-28T08:33:17Z",
+ "updated": "2026-11-29T08:04:29Z",
  "hooks": [
   {
-   "title": "All flights cancelled as budget airline collapses and files for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWnRhbU1DalFGR0trSGRRaE9HLW5Gb1piNEl3WmdPTmhLcERpc2RlckZVQk85MjllNGc1WGNsLU5RSzlFMnFkS3FGNV9OWk1sV2NyMHlfb2pZRkt0cjl1bnpCd01KOHVLY0QyaXk4QWVqS3E0M0xNdzE2SzZFTGRFY29semhGdy1xVlpvLW9yMXFwM1F4QlFwbldxYkJndw?oc=5",
-   "source": "Oxford Mail",
-   "region": "UK",
-   "date": "2026-11-27T16:30:00Z",
-   "score": 19,
+   "title": "Popular Chain Stores Closing As National Retailer Announces Layoffs",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHgxYmYtNDRxRjY1cXNucGl3bGlURUhCeXQ3R1RJcUVZUy1zTy1EZklrTlJRMXYwdG84WkRVTXdzM1ZXNUNiLWZmX3lkTVF2SEZBMmhWakJ6Sk1jUlpuMVZlT1g0aUJNYVhrc3dzVXJhM1AtWnhwcklSejlEVWIyT2lTRkYzRFFRSkF0ajJkbzJVQjJpeUp2OU10Rk41WnBQTUxQVjF30gG7AUFVX3lxTE1iV1ZXU2pVWEZ2R1lEcGdnUV9odmRTNy1LLWt1amNXZ1NGQS16R1A0VVF2ODcyTXQwWnRWUlo2UTZwajlRUlphekRsNF82WEVxT29ZVjNET2JiLUU2azFub25oWHJoYm1Nclo5QWUtTzFWQ3dzWFRYWlJZcDlLSl81bGhDN0ZuZTJ0MHk3anFKaThDeFFSMkdocU9JVDhNelJJM3NKWFdsTzR5dElZNFA4aURRQ2J6bzY0aGs?oc=5",
+   "source": "Patch",
+   "region": "US",
+   "date": "2026-11-28T01:40:00Z",
+   "score": 18,
+   "why": [
+    "closing",
+    "layoffs",
+    "stores",
+    "retailer"
+   ]
+  },
+  {
+   "title": "13-year-old alcoholic beverage brand files Chapter 7 bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV2RQLWpXb19nTnhqYzZRQUVQWXdRZjNYVzZLTDRrMkxiNG4zc1RoS0FsNWd6b1RJdVpNZ3dqNU12M1RZUXgwUVd6bWE2V01zLVF3djc0YnM3VmJ6UHN1ZHFYTVlUS2U0Z2x3aEdwVWxhajJaclZJRDdQMUhFQ2NwRldBSTl3aGxVUUlXTC1LdTBZMFFBZ0pVQW5Nc0pGMEhaWldMa3JTc1RrcmVRVVJ1OEZKWFNZOWZPdFBj?oc=5",
+   "source": "TheStreet",
+   "region": "US",
+   "date": "2026-11-28T16:46:56Z",
+   "score": 15,
    "why": [
     "bankruptcy",
-    "collapse",
+    "brand",
+    "bank"
+   ]
+  },
+  {
+   "title": "Canned Cocktail Brand Files for Chapter 7 Bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMU4wd1hpZkRpcEtWZlJvUDNtc3ItR1B1TjNHR0lsQmVMTHlqN2owaUdiSExycGMzSVZaZzVsVFo5bFI3blZldVlmdTd6MnJlSndSc1NYY1dNcUttcXZyNHdKSnJwem1tb2pFbTNiTUxwTzhmU3RDSjhUZkw1XzVmQWtBRjRUX1FvSkM5UkRPRy1zT2FWUkNHM0dzUjhOOEtPTC1N?oc=5",
+   "source": "Wisevoter",
+   "region": "US",
+   "date": "2026-11-28T14:19:07Z",
+   "score": 15,
+   "why": [
+    "bankruptcy",
+    "brand",
+    "bank"
+   ]
+  },
+  {
+   "title": "Low-cost airline suddenly cancels every flight as bankruptcy hits",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS0E3QUZSVW83Ni1yRlA2VFFIZmJ6Y0k3N3BEQWktbnFMRVE2SEZUTEJrZE1fUjltd3lPX3BlN1lxWUx6LXF0TVhqOVNiUy1KUTJKcHY3OVhqa3RLd0l0YlBJQWd6ZFhyN2tHcUxCcFV5dGY4bjQydFdqYlo0WkQ5bVVhQXpUMjdTNFR1dE56eV9DSnVZaVFHemVzYUhnWlNYdDBmNFNqX20tYllW0gHAAUFVX3lxTE05QkdlU2VHNmlyRGxPOWs2d0phcnBoSDFEWXhxVDgtNXFTeG0yWnRKOUJHUnQ4MzFFNmJwVy1ydDFzX0ItbGJoVXBFTVlGcFcxTWxSRHJfVE5ZdVFva2JwX0cwcXh6UUNtbzFHSVhraFgwcWh4bEY0NG81cGFCVi1YSEgzZHNBVWRESGpmMWFjRWJWdDlyUXh3ZmlEVF9LNkt5ZER5ZGpwQ0pYbnY0WXhNTUFrcjJuZ3hYUGZ1enNWUw?oc=5",
+   "source": "PennLive.com",
+   "region": "US",
+   "date": "2026-11-29T08:00:00Z",
+   "score": 14,
+   "why": [
+    "bankruptcy",
     "airline",
     "bank"
+   ]
+  },
+  {
+   "title": "[Exclusive] GS E&C Subsidiary Moves Toward Bankruptcy Just Over a Year After Receiving 4.5 Billion Won in Taxpayer Funds; Plant Mortgage Transferred to Parent Company",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05MTFnUzZkakh1TFdWSDRjb042V3RXYmhSUC1hZjV4aUgwbG9VeUhla0g0eWxFZHhSQVViaS02M0JRZUlKRnVpbFZsOG8?oc=5",
+   "source": "뉴스필드",
+   "region": "US",
+   "date": "2026-11-28T12:25:16Z",
+   "score": 14,
+   "why": [
+    "bankruptcy",
+    "bank",
+    "billion"
    ]
   },
   {
@@ -21,7 +73,7 @@
    "source": "Crude Oil Prices Today | OilPrice.com",
    "region": "UK",
    "date": "2026-11-27T17:00:00Z",
-   "score": 16,
+   "score": 14,
    "why": [
     "bankruptcy",
     "price",
@@ -32,14 +84,38 @@
   {
    "title": "Norse Founder’s Lifelong Aviation Dream Crumbles in Bankruptcy",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHQ2dE1PM1ZlUUlGT0RPQkNzWDJWTzVzLWhFQXJGM0FhSTFhNWdKV3NnRmJVOC15SVM0blJfN3lLMzhDVnhtNnNBX2FSZHIzSEFmTjRQQmpKcE5YWnJDTFpUdFpHUmxCMFpBcU4ySjdHLTdVSTB2MzB4ck5iaVA2X2Jzem9iMlBkVkRMOVlCLVliTG8wZy1CZWV5SlVyaGdkR1RFOGV3QjJxaXJlZVFVUFIyVQ?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "region": "US",
    "date": "2026-11-28T07:00:00Z",
-   "score": 15,
+   "score": 13,
    "why": [
     "bankruptcy",
     "founder",
     "bank"
+   ]
+  },
+  {
+   "title": "More High Street chains face collapse as Poundland in administration",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYm9JR0JSbVNkUFNnZGU1QV9EemM5dy1wOU1pSVlkUnBMR0JDSllXSmJxMTVIRVRxbTQ2eXdoMGpYdi1FNVR2Mm0yTHNCSElsVVdwU3RJRlFZMnNJX0Z0dFNvQ0g5Z1JMRDN4aEtSZjczNHRhX0E0MnpYN2duV1NjdlhkWFh2RFlQZEZmVF95NWhTaG91WHplRXpBazU4cV8ycWZYekpqazFOUlcyZ2dXN3p6c2t4RnE3OWtwMGdxMUFTZ3pCRHc?oc=5",
+   "source": "This is Money",
+   "region": "UK",
+   "date": "2026-11-29T01:12:00Z",
+   "score": 13,
+   "why": [
+    "collapse",
+    "chain"
+   ]
+  },
+  {
+   "title": "Pendleton cannabis retailer deals with product recall",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2t2Z2hhQkZLU0lRZWYzd3k0S1lYSEFNUy1rU1hJSWdkUlBuMjlLdldhWXZDZXZEZURRLW11MzAybTk4Mk5tV3NvcFNNWWVtYjdiQndzUDZwR09sQ2FLc3pfZzRiTlFMajRrWlotdTZwTFM5RmUxNkg3Qk05alNCaGR6ZHRFSHpjYU5MSlQtV004ZUpyZ2c?oc=5",
+   "source": "East Oregonian",
+   "region": "US",
+   "date": "2026-11-28T20:01:54Z",
+   "score": 12,
+   "why": [
+    "recall",
+    "retailer"
    ]
   },
   {
@@ -48,10 +124,22 @@
    "source": "CNBC",
    "region": "US",
    "date": "2026-11-27T13:27:40Z",
-   "score": 14,
+   "score": 12,
    "why": [
     "bankruptcy",
     "airline",
+    "bank"
+   ]
+  },
+  {
+   "title": "South Africa's 134-year-old sugar company teeters on the brink of collapse as state-owned development bank plans a $257 million rescue deal",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUM0aU9pZ21OdzJlcF8xbENoU3dWU1JlbDBYOHJoYmhmNEQ2NnVRR1RNVlZZQ3NtZ1RRVjkwOEI5dUVsMnVrSUNrMzJqR1ZVTmxWbEw3Y0RRRWFxNGpaelR1YkQ3cnRLNkQtTW5PbUNQbHRhNi0wMmYtODdTTG1UamNDOFVfNjdSNmdjQm5hUl9sYlZnRG5XTW1veEQxb0ZmMVl1eW16dzAzamM5bVJuOUZGN2lTNXJnbjYxc0xoSmhmWDNlZUR1S3lFS2ozX2M1RzZ5ckFB?oc=5",
+   "source": "Business Insider Africa",
+   "region": "US",
+   "date": "2026-11-28T17:13:18Z",
+   "score": 12,
+   "why": [
+    "collapse",
     "bank"
    ]
   },
@@ -61,7 +149,20 @@
    "source": "Breaking News, Latest News and Videos",
    "region": "US",
    "date": "2026-11-27T19:09:48Z",
-   "score": 14,
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "airline",
+    "bank"
+   ]
+  },
+  {
+   "title": "Budget Airline Norse Atlantic’s Local Unit Files for Bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDVJSkhEbVhQVXhUT3N2LVBlZ3R1OGdmT0JEWXNMMVdrNWdlR1h1bEd3SzI1WlVVM1FweFYza2ZiMmt4Vkc5Vl96N3VSd3Q0aV9mTUk5QWZwd0NiWXpUNG9xWHh2aHlUUEpONExXUTNyZHM4YjVRUXYyLXBRV3ZWc2xqZk40cnpBLVBUaG0yckxrazBxenJ6bUxUaFRQN2lheTYyZUlKTkJNa2pxeWJPamdsVE0?oc=5",
+   "source": "Bloomberg.com",
+   "region": "US",
+   "date": "2026-11-27T13:53:17Z",
+   "score": 12,
    "why": [
     "bankruptcy",
     "airline",
@@ -74,10 +175,22 @@
    "source": "Aviacionline",
    "region": "US",
    "date": "2026-11-27T13:04:47Z",
-   "score": 14,
+   "score": 12,
    "why": [
     "bankruptcy",
     "airline",
+    "bank"
+   ]
+  },
+  {
+   "title": "Home care service files for bankruptcy after decade in business",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNXhpTHB2dXBVSWNjYjRRRU13UjhQMUg5c0dGcjBvaTY3LUxVVUFxbUt0NW4yN3JnSXRZNF9FS2tWZWxUejVWSkE2c21NWWQtOThyNmpENGNGRmRQdnZCUVdDQU81WjdnNFZlVko4MjYya1RuNEhOYU1DaHdyc3VPcTVxTlFPenBFV2pfQmR5b0c1VDJGVkplNDlaamduQ2V0SldOb0VOQ1ROOGtNcVZpMEw2WQ?oc=5",
+   "source": "Luxembourg Times",
+   "region": "US",
+   "date": "2026-11-28T18:00:00Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
     "bank"
    ]
   },
@@ -87,7 +200,7 @@
    "source": "MLQ.ai",
    "region": "US",
    "date": "2026-11-27T14:00:47Z",
-   "score": 14,
+   "score": 12,
    "why": [
     "bankruptcy",
     "airline",
@@ -95,131 +208,87 @@
    ]
   },
   {
-   "title": "Norse Atlantic enters bankruptcy, loses IndiGo & PIA, 12 787s.",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRFA1eEc2bXFxaEZmVTFPUU1HVzFDUXFkUmh2bF8ycWktcE45TVpCSjBtakNacXJEZlp2VUhXSG4tOGNBWFgydWRnY09md09qYkhiZzJ3bUFJUEdxZ0lYY3p4LVBETDJ6Uk9PSXctck1lVEp6MEhRMWVrM1FsOFpqQ2pXNTJJandLNWg2YXNwYnF4T3JhYk56ZnVpc0lYQ3RaeTRRU18wXzIyTm1ZS1kyWE5TbXpGOXc3bkpKNDMtZWdBTzJabGFwM1VCdFpvRGdlQjNTRg?oc=5",
-   "source": "AeroMorning.com",
+   "title": "Number of restaurant franchisees filing for bankruptcy is nearing Covid pandemic levels",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGtiVE1ibVZwYUdnZXhPcnZpQlB0UWdMenl5dEhlS2puYkhweXpvaFlfcnA3TXppZFJ6aXpQZHUyZnB1RzlYaVAzblRFcHc4cEszVk05RTlRdjBoaGNPbzZKREkydFJqalpDNW10enVSYXlzNEZ1VUZTN2dJZ3RSWkhBSkF5QTZqaDF6LXF4NDdYRXV6?oc=5",
+   "source": "The Independent",
    "region": "UK",
-   "date": "2026-11-27T21:07:14Z",
-   "score": 14,
+   "date": "2026-11-28T21:22:00Z",
+   "score": 12,
    "why": [
     "bankruptcy",
-    "bank",
-    "loses"
-   ]
-  },
-  {
-   "title": "Airline Norse Atlantic's Norwegian operating unit declares bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjF6SXBzRmpCeHczaU9VZnNGczNjcWtlMXNCMUFrTUxfbUViN3cxUXpPbFU0YVRTQzU0aEY5MGdLY1hnU2I1R21jd2tYNnIyLVVLeEtoSEY2WjZKNTE0QkdLWWFzcmkySGFYUWE4Vmh3OVpzLWJ3V25LX18zSUJ4TS1TcExrVFFoUUVvOS13NmF1dUZJWVo1S2hLRlZaNmMzTWh1dDFsTHpXUzlzN2lWQ01sc1VVR0hOUzlZSTJ3?oc=5",
-   "source": "Reuters",
-   "region": "UK",
-   "date": "2026-11-27T13:37:31Z",
-   "score": 14,
-   "why": [
-    "bankruptcy",
-    "airline",
     "bank"
    ]
   },
   {
-   "title": "Norse Atlantic fights to save UK airline as Norwegian subsidiary faces bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd2hWYTg4NHVvcFpWMXAxdkpsUjB6cS0tWjZxYnVvMTNmQ25nc09QWTNUd2xHSXNiVGNGeVR4Z1k4UnAzcWRtTUJ0LUkyUDZ3ejB4ZHM5MS1VUjJLcndkV1YyLTNyUTVyLWNMTEZnNUowTi1uejVVaVVUTkZBb1lrS0pFbnpEczFtc0JtOTFwS2djazN6ZkpWNDVLSW9CdWRaZGJXajh2RVJDX3Z6?oc=5",
-   "source": "ADS Advance",
+   "title": "Next recalls 22 own-brand baby sleeping bags over suffocation fears",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaVlHbnNHUDVjaXc1NHJ2dm9TelFNV2o4WC00VU9RUUtZQVNvVnJwRTAzZjdURmF6ZW1pRjVMSzZTMkJhOUpkMU8wYVp2NHg4dDk4cThaUnoxYURwTTZBNVpUTEh2NkRGWWktd2VEVk5RaV9Pblh2bXNLWXg0SDNfSTlFNmticXQ5R2c?oc=5",
+   "source": "LBC",
    "region": "UK",
-   "date": "2026-11-27T15:55:16Z",
-   "score": 14,
+   "date": "2026-11-28T15:58:07Z",
+   "score": 12,
    "why": [
-    "bankruptcy",
-    "airline",
-    "bank"
-   ]
-  },
-  {
-   "title": "Airline with UK routes cancels all flights after filing for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXzVnOTJwY2gzNXU5bFJCZHlON2RUekNldEJCQkJUaTczczFOakduZldWVXhCSkNOd1RfbmVOZ2h6NDlMSk1sS2pJb2ZpZXlOT3dwZEpQYVppLWlwRXBGdmJIblBpaHA0elNGM0loY2hwUGZhWFFsTGs3YWxocFR1NUVENS0xQVZMNUdKSFgxRmc4NHJya05ZWEJrOVhJTUEzZkplQTBJWWMwWk0?oc=5",
-   "source": "The Argus",
-   "region": "UK",
-   "date": "2026-11-27T15:47:19Z",
-   "score": 14,
-   "why": [
-    "bankruptcy",
-    "airline",
-    "bank"
-   ]
-  },
-  {
-   "title": "United Fidelity Bank of the U.S. Fails, Largest Bank Collapse in More Than Two Years With $5.9 Billion in Assets",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxZW1KcFBrQ3dYc19Rd2RoYXhUZGJBdlQwQ1RyZmxCRjV3Skw3WVlMUUR6aGpEdjhGbEhtUTdrbGI1RlZtYlRoN28yZjNwREhJUzFVRUFZdDBuUlZQemQ2UzJwb1BDOFgwX0U1Ny1YQnNVc2hsNFE?oc=5",
-   "source": "BigGo Finance",
-   "region": "UK",
-   "date": "2026-11-28T05:05:00Z",
-   "score": 14,
-   "why": [
-    "collapse",
-    "bank",
-    "billion"
-   ]
-  },
-  {
-   "title": "Disney’s Tech Chief Hit With Subpoena in AI Startup Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdkRGU2N1RUZ0eS1FWkk5LVlkXzU5emwyWE5kM3dpUUltX0hzMzhCMEZxczI2V1RYRFk1czM3c09GMl9wc2FRWFdjVnB5YzkyYV9EZk1IclRVOGJjSmUzQUR4NmJDZmg5TXZBSWNGOE13YUNNb1QwSjMtMVRtUmtPZTdxZGhxSTdyQ1E1RUQ0LUphM1BnRGctNktwV3Ixc2lXSGE0M3BmOGhNZw?oc=5",
-   "source": "Bloomberg Law News",
-   "region": "UK",
-   "date": "2026-11-27T23:41:00Z",
-   "score": 14,
-   "why": [
-    "bankruptcy",
-    "bank",
-    "startup"
-   ]
-  },
-  {
-   "title": "Norse Atlantic airline files for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXppU1FWek13blRHYjg0dDNnRUJlSFlxc29HTmVlWUhHcUZxLUdWa1I0bzBnUm83VGY2Q0hXZk1wN21HQ0cya2FSMU9ZTjVBdUpvS0czUVY0VHZJWlhaaUdyQW1hdmYxUlRLVnoyaHJ1M2NKLUljYXdIYmtkMEJUT05laGkxSXR2R3doYzN5SQ?oc=5",
-   "source": "IOL",
-   "region": "UK",
-   "date": "2026-11-28T06:08:52Z",
-   "score": 14,
-   "why": [
-    "bankruptcy",
-    "airline",
-    "bank"
-   ]
-  },
-  {
-   "title": "Popular Italian food brand accused of 'tomato fraud' in new lawsuit company says is meritless - ABC News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHM1d0ZhcGhtTTZmZ3pSdWhZZ1o4TDZXOHIyQk1DNmMyUU16ZmRMemY3ZHFieDRId3BJWWJWR3FRY3RkQTM0WW8yNDloVW9XREQ3dkx4dTczd05WMWxkRnRWWW5ZV3ZIaWZtZU5JN1RUajdDRjBZSnFCczVVQk9hYmV2OG5CYXNpdjdxc0M1aUtfR0tQWnFiNXE3RGFCSEFZ0gGmAUFVX3lxTE02c3dCN1BqNXRBdjlselNmdExVRm5KUy14emdacXU2dWdrOXdmOWd5T2dKRnpzMmtYaEtlRUkyNXE1cE1wZjgzNEFwbzNrcGZ5eXBkM2ZyTkJQTF9wenYxVl9MSE84OWxNNVBUQ1dfUUtoZWRhWVpSWm45ZWZWaWZmdlI3aVZpMGsyVVNSV3dkN0tGUldOaDdkNk5ZZmFIUUwxYnVqd2c?oc=5",
-   "source": "Breaking News, Latest News and Videos",
-   "region": "US",
-   "date": "2026-11-26T18:27:20Z",
-   "score": 13,
-   "why": [
-    "lawsuit",
-    "fraud",
+    "recall",
     "brand"
    ]
   },
   {
-   "title": "Poundland suppliers owed £65m after retailers collapse",
+   "title": "Norse Atlantic Airways files for bankruptcy – What next?",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUlONEpLX2hsT1ZScS1xcm1hN1dJNlhCdW5MdTBpQXdnMGRYbmVfOVgzYUJ5cENhYUpSMDEzZzd3Q283ODhOaGszbVAyRm51RWkyemlDMmcxaUJudkJUSXhBOXZiSjRidTJ2ZmJEekdidjlUV2F3MU5xa1RJVnJWZHRBZlNxQWNrZW1ZNUFkSjdIV1JuNzc5Mmo5eDdoNHhrTk1JeWMzaHhOWExYM3RBMmNR?oc=5",
+   "source": "Economy Class & Beyond -",
+   "region": "UK",
+   "date": "2026-11-28T16:28:25Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "Is Norse Atlantic UK still flying? Its UK arm isn't in bankruptcy, but all its flights are cancelled",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWxRTXJGVWtsUFlZT0JmNXh0dzhFb01yTDM1WWFaSEpIZ0VEQTVCU0Roeko1ekVONHRVaS04VE1PNEVJRnkzeXJhX3QwRzJnYnp2Ynk3bDRVMzRmeGFOdnktMEZPR3pmMWdhUjctYzFrc2drbTZZNWNueXdITVVTbjFPTnY1ckFjRlhHb2dLY3RTc1AyRUJNQzJ5WmxFS3VOb1FNZ2Nycm1ocW1CVlBocEpibHg?oc=5",
+   "source": "Nacionale",
+   "region": "UK",
+   "date": "2026-11-28T19:24:47Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "A Popular Swimsuit Brand Is Shutting Down After Nearly 10 Years. Its Founders Say the Business Still Worked",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRnNUYVVQUTlzc2RFZ2NJeTJZQXMwMlo3OW1MelhkcVdmc052NlN0T1lIMFBZT2hSYy1wWU9NclRQOGRYTHhqdGtmb2VoYjFPcy1hSTI3S0pneV93SnRJX3JMMDlVenZWOGdfYWpTTlNIeGRrQnR1NnJNN3VwcHpCSGhLT2tTM3FiMWRmMmJCQ2ppTko0OG1QZm9CN2pzY2F2eXZkQzFNZmRuOGhMa1UtLUxyOWdSNW5wcEV1ZWg0OA?oc=5",
+   "source": "Inc.com",
+   "region": "US",
+   "date": "2026-11-28T19:33:58Z",
+   "score": 11,
+   "why": [
+    "founder",
+    "brand"
+   ]
+  },
+  {
+   "title": "UK crisp brand set for supermarket return after 54-year-old company collapses",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTzNGT3lNME45R2MtZ0xRekNrSjBqY2RfdGoxU2dHQ3B5UEltZGxrclNFaGIxTGU0c1Z6TXVhbnFYU3dwZEU0N0NaWk1FMXRUbHVMMnIxQUhFbGF5amUzTjNBbWItV2FiSzVtZjcycWE5R0lpWlBiY2JzLXFvbnBleUJlSTdpSnotaWMxeURWTE1UZERWVUZsd3Qwalk4UQ?oc=5",
+   "source": "South Wales Argus",
+   "region": "US",
+   "date": "2026-11-28T16:00:00Z",
+   "score": 11,
+   "why": [
+    "collapse",
+    "brand"
+   ]
+  },
+  {
+   "title": "Poundland suppliers owed £65m after retailer’s collapse",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaDYtZk9UQWFjclV4ZkhlX0RwbkxteUxXbEYzd09xU2wwRy1pa1hUc082MW1IWE4wUWxFMEhHYUVZZTUzdnNka1JQbmgtLXN6dU12d21vOEF1VUhhUU5PU3lqS2JkS0l3WVE3MmtqNFJiYjdhRE96TVZPZUptaXRRV1BCeFJXcnpjMmpBcFEtd2xRdmthRFZfVVZqc2NZNkxSLXNfNA?oc=5",
    "source": "The Telegraph",
    "region": "UK",
    "date": "2026-11-28T07:00:00Z",
-   "score": 13,
+   "score": 11,
    "why": [
     "collapse",
     "retailer"
-   ]
-  },
-  {
-   "title": "Poundland: the collapse of a high street chain can mean major economic fallout",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ1l2bVVHd1NGQVpjb3FjTlZoejF5c3NoaVJRaV9IVDhDb1lNOXg5enVXUVJNU3JoSzc3N2tlbEFLcDVfbWYtS3ZuWkhXRTBkTnZZQ19EQzYwZ04wdDZGNTZ4UnhkZEZmRElGTHoyQ1hKM3NQYzdqQTQtMlR0ZHlpRWdUakFlVGJpR3JrWjlXazJUMUhSTlJsZUZPWDJJRFVKZGl2YTF2WlBTbHY0SER1VjB3?oc=5",
-   "source": "The Conversation",
-   "region": "UK",
-   "date": "2026-11-27T18:02:50Z",
-   "score": 13,
-   "why": [
-    "collapse",
-    "chain"
    ]
   },
   {
@@ -228,7 +297,7 @@
    "source": "Al Jazeera",
    "region": "UK",
    "date": "2026-11-27T16:51:01Z",
-   "score": 13,
+   "score": 11,
    "why": [
     "bankruptcy",
     "bank",
@@ -236,87 +305,15 @@
    ]
   },
   {
-   "title": "Poundland staff and shoppers speak about chain’s collapse: “It’s going to leave a big hole in the community”",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5M0U5UWQ0NGNqelpKWjR2cDlrZC1Ba2tKb0QtOXgyc2tCLU82T0Q4MF81MDR0RzFjOUE1Q0UzMUhOeVRLS0FhMXpMUUdONHNmZTdtMm5DdVRJbFlyREFUUFEwbVREeFBh?oc=5",
-   "source": "World Socialist Web Site",
+   "title": "Poundland: the collapse of a high street chain can mean major economic fallout",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ1l2bVVHd1NGQVpjb3FjTlZoejF5c3NoaVJRaV9IVDhDb1lNOXg5enVXUVJNU3JoSzc3N2tlbEFLcDVfbWYtS3ZuWkhXRTBkTnZZQ19EQzYwZ04wdDZGNTZ4UnhkZEZmRElGTHoyQ1hKM3NQYzdqQTQtMlR0ZHlpRWdUakFlVGJpR3JrWjlXazJUMUhSTlJsZUZPWDJJRFVKZGl2YTF2WlBTbHY0SER1VjB3?oc=5",
+   "source": "The Conversation",
    "region": "UK",
-   "date": "2026-11-27T18:59:57Z",
-   "score": 13,
+   "date": "2026-11-27T18:02:50Z",
+   "score": 11,
    "why": [
     "collapse",
     "chain"
-   ]
-  },
-  {
-   "title": "Norse Atlantic Airways files for bankruptcy and cancels all future flights",
-   "url": "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
-   "source": "Guardian Business",
-   "region": "UK",
-   "date": "2026-11-27T15:40:35Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Tasca’s Strategic Business Partner Says Fly Alliance Is “Insolvent and Will Likely Declare Bankruptcy”",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb2YwV3Y2S1NwSWRBcUl5Tk9vckh4TnZQRDI4V1g1eGFqcUlSbjE3Qm5BQ0p2SjFNdUQ3UGhyQmlIQS1Hb0Zac3AwVmUyYlp2WnRSX0g0dVNfMjJTQzJzaW9IeV9qVF9RajE0SjJZckFFd2FBLVdpcHVxUnV4ZWJPdVBuOWVWOXJ3SnRHSThYdjg1OXZKSUdpal9haWhSa09ld210TWNraGN1NVNqeFQxQ2pMeGFhVTZhWEdtZFh6MDlucThKblRjVnY1aGY?oc=5",
-   "source": "Go Local Prov",
-   "region": "US",
-   "date": "2026-11-27T20:30:00Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Norse Atlantic files for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVUlPeG1FV2NKelVDQnI2Qm83RWpuUjdTQm85UmVKX2hUUkFSVmFpLUZiVFUzcU8tSkNCMXBqM09sMGMxU3dZVXhJZzNiOEI3Uk1TQ1M4Y3JhNlVnU0hnNGRWc1RKT08ydFQ0UUN0TmVkLXVrMlpRcG9WVDFGV2lObThTSWRfZEdiZmc?oc=5",
-   "source": "Air Cargo News",
-   "region": "US",
-   "date": "2026-11-27T15:23:56Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Budget Carrier Norse Atlantic Airways Files for Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDVJSkhEbVhQVXhUT3N2LVBlZ3R1OGdmT0JEWXNMMVdrNWdlR1h1bEd3SzI1WlVVM1FweFYza2ZiMmt4Vkc5Vl96N3VSd3Q0aV9mTUk5QWZwd0NiWXpUNG9xWHh2aHlUUEpONExXUTNyZHM4YjVRUXYyLXBRV3ZWc2xqZk40cnpBLVBUaG0yckxrazBxenJ6bUxUaFRQN2lheTYyZUlKTkJNa2pxeWJPamdsVE0?oc=5",
-   "source": "Bloomberg.com",
-   "region": "US",
-   "date": "2026-11-27T13:53:17Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Norse Atlantic Airways has declared bankruptcy — flights have been cancelled, leaving passengers stranded",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcnFoaHdtR1Z6R0NmbnpvcnM3N29FQ1JpUXhuS2NRRnZYaWp5ZGNDaWpsU1BZZkgxQ0lQOFByOUJuYldTNVNkSjNYMnF6cmdXV0Z3eGpkdm9kZENSdjdYN0l3T1Z5cVo1NDJTdWU4eF9uU0QwZFNtZVYxQzI2OXo1cS1CNEt6VXlrellpcFRPSjRsSEdvLXV2VkVmaXlJS2RNUjJlNUItUDliSG5QMVRyT09pb2tJemp2T3czbDNVdm5oQdIBwAFBVV95cUxPVTJhQVFfb3lDa19rUUtXcFoxOWlPSjBJNDhEeVJwMG9qR0dIUlJ6MU5Bd2hQaXU1Zm1HT0VubW9OMXh1ZWlhRnhMcEhsWmxFYjZLSkttb0c4OEV4NDhwWWlybVZXVkR4X0NOa0taTDdoYUlVVEVKcmNQZWEwaEwtb2V4WFpxVUNqZHJHZUxwd0s2TjRpOGJTajByWEZ2cmpoeEFOOTkxQVRPb2JvSWJESkhCNV9YUkFZS2pocXJfTVM?oc=5",
-   "source": "Українські Національні Новини (УНН)",
-   "region": "US",
-   "date": "2026-11-27T17:30:34Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "A \"subsidiary\" of the Norwegian low-cost carrier has filed for bankruptcy. All of the carrier's flights have been canceled.",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeGk3UDNOWkRyb055NnlwTXY2OW01MWFCQ0wwMXhMQlYwY0pOZlNRTzVwbTZQRjduOWFKN05KZG5SYks1VzdIY051ejMwMEE0b3gybEtIempqc2xHbXVFQTNvQzhyNGJnejROVnZKdEoxSGtJQXJZblY2TVk2X05RS1NncGxVZG16S2xxVGQwQWZ0VmZ2Z096aFdkLUNYUUd2czJzRVBGc0trQk85QnhOaWRFcW43MzU2ZFdqQUlfQWczV0kwa2h0V2Frd1RZZFhnS29mRGhheUtSVjQ1NERhSGtzOUo4QQ?oc=5",
-   "source": "Oninvest",
-   "region": "US",
-   "date": "2026-11-27T18:37:30Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
    ]
   }
  ],
