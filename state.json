@@ -1481,11 +1481,20 @@
       "decided_at": "2026-11-29T16:51:41Z"
     },
     "021-microsoft-saved-apple": {
-      "status": "script_sent",
-      "updated": "2026-11-29T06:10:48Z",
+      "status": "script_approved",
+      "updated": "2026-11-29T16:52:00Z",
       "title": "Microsoft Paid $150 Million to Save Apple",
       "vote_msg": "1795932650.042909",
-      "vote_kind": "script"
+      "vote_kind": "script",
+      "progress": [
+        {
+          "t": "2026-11-29T16:52:00Z",
+          "msg": "✅ You approved the script on the dashboard. Claude starts the video in the next run."
+        }
+      ],
+      "progress_count": 1,
+      "decided_via": "dashboard",
+      "decided_at": "2026-11-29T16:52:00Z"
     }
   },
   "ideas": [
