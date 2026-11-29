@@ -1337,7 +1337,7 @@
       "thumb_queued_at": "2026-11-28T13:11:14Z"
     },
     "018-mcdonalds-landlord": {
-      "status": "video_approved",
+      "status": "published",
       "updated": "2026-11-27T21:09:07Z",
       "title": "McDonald's Secretly Collects Rent From Its Own Owners",
       "vote_msg": "1795723056.937299",
@@ -1399,7 +1399,8 @@
       "thumb_queued_at": "2026-11-29T02:13:13Z",
       "ig_at": "2026-11-29T02:13:13Z",
       "fb_at": "2026-11-29T02:13:13Z",
-      "reels_at": "2026-11-29T02:13:13Z"
+      "reels_at": "2026-11-29T02:13:13Z",
+      "published_at": "2026-11-29T03:55:57Z"
     },
     "019-red-bull-wings": {
       "status": "video_approved",
