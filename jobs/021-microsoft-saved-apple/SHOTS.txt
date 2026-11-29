@@ -1,0 +1,12 @@
+hook | Microsoft once paid one hundred fifty million dollars to save Apple.
+s02 | Its biggest rival. Almost out of time.
+s03 | You see, in nineteen ninety-seven, Apple was in deep trouble. Mac sales were down.
+s04 | So Steve Jobs called Bill Gates.
+s05 | At a Macworld show in Boston, Jobs told the crowd about the deal.
+s06 | Microsoft would buy one hundred fifty million dollars of Apple stock, with no voting power.
+s07 | Then Gates appeared on a giant screen behind Jobs. Some fans booed.
+s08 | But there was more. Microsoft promised to keep making Office for the Mac for five years.
+s09 | In return, Apple made Internet Explorer the default Mac browser.
+s10 | The two rivals also signed a patent deal. The fighting slowed down.
+s11 | Apple kept going. Years later, it became one of the biggest companies on Earth.
+s12 | And the rival that saved it was Microsoft.
