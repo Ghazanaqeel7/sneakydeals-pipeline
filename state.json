@@ -1465,8 +1465,8 @@
       "yt_queued_at": "2026-11-28T08:37:00Z"
     },
     "020-starbucks-sold": {
-      "status": "render_queued",
-      "updated": "2026-11-29T17:18:35Z",
+      "status": "rendering",
+      "updated": "2026-11-29T17:19:28Z",
       "title": "Starbucks Was Sold for $3.8 Million (Six Stores)",
       "vote_msg": "1795864260.163399",
       "vote_kind": "script",
@@ -1487,7 +1487,8 @@
       ],
       "progress_count": 3,
       "decided_via": "dashboard",
-      "decided_at": "2026-11-29T16:51:41Z"
+      "decided_at": "2026-11-29T16:51:41Z",
+      "run": "46288872143"
     },
     "021-microsoft-saved-apple": {
       "status": "script_approved",
