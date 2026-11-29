@@ -1334,7 +1334,8 @@
       "reels_at": "2026-11-28T04:57:01Z",
       "yt_video_id": "_6-rU4uGesI",
       "yt_live_at": "2026-11-28T13:11:14Z",
-      "thumb_queued_at": "2026-11-28T13:11:14Z"
+      "thumb_queued_at": "2026-11-28T13:11:14Z",
+      "fb_thumb_set": "2026-11-29T11:09:22Z"
     },
     "018-mcdonalds-landlord": {
       "status": "published",
@@ -1400,7 +1401,8 @@
       "ig_at": "2026-11-29T03:55:59Z",
       "fb_at": "2026-11-29T03:55:59Z",
       "reels_at": "2026-11-29T03:55:59Z",
-      "published_at": "2026-11-29T03:55:57Z"
+      "published_at": "2026-11-29T03:55:57Z",
+      "fb_thumb_set": "2026-11-29T11:09:22Z"
     },
     "019-red-bull-wings": {
       "status": "video_approved",
