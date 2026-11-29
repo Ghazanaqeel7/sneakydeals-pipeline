@@ -1375,9 +1375,17 @@
         {
           "t": "2026-11-27T21:09:07Z",
           "msg": "✅ You approved the video + thumbnail on the dashboard. It goes to YouTube at the next publish slot."
+        },
+        {
+          "t": "2026-11-29T02:13:13Z",
+          "msg": "✅ LIVE on YouTube: \"McDonald's Secretly Collects Rent From Its Own Owners\" https://youtu.be/1F0oReaXq4I"
+        },
+        {
+          "t": "2026-11-29T02:13:13Z",
+          "msg": "📱 Instagram + Facebook: \"McDonald's Secretly Collects Rent From Its Own Owners\" queued, Zapier posts it within ~15 min."
         }
       ],
-      "progress_count": 8,
+      "progress_count": 10,
       "decided_via": "dashboard",
       "decided_at": "2026-11-27T21:09:07Z",
       "run": "45808810744",
@@ -1385,7 +1393,13 @@
       "preview_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-018-mcdonalds-landlord/preview.mp4",
       "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/018-mcdonalds-landlord.mp4",
       "yt_scheduled_for": "2026-11-29T00:00:00Z",
-      "yt_queued_at": "2026-11-27T21:09:19Z"
+      "yt_queued_at": "2026-11-27T21:09:19Z",
+      "yt_video_id": "1F0oReaXq4I",
+      "yt_live_at": "2026-11-29T02:13:13Z",
+      "thumb_queued_at": "2026-11-29T02:13:13Z",
+      "ig_at": "2026-11-29T02:13:13Z",
+      "fb_at": "2026-11-29T02:13:13Z",
+      "reels_at": "2026-11-29T02:13:13Z"
     },
     "019-red-bull-wings": {
       "status": "video_approved",
