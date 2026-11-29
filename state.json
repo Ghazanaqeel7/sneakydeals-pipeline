@@ -1483,9 +1483,13 @@
           "t": "2026-11-29T17:18:33Z",
           "msg": "✅ Check frames theek hain, 🖼 Thumbnail tayyar. Render GitHub par shuru ho raha hai (~40 min baqi)",
           "image": "jobs/020-starbucks-sold/review/round1.jpg"
+        },
+        {
+          "t": "2026-11-29T17:19:30Z",
+          "msg": "🎞 Render shuru (GitHub). Andaza: ~30-50 min."
         }
       ],
-      "progress_count": 3,
+      "progress_count": 4,
       "decided_via": "dashboard",
       "decided_at": "2026-11-29T16:51:41Z",
       "run": "46288872143"
