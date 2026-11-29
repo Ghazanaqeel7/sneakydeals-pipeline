@@ -17,7 +17,13 @@
     "STARBUCKS COST",
     "ONLY $3.8M?!"
   ],
-  "thumb": {},
+  "thumb": {
+    "frame": 60,
+    "box": "STARBUCKS",
+    "line1": "SOLD FOR JUST",
+    "line2": "$3.8 MILLION?!",
+    "box_color": "#1e6b4a"
+  },
   "instagram": {
     "caption": "Starbucks once cost just $3.8 million, with six stores ☕\n\nA former employee, Howard Schultz, raised the money from investors in 1987 and bought the lot.\n\nWould you have taken that deal? 👇\nFollow for a new true business story every day.\n\n⚠️ Dramatised illustration, real facts.",
     "hashtags": [

@@ -1,90 +1,87 @@
 {
  "fps": 30,
- "duration": 63.23,
+ "duration": 41.37,
  "shots": [
   {
    "key": "hook",
    "start": 0.15,
-   "end": 5.582,
-   "words": 15,
-   "text": "In nineteen seventy-eight, welders secretly patched a brand new New York skyscraper, every single night."
+   "end": 3.118,
+   "words": 9,
+   "text": "Starbucks once cost just three point eight million dollars."
   },
   {
-   "key": "cta",
-   "start": 5.974,
-   "end": 11.538,
-   "words": 23,
-   "text": "Before we go deep into today's story, take a second to like this video and subscribe if you haven't. Let's get into it."
+   "key": "s02",
+   "start": 3.465,
+   "end": 4.526,
+   "words": 7,
+   "text": "That was the whole company. Six stores."
   },
   {
-   "key": "tower",
-   "start": 11.93,
-   "end": 16.684,
-   "words": 13,
-   "text": "It stood fifty-nine stories high on giant stilts, and it had just opened."
+   "key": "s03",
+   "start": 4.761,
+   "end": 9.893,
+   "words": 17,
+   "text": "You see, Howard Schultz had worked at Starbucks. Then he left to start his own coffee bar."
   },
   {
-   "key": "rules",
-   "start": 17.077,
-   "end": 20.643,
+   "key": "s04",
+   "start": 10.313,
+   "end": 13.431,
    "words": 11,
-   "text": "The building rules only asked about wind hitting the flat sides."
+   "text": "Years later, one of the founders offered Starbucks to him first."
   },
   {
-   "key": "but",
-   "start": 21.036,
-   "end": 26.334,
-   "words": 16,
-   "text": "But a student asked about corner winds, and the numbers showed about forty percent more force."
-  },
-  {
-   "key": "then",
-   "start": 26.726,
-   "end": 31.59,
-   "words": 16,
-   "text": "Then the engineer learned the builders had swapped his welded joints for bolts to save money."
-  },
-  {
-   "key": "storm",
-   "start": 31.983,
-   "end": 35.961,
+   "key": "s05",
+   "start": 13.851,
+   "end": 17.612,
    "words": 14,
-   "text": "A big enough storm could snap those bolts, right in the middle of Manhattan."
+   "text": "The price was three point eight million dollars. He had to find it fast."
   },
   {
-   "key": "yousee",
-   "start": 36.353,
-   "end": 42.624,
-   "words": 19,
-   "text": "You see, a weld turns a joint into one solid piece. Bolts are only as strong as the bolts."
-  },
-  {
-   "key": "night",
-   "start": 43.017,
-   "end": 48.297,
-   "words": 14,
-   "text": "Every night after the offices emptied, welders covered the bolted joints with steel plates."
-  },
-  {
-   "key": "ella",
-   "start": 48.69,
-   "end": 53.756,
-   "words": 15,
-   "text": "During the repair, Hurricane Ella headed for New York, and evacuation plans were drawn up."
-  },
-  {
-   "key": "so",
-   "start": 54.148,
-   "end": 58.165,
+   "key": "s06",
+   "start": 17.961,
+   "end": 20.742,
    "words": 10,
-   "text": "So everyone watched the forecasts, until the storm turned away."
+   "text": "He went to investors, and half the money came slowly."
   },
   {
-   "key": "close",
-   "start": 58.558,
-   "end": 62.476,
-   "words": 13,
-   "text": "The repair worked, and the public didn't hear about it until nineteen ninety-five."
+   "key": "s07",
+   "start": 21.162,
+   "end": 24.959,
+   "words": 14,
+   "text": "Bill Gates Senior, the father of the Microsoft founder, helped him with the deal."
+  },
+  {
+   "key": "s08",
+   "start": 25.379,
+   "end": 28.6,
+   "words": 9,
+   "text": "By August nineteen eighty-seven, Schultz had raised every dollar."
+  },
+  {
+   "key": "s09",
+   "start": 28.982,
+   "end": 32.28,
+   "words": 12,
+   "text": "He bought the name, the roasting plant, and all six Seattle stores."
+  },
+  {
+   "key": "s10",
+   "start": 32.676,
+   "end": 35.35,
+   "words": 10,
+   "text": "And the little Seattle chain was finally his to grow."
+  },
+  {
+   "key": "s11",
+   "start": 35.77,
+   "end": 40.615,
+   "words": 15,
+   "text": "Six stores became a global chain. All from one three point eight million dollar check."
   }
+ ],
+ "hookTitle": [
+  "STARBUCKS COST",
+  "ONLY $3.8M?!"
  ]
 }

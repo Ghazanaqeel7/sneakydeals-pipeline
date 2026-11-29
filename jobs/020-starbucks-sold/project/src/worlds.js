@@ -2,9 +2,10 @@ import * as THREE from 'three';
 import {INK, rng, toon, box, cyl, sign, signTex, facade, tower, lampPost, crate, ground, sidewalk, arrow, cloud, paintTex, ink} from './kit.js';
 import {character} from './char.js';
 import {wordT} from './camera.js';
-import {dressStreet, dressPlaza, dressOffice, dressYard, dressJoint, dressWeather} from './dress.js';
+import {dressStreet, dressOffice} from './dress.js';
+import * as P from './props.js';
 
-export const LOC = {night: 0, day: 300, office: 600, yard: 700, joint: 800, weather: 900};
+export const LOC = {shop: 0, day: 300, office: 600, yard: 700, board: 800, row: 1000};
 
 // smooth 0..1 between a and b (seconds)
 export const ease = (t, a, b) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x); };
@@ -49,28 +50,6 @@ function street(ox, {lit = false, seed = 1} = {}) {
   return g;
 }
 
-function sparks(seed, count = 120) {
-  const geo = new THREE.BufferGeometry();
-  const pos = new Float32Array(count * 3); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-  const mat = new THREE.PointsMaterial({color: '#ffcc55', size: 1.1, sizeAttenuation: true, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false});
-  const pts = new THREE.Points(geo, mat);
-  const r = rng(seed);
-  const seeds = Array.from({length: count}, () => [r(), r(), r(), r()]);
-  pts.userData.update = (t, origins, on = 1) => {
-    mat.opacity = on;
-    for (let i = 0; i < count; i++) {
-      const [a, b, c, d] = seeds[i];
-      const o = origins[i % origins.length];
-      const life = (t * (1.2 + a) + d) % 1;
-      pos[i * 3] = o[0] + (b - 0.5) * 3 * life;
-      pos[i * 3 + 1] = o[1] + (0.6 - life * 1.6) * 1.8 * c;
-      pos[i * 3 + 2] = o[2] + life * 1.5 * a;
-    }
-    geo.attributes.position.needsUpdate = true;
-  };
-  return pts;
-}
-
 function room(ox, {w = 14, h = 5, d = 10, wall = '#efe0c4', floor = '#a7764e', seed = 4} = {}) {
   const g = new THREE.Group();
   const wt = paintTex(wall, {seed, stains: 14}); wt.repeat.set(2, 1);
@@ -84,227 +63,178 @@ function room(ox, {w = 14, h = 5, d = 10, wall = '#efe0c4', floor = '#a7764e', s
   return g;
 }
 
+
+const GREEN = '#1e6b4a', CREAM = '#f4ead4';
+const pop = (o, t, t0, base = 1) => { o.visible = t >= t0; const k = ease(t, t0, t0 + 0.35); o.scale.setScalar(Math.max(0.001, base * k * (1 + 0.12 * Math.sin(Math.min(1, (t - t0) / 0.35) * Math.PI)))); };
+function cafeFront(name, awn, bg = GREEN, fg = CREAM) {
+  const s = new THREE.Group();
+  s.add(box(7, 3, 0.3, '#c9a87c', {y: 1.5, thick: 0.02}));
+  s.add(box(4.4, 1.8, 0.05, '#9fd0e6', {x: -0.8, y: 1.5, z: 0.18, thick: 0.015}));
+  s.add(box(1.2, 2.3, 0.08, '#6b3f37', {x: 2.4, y: 1.15, z: 0.18, thick: 0.015}));
+  const a = box(7.2, 0.2, 1.4, awn, {y: 3.1, z: 0.7, thick: 0.02}); a.rotation.x = 0.25; s.add(a);
+  const sg = sign(name, 5.2, 0.95, {bg, fg, w: 700, h: 130, font: 'bold 84px Arial'}); sg.position.set(0, 3.95, 0.25); s.add(sg);
+  for (let i = 0; i < 4; i++) { const c = cyl(0.12, 0.09, 0.28, CREAM, {x: -2.6 + i * 1.0, y: 0.75, z: 0.05}); s.add(c); s.add(cyl(0.125, 0.11, 0.1, GREEN, {x: -2.6 + i * 1.0, y: 0.78, z: 0.05})); }
+  return s;
+}
+function boardTex(w, h, draw) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d');
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+  const redraw = (...a) => { draw(g, ...a); tex.needsUpdate = true; };
+  return {tex, redraw};
+}
+function panel(w, h, tex, frame = '#5a3a26') {
+  const b = box(w, h, 0.12, '#ffffff', {thick: 0.02}); const f = toon(frame);
+  b.material = [f, f, f, f, new THREE.MeshBasicMaterial({map: tex}), f]; return b;
+}
+const bigCup = () => { const g = new THREE.Group(); g.add(cyl(0.36, 0.26, 0.75, CREAM, {y: 0.4})); g.add(cyl(0.375, 0.34, 0.28, GREEN, {y: 0.4})); g.add(cyl(0.4, 0.38, 0.1, '#2b2b2e', {y: 0.82})); return g; };
+
 export function buildWorld() {
   const W = new THREE.Group();
-  const up = []; // per-frame updaters (t, cam)
   const chars = [];
+  const mk = (o, x, y, z, ry = 0) => { o.position.set(x, y, z); o.rotation.y = ry; W.add(o); return o; };
+  const person = (pal, hat, seed, x, y, z, glasses = false) => { const c = character({palette: pal, hat, glasses, seed}); c.position.set(x, y, z); W.add(c); chars.push(c); return c; };
+  const pendants = (cx, zz = -1, xs = [-3, 3]) => { for (const dx of xs) { W.add(cyl(0.02, 0.02, 0.8, '#2b2b2e', {x: cx + dx, y: 5.1, z: zz})); W.add(cyl(0.15, 0.45, 0.35, GREEN, {x: cx + dx, y: 4.6, z: zz, seg: 14})); const b = new THREE.Mesh(new THREE.SphereGeometry(0.14, 10, 8), new THREE.MeshBasicMaterial({color: '#fff1c0'})); b.position.set(cx + dx, 4.45, zz); W.add(b); } };
 
-  // ======== NIGHT CITY ========
-  W.add(street(LOC.night, {lit: true, seed: 11}));
-  const towerN = tower({lit: true}); towerN.position.set(LOC.night, 0, -40); W.add(towerN);
-  const moon = new THREE.Mesh(new THREE.CircleGeometry(6, 32), new THREE.MeshBasicMaterial({color: '#f6ecc8', fog: false}));
-  moon.position.set(LOC.night - 60, 120, -150); W.add(moon);
-  const trafficN = dressStreet(W, LOC.night, {lit: true, seed: 11, chars, avoid: [LOC.night - 3]});
-  const welder1 = character({palette: 'welder', hat: 'cap', seed: 31}); welder1.position.set(LOC.night - 3, 0.25, 6.2); W.add(welder1); chars.push(welder1);
-  const spN = sparks(5, 160); W.add(spN);
-  // spark origins on the front face of the tower (z = -40 + 11)
-  const sparkOrigins = [[LOC.night - 5, 62, -28.6], [LOC.night + 6, 48, -28.6], [LOC.night - 2, 36, -28.6], [LOC.night + 4, 74, -28.6], [LOC.night + 11.2, 55, -36]];
-  for (let i = 0; i < 6; i++) { const c = cloud(LOC.night - 70 + i * 30, 95 + (i % 2) * 12, -120, 6, '#3d3f6b'); W.add(c); }
+  // ======== SHOP (hook) ========
+  const S = LOC.shop;
+  W.add(room(S, {w: 16, h: 5.5, d: 11, wall: '#d9c7a0', floor: '#8a5a3b', seed: 5}));
+  W.add(P.at(P.rug(7, 4, '#2f5d4a', '#e0b04a'), S + 1.5, 0.06, 1.5));
+  const counter = box(6.4, 1.1, 1.3, '#7a4f33', {x: S - 1, y: 0.6, z: -1.5}); W.add(counter);
+  W.add(box(6.6, 0.12, 1.5, '#e8dcc0', {x: S - 1, y: 1.2, z: -1.5}));
+  W.add(box(1.1, 0.7, 0.7, '#9aa0a8', {x: S - 3.2, y: 1.6, z: -1.7}), box(0.9, 0.25, 0.5, '#2b2b2e', {x: S - 3.2, y: 2.05, z: -1.7}));
+  for (let i = 0; i < 5; i++) W.add(P.at(P.mug(i % 2 ? GREEN : '#e8dcc0'), S - 2 + i * 0.5, 1.26, -1.2));
+  const cup = bigCup(); mk(cup, S - 0.4, 1.26, -1.1);
+  const tag = sign('$3,800,000', 1.9, 0.75, {bg: '#f2c12e', w: 560, h: 220, font: 'bold 96px Arial'}); mk(tag, S + 0.7, 2.1, -0.7);
+  W.add(box(0.04, 0.6, 0.04, '#2b2b2e', {x: S + 0.7, y: 1.55, z: -0.7}));
+  const wallSign = sign('STARBUCKS', 5.4, 1.5, {bg: GREEN, fg: CREAM, w: 760, h: 210, font: 'bold 110px Arial'}); mk(wallSign, S - 1, 4.05, -5.38);
+  const menu = sign('COFFEE', 2.2, 1.7, {bg: '#2b2b2e', fg: CREAM, w: 420, h: 320, font: 'bold 70px Arial', sub: 'TEA  ·  BEANS'}); mk(menu, S + 4.4, 3.2, -5.4);
+  W.add(P.at(P.bookshelf(7, 2.6, 2.8), S - 5.6, 0.05, -5.1), P.at(P.bookshelf(8, 2.6, 2.8), S + 1.8, 0.05, -5.1));
+  W.add(P.at(P.wallClock(), S + 6.3, 4.5, -5.4));
+  for (const [x, z] of [[S + 3.2, 2.2], [S - 4.2, 2.6], [S + 5.4, 0.6]]) { W.add(P.at(P.desk(1.1, '#6b4430'), x, 0.05, z), P.at(P.chair('#2f5d4a'), x - 0.8, 0.05, z, 1.2), P.at(P.mug('#e8dcc0'), x, 1.06, z)); }
+  pendants(S, 0, [-4, 0, 4]);
+  person('green', 'none', 101, S - 2.8, 1.18, -2.5);
+  person('red', 'cap', 102, S + 2.2, 0.05, 0.0); person('teal', 'none', 103, S + 5.0, 0.05, -2.8); person('mustard', 'bowler', 104, S - 4.8, 0.05, 0.4, true);
 
-  // ======== DAY CITY ========
-  W.add(street(LOC.day, {seed: 23}));
-  const towerD = tower(); towerD.position.set(LOC.day, 0, -40); W.add(towerD);
-  const trafficD = dressStreet(W, LOC.day, {seed: 23, chars, avoid: [LOC.day - 35, LOC.day + 20.5, LOC.day + 18.3]});
-  dressPlaza(W, LOC.day, chars);
-  // plaza + NOW OPEN banner on two poles
-  W.add(ground(40, 30, '#d8cdb8', {x: LOC.day, z: -22, seed: 5, repeat: 5}));
-  const banner = sign('NOW OPEN', 9, 2.4, {bg: '#c43d32', fg: '#fff4dc', font: 'bold 120px Arial, sans-serif', w: 768, h: 200});
-  banner.position.set(LOC.day, 6.2, -6); W.add(banner);
-  W.add(cyl(0.12, 0.14, 7.4, '#3a3a3a', {x: LOC.day - 4.7, y: 3.7, z: -6}), cyl(0.12, 0.14, 7.4, '#3a3a3a', {x: LOC.day + 4.7, y: 3.7, z: -6}));
-  for (let i = 0; i < 7; i++) W.add(cloud(LOC.day - 80 + i * 28, 100 + (i % 3) * 10, -130, 7));
-  // CTA billboard by the street (in-world label)
-  const bill = sign('LIKE  +  SUBSCRIBE', 7.5, 2.6, {bg: '#f2e6cc', w: 900, h: 300, font: 'bold 104px Arial, sans-serif'});
-  bill.position.set(LOC.day - 35.5, 4.2, 4.2); W.add(bill);
-  W.add(cyl(0.1, 0.1, 3, '#3a3a3a', {x: LOC.day - 38.5, y: 1.5, z: 4.2}), cyl(0.1, 0.1, 3, '#3a3a3a', {x: LOC.day - 32.5, y: 1.5, z: 4.2}));
-  const host = character({palette: 'clerk', hat: 'bowler', seed: 41}); host.position.set(LOC.day - 35.0, 0.25, 6.4); W.add(host); chars.push(host);
-  // storm: rain + dark clouds (only during the storm shot)
-  const rainGeo = new THREE.BufferGeometry(); const RN = 900; const rp = new Float32Array(RN * 6); rainGeo.setAttribute('position', new THREE.BufferAttribute(rp, 3));
-  const rain = new THREE.LineSegments(rainGeo, new THREE.LineBasicMaterial({color: '#d7e3ef', transparent: true, opacity: 0.55}));
-  const rr = rng(77); const rs = Array.from({length: RN}, () => [rr(), rr(), rr()]);
-  W.add(rain);
-  const stormClouds = new THREE.Group(); for (let i = 0; i < 9; i++) stormClouds.add(cloud(LOC.day - 70 + i * 18, 60 + (i % 3) * 10, -70 + (i % 2) * 10, 8, '#59606e')); W.add(stormClouds);
-  // newsstand for the closing shot (morning)
-  const stand = new THREE.Group();
-  stand.add(box(4, 2.4, 1.6, '#2f5d62', {y: 1.2}));
-  stand.add(box(4.6, 0.2, 2.2, '#c43d32', {y: 2.5}));
-  const mag = sign('1995', 1.3, 1.7, {bg: '#f4ead4', w: 260, h: 340, font: 'bold 92px Arial, sans-serif', sub: 'THE SECRET FIX'});
-  mag.position.set(-0.8, 1.4, 0.86); stand.add(mag);
-  const mag2 = sign('NEWS', 1.1, 1.5, {bg: '#e6d39a', w: 220, h: 300, font: 'bold 70px Arial, sans-serif'}); mag2.position.set(0.9, 1.3, 0.86); stand.add(mag2);
-  stand.position.set(LOC.day + 20.5, 0.25, 5.8); W.add(stand);
-  const reader = character({palette: 'official', hat: 'none', glasses: true, seed: 51}); reader.position.set(LOC.day + 18.3, 0.25, 7.2); W.add(reader); chars.push(reader);
+  // ======== SEATTLE STREET (s03, s10) ========
+  const D = LOC.day;
+  W.add(street(D, {seed: 23}));
+  const traffic = dressStreet(W, D, {seed: 23, chars, avoid: [D - 5, D + 6]});
+  W.add(facade({w: 26, h: 10, color: '#a98a6a', cols: 5, rows: 2, door: false, seed: 91}).translateX(D).translateZ(3));
+  W.add(box(26, 10, 8, '#8f6c5e', {x: D, y: 5, z: -1.4, thick: 0.04}));
+  mk(cafeFront('STARBUCKS', '#4f8a4a'), D - 6, 0, 3.75);
+  mk(cafeFront('IL GIORNALE', '#d9a441', '#f2e6cc', '#2b2b2e'), D + 6, 0, 3.75);
+  for (let i = 0; i < 6; i++) W.add(cloud(D - 80 + i * 30, 100 + (i % 3) * 10, -130, 7));
+  const schultz = character({palette: 'green', hat: 'none', seed: 111}); W.add(schultz); chars.push(schultz);
+  const clip = box(0.35, 0.45, 0.03, '#f7f0de', {thick: 0.01}); clip.position.set(0.18, -0.4, 0.06); schultz.userData.armR.add(clip);
 
-  // ======== OFFICE (rules + student) ========
+  // ======== OFFICE (s04, s05) ========
   const O = LOC.office;
   W.add(room(O, {w: 16, h: 5.5, d: 11, wall: '#bfe0db', seed: 8}));
   const desk = new THREE.Group();
   desk.add(box(4.2, 0.18, 2, '#8a5a3b', {y: 1.05}));
   for (const [x, z] of [[-1.9, -0.8], [1.9, -0.8], [-1.9, 0.8], [1.9, 0.8]]) desk.add(box(0.15, 1.0, 0.15, '#6b4430', {x, y: 0.5, z}));
   desk.position.set(O - 2.5, 0, 0.5); W.add(desk);
-  // open rule book: page drawing shows a square with arrows at its flat sides
-  const bookTex = (() => {
-    const c = document.createElement('canvas'); c.width = 512; c.height = 320; const g = c.getContext('2d');
-    g.fillStyle = '#f7f0de'; g.fillRect(0, 0, 512, 320); g.strokeStyle = INK; g.lineWidth = 6; g.beginPath(); g.moveTo(256, 0); g.lineTo(256, 320); g.stroke();
-    g.fillStyle = INK; g.font = 'bold 34px Arial, sans-serif'; g.textAlign = 'center'; g.fillText('BUILDING', 128, 52); g.fillText('CODE', 128, 92);
-    g.font = 'bold 24px Arial'; g.fillText('WIND: FLAT SIDES', 384, 44);
-    g.strokeRect(344, 120, 80, 80); g.fillStyle = '#e0533d';
-    const ar = (x, y, rot) => { g.save(); g.translate(x, y); g.rotate(rot); g.beginPath(); g.moveTo(-30, -7); g.lineTo(10, -7); g.lineTo(10, -16); g.lineTo(30, 0); g.lineTo(10, 16); g.lineTo(10, 7); g.lineTo(-30, 7); g.fill(); g.restore(); };
-    ar(310, 160, 0); ar(458, 160, Math.PI); ar(384, 90, Math.PI / 2); ar(384, 230, -Math.PI / 2);
-    for (let i = 0; i < 6; i++) { g.fillStyle = '#bcae92'; g.fillRect(30, 130 + i * 26, 190, 8); }
-    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
-  })();
-  const book = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.06, 1.0), [toon('#7a3b33'), toon('#7a3b33'), toon('#ffffff', bookTex), toon('#7a3b33'), toon('#7a3b33'), toon('#7a3b33')]);
-  ink(book, 0.01, true); book.position.set(O - 3.4, 1.18, 0.7); book.rotation.y = 0.15; W.add(book);
-  // model tower on the desk
-  const MX = O - 1.6, MY = 1.14, MZ = 0.4;
-  const model = tower(); model.scale.setScalar(0.008); model.position.set(MX, MY, MZ); W.add(model);
-  const AY = MY + 0.55;
-  const sideArrows = new THREE.Group();
-  for (const [x, z] of [[-0.62, 0], [0.62, 0], [0, 0.62], [0, -0.62]]) {
-    const a = arrow('#4f86b8', 0.4); a.position.set(MX + x, AY, MZ + z);
-    a.lookAt(new THREE.Vector3(MX, AY, MZ)); a.rotateY(-Math.PI / 2);
-    sideArrows.add(a);
-  }
-  W.add(sideArrows);
-  const cornerArrow = arrow('#e0533d', 0.55); cornerArrow.position.set(MX + 0.62, AY, MZ + 0.62); cornerArrow.lookAt(new THREE.Vector3(MX, AY, MZ)); cornerArrow.rotateY(-Math.PI / 2); W.add(cornerArrow);
-  // chalkboard with +40%
-  const chalk = document.createElement('canvas'); chalk.width = 640; chalk.height = 360; const cg = chalk.getContext('2d');
-  const chalkTex = new THREE.CanvasTexture(chalk); chalkTex.colorSpace = THREE.SRGBColorSpace;
-  const drawChalk = (p) => {
-    cg.fillStyle = '#2f4a3a'; cg.fillRect(0, 0, 640, 360); cg.strokeStyle = '#8a5a3b'; cg.lineWidth = 22; cg.strokeRect(0, 0, 640, 360);
-    cg.fillStyle = '#f2ead6'; cg.font = 'bold 40px Arial, sans-serif'; cg.textAlign = 'center'; cg.fillText('CORNER WINDS', 320, 80);
-    cg.save(); cg.globalAlpha = p; cg.font = 'bold 150px Arial, sans-serif'; cg.fillStyle = '#ffd66b'; cg.fillText('+40%', 320, 250); cg.restore();
-    chalkTex.needsUpdate = true;
-  };
-  drawChalk(0);
-  const board = box(4.4, 2.5, 0.12, '#ffffff', {thick: 0.02});
-  board.material = [toon('#5a3a26'), toon('#5a3a26'), toon('#5a3a26'), toon('#5a3a26'), new THREE.MeshBasicMaterial({map: chalkTex}), toon('#5a3a26')];
-  board.position.set(O + 3.2, 2.9, -5.35); W.add(board);
   dressOffice(W, O, chars);
-  const student = character({palette: 'student', hat: 'cap', glasses: true, seed: 61}); student.position.set(O + 1.2, 0.05, -3.2); W.add(student); chars.push(student);
-  // window + plant (foreground blur object)
-  const win = sign('', 2.4, 2.0, {bg: '#bfe3f5', border: true}); win.position.set(O - 5, 3.1, -5.4); W.add(win);
-  const plant = new THREE.Group(); plant.add(cyl(0.35, 0.28, 0.7, '#b35a3a', {y: 0.35})); for (let i = 0; i < 6; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.35, 10, 8), toon('#4f8a4a')); l.position.set(Math.cos(i) * 0.3, 0.9 + (i % 3) * 0.25, Math.sin(i) * 0.3); ink(l, 0.02, false); plant.add(l); }
-  plant.position.set(O - 5.6, 0.05, 3.2); W.add(plant);
+  const offCup = bigCup(); offCup.scale.setScalar(0.75); mk(offCup, O - 2.55, 1.14, 0.5);
+  const forSale = sign('FOR SALE', 1.1, 0.4, {bg: '#c43d32', fg: '#fff4dc', w: 450, h: 165, font: 'bold 80px Arial'}); mk(forSale, O - 2.55, 1.5, 1.0);
+  const wallStar = sign('STARBUCKS', 3.2, 0.9, {bg: GREEN, fg: CREAM, w: 640, h: 180, font: 'bold 96px Arial'}); mk(wallStar, O - 6.0, 3.6, -5.4);
+  const price = sign('$3.8 MILLION', 3.6, 1.1, {bg: '#f2c12e', w: 720, h: 220, font: 'bold 100px Arial'}); mk(price, O - 2.5, 4.0, -5.38);
+  const hurry = sign('FIND IT FAST', 2.6, 0.8, {bg: '#c43d32', fg: '#fff4dc', w: 600, h: 190, font: 'bold 78px Arial'}); mk(hurry, O + 1.6, 3.0, -5.38);
+  const founder = person('official', 'bowler', 121, O - 3.5, 0.05, 2.0, true);
 
-  // ======== YARD (bolts instead of welds) ========
+  // ======== BOARDROOM (s06-s08) ========
+  const B = LOC.board;
+  W.add(room(B, {w: 16, h: 5.5, d: 11, wall: '#c9d7e6', floor: '#6b4a36', seed: 31}));
+  W.add(P.at(P.rug(8, 5, '#3e5a7a', '#d9a441'), B, 0.06, -0.4));
+  W.add(box(7.4, 0.14, 2.3, '#7a4f33', {x: B, y: 1.02, z: -3.4}));
+  for (const [x, z] of [[-3.3, -4.3], [3.3, -4.3], [-3.3, -2.5], [3.3, -2.5]]) W.add(box(0.2, 1.0, 0.2, '#5a3a26', {x: B + x, y: 0.5, z}));
+  W.add(P.at(P.papers(8, 41), B - 1.5, 1.1, -3.6), P.at(P.papers(6, 42), B + 0.8, 1.1, -3.2), P.at(P.mug('#c43d32'), B - 0.2, 1.1, -3.5), P.at(P.mug('#2f6db3'), B + 2.0, 1.1, -3.8), P.at(P.deskLamp(), B - 3.0, 1.1, -3.9));
+  W.add(P.at(P.bookshelf(9, 2.6, 2.8), B - 6.0, 0.05, -5.1), P.at(P.filingCabinet(), B + 7.0, 0.05, -5.0), P.at(P.filingCabinet('#8f7d6a'), B + 7.7, 0.05, -5.0));
+  W.add(P.at(P.wallClock(), B + 0.5, 4.6, -5.4)); pendants(B, -0.4, [-3.5, 3.5]);
+  const gauge = boardTex(360, 520, (g, p) => {
+    g.fillStyle = '#f4ead4'; g.fillRect(0, 0, 360, 520); g.strokeStyle = INK; g.lineWidth = 10; g.strokeRect(5, 5, 350, 510);
+    g.fillStyle = INK; g.font = 'bold 44px Arial'; g.textAlign = 'center'; g.fillText('MONEY RAISED', 180, 62);
+    g.fillStyle = '#d8d0bc'; g.fillRect(120, 100, 120, 380); g.fillStyle = '#4f8a4a'; g.fillRect(120, 480 - 380 * p, 120, 380 * p);
+    g.strokeStyle = INK; g.lineWidth = 8; g.strokeRect(120, 100, 120, 380);
+    g.fillStyle = INK; g.font = 'bold 36px Arial'; g.textAlign = 'left'; g.fillText('$3.8M', 252, 124); g.fillText('0', 252, 482);
+  });
+  const gaugeBoard = panel(2.4, 3.4, gauge.tex); mk(gaugeBoard, B + 3.9, 3.0, -5.38);
+  const cal = boardTex(360, 300, (g) => { g.fillStyle = '#f7f0de'; g.fillRect(0, 0, 360, 300); g.fillStyle = '#c43d32'; g.fillRect(0, 0, 360, 90); g.fillStyle = '#fff'; g.font = 'bold 64px Arial'; g.textAlign = 'center'; g.fillText('AUGUST', 180, 66); g.fillStyle = INK; g.font = 'bold 120px Arial'; g.fillText('1987', 180, 220); });
+  cal.redraw(); const calBoard = panel(2.4, 2.0, cal.tex, '#2b2b2e'); mk(calBoard, B - 3.6, 3.3, -5.38);
+  const nameplate = sign('BILL GATES SR.', 1.5, 0.4, {bg: '#f2e6cc', w: 600, h: 160, font: 'bold 58px Arial'}); mk(nameplate, B + 2.4, 2.35, -1.0);
+  const inv1 = person('clerk', 'top', 131, B - 3.2, 0.05, -1.1), inv2 = person('red', 'none', 132, B - 0.6, 0.05, -1.1, true), inv3 = person('mustard', 'bowler', 133, B + 0.9, 0.05, -1.1);
+  const gates = person('official', 'none', 134, B + 2.4, 0.05, -1.5, true);
+
+  // ======== ROASTING YARD (s09) ========
   const Y = LOC.yard;
-  W.add(ground(60, 50, '#b39a72', {x: Y, z: -5, seed: 14, repeat: 8}));
-  W.add(facade({w: 20, h: 9, color: '#a86f5c', cols: 4, rows: 2, door: true, seed: 71}).translateX(Y).translateZ(-8));
-  W.add(box(20, 9, 10, '#8f6c5e', {x: Y, y: 4.5, z: -13.2, thick: 0.04}));
-  for (let i = 0; i < 3; i++) for (let j = 0; j < 2 + (i % 2); j++) W.add(crate('BOLTS', {x: Y + 1.4 + i * 1.3, y: 0.6 + j * 1.2, z: -2.2 + (i % 2) * 0.2, ry: (i - 1) * 0.08}));
-  W.add(crate('WELDS', {x: Y - 2.6, y: 0.6, z: -1.6, ry: 0.25, color: '#9a8a7a', stamp: 'SWAPPED'}));
-  const costSign = sign('BOLTS COST LESS', 3.8, 1.0, {bg: '#e6d39a', w: 760, h: 200, font: 'bold 78px Arial, sans-serif'}); costSign.position.set(Y + 2.7, 4.6, -2.0); W.add(costSign);
-  W.add(cyl(0.07, 0.07, 4.1, '#3a3a3a', {x: Y + 1.0, y: 2.05, z: -2.05}), cyl(0.07, 0.07, 4.1, '#3a3a3a', {x: Y + 4.4, y: 2.05, z: -2.05}));
-  dressYard(W, Y, chars);
-  const engineer = character({palette: 'engineer', hat: 'bowler', glasses: true, seed: 71}); engineer.position.set(Y + 0.0, 0.05, 0.6); W.add(engineer); chars.push(engineer);
-  const clip = box(0.35, 0.45, 0.03, '#d8c9a8', {thick: 0.01}); clip.position.set(0.18, -0.4, 0.06); engineer.userData.armR.add(clip);
+  W.add(ground(70, 50, '#b39a72', {x: Y, z: -5, seed: 14, repeat: 8}));
+  W.add(facade({w: 22, h: 9, color: '#a86f5c', cols: 4, rows: 2, door: true, seed: 71}).translateX(Y).translateZ(-8));
+  W.add(box(22, 9, 10, '#8f6c5e', {x: Y, y: 4.5, z: -13.2, thick: 0.04}));
+  const plantSign = sign('ROASTING PLANT', 8, 1.3, {bg: GREEN, fg: CREAM, w: 900, h: 150, font: 'bold 84px Arial'}); mk(plantSign, Y, 7.7, -7.1);
+  W.add(cyl(1.0, 1.2, 14, '#9a7a68', {x: Y + 8.5, y: 7, z: -9.5, seg: 14}), cyl(1.15, 1.15, 0.5, '#6b4a3a', {x: Y + 8.5, y: 14.2, z: -9.5, seg: 14}));
+  for (let i = 0; i < 3; i++) for (let j = 0; j < 2 + (i % 2); j++) W.add(crate('COFFEE', {x: Y - 7 + i * 1.3, y: 0.6 + j * 1.2, z: -3.2 + (i % 2) * 0.2, ry: (i - 1) * 0.08, color: '#c8a56a'}));
+  for (let i = 0; i < 3; i++) { W.add(P.at(P.pallet(), Y + 6 + i * 1.4, 0.05, -3.4)); W.add(P.at(P.barrel([GREEN, '#c43d32', '#d9a441'][i]), Y + 6 + i * 1.4, 0.2, -3.4)); }
+  W.add(P.at(P.cone(), Y - 4.4, 0.05, 3.4), P.at(P.cone(), Y + 5.4, 0.05, 3.0), P.at(P.fence(16), Y - 14, 0.05, -2, Math.PI / 2), P.at(P.fence(16), Y + 14, 0.05, -2, Math.PI / 2));
+  const truck = P.car(GREEN); truck.scale.set(1.5, 1.4, 1.3); mk(truck, Y - 11, 0, 4, 0.4);
+  const ts = sign('COFFEE CO.', 2.6, 0.6, {bg: CREAM, w: 520, h: 120, font: 'bold 64px Arial'}); mk(ts, Y - 10.4, 1.2, 5.35, 0.4);
+  for (let i = 0; i < 4; i++) W.add(P.at(P.tree(1.3, 740 + i), Y - 22 + i * 14, 0.05, -11));
+  person('mustard', 'cap', 733, Y + 4.2, 0.05, -1.2); person('red', 'cap', 734, Y - 5.0, 0.05, -1.4);
+  const popsY = [['THE NAME', Y - 4], ['THE PLANT', Y], ['6 STORES', Y + 4]].map(([txt, x]) => { const s = sign(txt, 3.3, 1.0, {bg: '#f2c12e', w: 660, h: 200, font: 'bold 88px Arial'}); mk(s, x, 2.9, 0.6); const p = cyl(0.06, 0.06, 2.6, '#3a3a3a', {x, y: 1.3, z: 0.55}); W.add(p); s.userData.pole = p; return s; });
+  const soldSign = sign('SOLD', 2.2, 1.0, {bg: '#c43d32', fg: '#fff4dc', w: 440, h: 200, font: 'bold 120px Arial'}); mk(soldSign, Y, 5.4, -7.1);
 
-  // ======== JOINT close-up ========
-  const J = LOC.joint;
-  W.add(room(J, {w: 22, h: 8, d: 12, wall: '#8a8fa3', floor: '#6a6570', seed: 19}));
-  const joint = (x, welded) => {
-    const g = new THREE.Group();
-    g.add(box(0.9, 7, 0.9, '#8d9199', {y: 3.5, thick: 0.03}));            // column
-    const b1 = box(0.7, 4.6, 0.7, '#9aa0a8', {thick: 0.03}); b1.position.set(-1.35, 2.2, 0); b1.rotation.z = -0.62; g.add(b1);
-    const b2 = box(0.7, 4.6, 0.7, '#9aa0a8', {thick: 0.03}); b2.position.set(1.35, 2.2, 0); b2.rotation.z = 0.62; g.add(b2);
-    g.add(box(2.6, 1.8, 0.14, '#b3b8bf', {y: 4.2, z: 0.5, thick: 0.02}));  // gusset plate
-    const bolts = [];
-    if (welded) {
-      const beadMat = new THREE.MeshBasicMaterial({color: '#e8902e'});
-      const bead = new THREE.Group();
-      for (const [bw, bh, bx, by] of [[2.7, 0.1, 0, 0.92], [2.7, 0.1, 0, -0.92], [0.1, 1.9, 1.32, 0], [0.1, 1.9, -1.32, 0], [0.1, 1.2, -0.45, -0.3], [0.1, 1.2, 0.45, -0.3]]) {
-        const m = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, 0.08), beadMat); m.position.set(bx, by, 0); bead.add(m);
-      }
-      bead.position.set(0, 4.2, 0.6); g.add(bead); bead.material = beadMat; g.userData.bead = bead;
-    } else {
-      for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) { const b = cyl(0.11, 0.11, 0.14, '#4b4e55', {x: -0.9 + i * 0.6, y: 3.6 + j * 0.55, z: 0.62, seg: 6, thick: 0.012}); b.rotation.x = Math.PI / 2; g.add(b); bolts.push(b); }
-    }
-    g.userData.bolts = bolts;
-    g.position.set(x, 0, -3); return g;
-  };
-  dressJoint(W, J, chars);
-  const jW = joint(J - 3.2, true), jB = joint(J + 3.2, false); W.add(jW, jB);
-  const sW = sign('WELDED', 2.6, 0.8, {bg: '#e6d39a', w: 600, h: 180, font: 'bold 96px Arial, sans-serif'}); sW.position.set(J - 3.2, 6.6, -2.4); W.add(sW);
-  const sB = sign('BOLTED', 2.6, 0.8, {bg: '#e6d39a', w: 600, h: 180, font: 'bold 96px Arial, sans-serif'}); sB.position.set(J + 3.2, 6.6, -2.4); W.add(sB);
-  const lampJ = new THREE.Mesh(new THREE.SphereGeometry(0.35, 12, 8), new THREE.MeshBasicMaterial({color: '#ffe2a6'})); lampJ.position.set(J, 7.0, -1); W.add(lampJ); W.add(cyl(0.03, 0.03, 1.2, '#2a2a2a', {x: J, y: 7.6, z: -1}));
-
-  // ======== WEATHER ROOM ========
-  const R = LOC.weather;
-  W.add(room(R, {w: 16, h: 5.5, d: 11, wall: '#c9dbef', floor: '#8a6a4e', seed: 27}));
-  const mapC = document.createElement('canvas'); mapC.width = 800; mapC.height = 520; const mg = mapC.getContext('2d');
-  const mapTex = new THREE.CanvasTexture(mapC); mapTex.colorSpace = THREE.SRGBColorSpace; mapTex.anisotropy = 8;
-  const drawMap = (pIn, pTurn, t) => {
-    mg.fillStyle = '#7fb3cf'; mg.fillRect(0, 0, 800, 520);
-    mg.fillStyle = '#e8dcb8'; mg.strokeStyle = INK; mg.lineWidth = 5;
-    mg.beginPath(); mg.moveTo(0, 0); mg.lineTo(420, 0); mg.lineTo(400, 70); mg.lineTo(360, 130); mg.lineTo(330, 160); mg.lineTo(300, 230); mg.lineTo(250, 300); mg.lineTo(230, 380); mg.lineTo(170, 470); mg.lineTo(120, 520); mg.lineTo(0, 520); mg.closePath(); mg.fill(); mg.stroke();
-    mg.fillStyle = '#c43d32'; mg.beginPath(); mg.arc(335, 150, 12, 0, 7); mg.fill(); mg.stroke();
-    mg.fillStyle = INK; mg.font = 'bold 30px Arial, sans-serif'; mg.textAlign = 'right'; mg.fillText('NEW YORK', 318, 150);
-    mg.textAlign = 'center'; mg.font = 'bold 40px Arial, sans-serif'; mg.fillText('FORECAST', 620, 52);
-    // storm path: from south-east toward New York, then bending east (away)
-    const start = [600, 480], mid = [430, 230], away = [720, 90];
-    const sx = start[0] + (mid[0] - start[0]) * pIn + (away[0] - mid[0]) * pTurn;
-    const sy = start[1] + (mid[1] - start[1]) * pIn + (away[1] - mid[1]) * pTurn;
-    mg.strokeStyle = '#c43d32'; mg.lineWidth = 6; mg.setLineDash([16, 12]); mg.beginPath(); mg.moveTo(start[0], start[1]); mg.lineTo(start[0] + (mid[0] - start[0]) * pIn, start[1] + (mid[1] - start[1]) * pIn);
-    if (pTurn > 0) mg.lineTo(sx, sy); mg.stroke(); mg.setLineDash([]);
-    mg.save(); mg.translate(sx, sy); mg.rotate(-t * 3);
-    mg.fillStyle = '#ffffff'; mg.strokeStyle = INK; mg.lineWidth = 4;
-    for (let k = 0; k < 3; k++) { mg.rotate(2.09); mg.beginPath(); mg.arc(14, 0, 26, Math.PI * 0.9, Math.PI * 1.9); mg.lineWidth = 12; mg.strokeStyle = '#ffffff'; mg.stroke(); }
-    mg.beginPath(); mg.arc(0, 0, 12, 0, 7); mg.fillStyle = '#ffffff'; mg.fill(); mg.lineWidth = 4; mg.strokeStyle = INK; mg.stroke(); mg.restore();
-    mg.fillStyle = INK; mg.font = 'bold 26px Arial, sans-serif'; mg.textAlign = 'left'; mg.fillText('HURRICANE ELLA', sx + 34, sy + 10);
-    mapTex.needsUpdate = true;
-  };
-  drawMap(0, 0, 0);
-  const mapBoard = box(6.2, 4.0, 0.12, '#ffffff', {thick: 0.03});
-  mapBoard.material = [toon('#4a3a2e'), toon('#4a3a2e'), toon('#4a3a2e'), toon('#4a3a2e'), new THREE.MeshBasicMaterial({map: mapTex}), toon('#4a3a2e')];
-  mapBoard.position.set(R - 1.0, 2.9, -5.35); W.add(mapBoard);
-  const evac = sign('EVACUATION', 2.0, 1.4, {bg: '#f4ead4', w: 480, h: 336, font: 'bold 62px Arial, sans-serif', sub: 'PLAN'});
-  evac.position.set(R + 4.6, 1.75, -2.4); evac.rotation.y = -0.35; W.add(evac);
-  // easel legs
-  const legs = new THREE.Group(); legs.add(cyl(0.05, 0.05, 1.1, '#6b4430', {x: R + 4.15, y: 0.55, z: -2.55}), cyl(0.05, 0.05, 1.1, '#6b4430', {x: R + 5.05, y: 0.55, z: -2.85})); W.add(legs);
-  dressWeather(W, R, chars);
-  const off1 = character({palette: 'official', hat: 'top', seed: 81}); off1.position.set(R - 2.4, 0.05, 0.0); W.add(off1); chars.push(off1);
-  const eng2 = character({palette: 'engineer', hat: 'bowler', glasses: true, seed: 72}); eng2.position.set(R + 1.2, 0.05, 0.4); W.add(eng2); chars.push(eng2);
-  const plant2 = plant.clone(); plant2.position.set(R + 6.2, 0.05, 3.4); W.add(plant2);
+  // ======== ROW OF SHOPS (s02, s11) ========
+  const R = LOC.row, NS = 24;
+  W.add(ground(420, 220, '#9c958a', {x: R + 100, z: 20, seed: 4, repeat: 30}));
+  W.add(box(320, 0.05, 8, '#6e6670', {x: R + 80, y: 0.03, z: 12, edges: false, thick: 0.001}));
+  W.add(sidewalk(320, {x: R + 80, z: 5.5, w: 4}));
+  const shops = [];
+  for (let i = 0; i < NS; i++) {
+    const g = new THREE.Group(); g.position.set(R + i * 8.4, 0, 0);
+    g.add(cafeFront('STARBUCKS', i % 2 ? '#4f8a4a' : '#2f6d4a'));
+    g.add(box(7.4, 6 + (i % 3) * 2, 6, ['#b8775e', '#c98f6b', '#a86f5c'][i % 3], {y: 3 + (i % 3), z: -3.2, thick: 0.03}));
+    W.add(g); shops.push(g);
+    if (i % 2 === 0) W.add(P.at(P.tree(1.0, 300 + i), R + i * 8.4 + 3.9, 0.25, 6.6));
+    if (i % 3 === 0) W.add(lampPost(R + i * 8.4 - 3.9, 6.2, 5));
+  }
+  for (let i = 0; i < 12; i++) { const h = 20 + (i % 5) * 9; W.add(box(14, h, 12, ['#b9c3c9', '#a9b4bb', '#c4cdd2'][i % 3], {x: R - 20 + i * 24, y: h / 2, z: -40 - (i % 2) * 10, thick: 0.05})); }
+  for (let i = 0; i < 9; i++) W.add(cloud(R - 40 + i * 30, 90 + (i % 3) * 10, -110, 7));
+  const seattle = sign('SEATTLE', 5.2, 1.4, {bg: '#2f6db3', fg: '#fff', w: 700, h: 190, font: 'bold 100px Arial'}); mk(seattle, R + 14, 5.0, 7.4); W.add(cyl(0.08, 0.08, 4.2, '#3a3a3a', {x: R + 14, y: 2.1, z: 7.4}));
+  const nums = [1, 2, 3, 4, 5, 6].map((n, i) => { const s = sign(String(n), 1.3, 1.3, {bg: '#c43d32', fg: '#fff', w: 220, h: 220, font: 'bold 150px Arial'}); mk(s, R + i * 8.4, 6.0, 0.6); return s; });
+  const check = sign('$3,800,000', 15, 5.4, {bg: '#f4ead4', w: 1200, h: 430, font: 'bold 190px Arial', sub: 'PAY TO: STARBUCKS OWNERS'}); mk(check, R + 52, 16, 12);
+  for (let i = 0; i < 6; i++) person(['green', 'red', 'teal', 'clerk', 'mustard', 'pink'][i], i % 2 ? 'cap' : 'none', 500 + i, R + 4 + i * 8.4, 0.25, 2.4 + (i % 2) * 0.6);
 
   // ======== per-frame update ========
   const update = (t, cam, shot) => {
     for (const c of chars) c.userData.update(t, cam.position);
-    trafficN(t, cam); trafficD(t, cam);
-    // hook: sparks on tower; night shot: sparks after "welders"
-    const sparkOn = shot === 'hook' ? 1 : shot === 'night' ? ease(t, wordT('night', 6), wordT('night', 6) + 0.5) : 0;
-    spN.visible = sparkOn > 0.01; spN.userData.update(t, sparkOrigins, sparkOn);
-    // office windows go dark after "offices emptied"
-    towerN.userData.sideMat.emissiveIntensity = shot === 'night' ? 0.55 - 0.45 * ease(t, wordT('night', 5), wordT('night', 5) + 0.8) : 0.55;
-    // rules: only side arrows; but: corner arrow + +40%
-    cornerArrow.visible = t > wordT('but', 5);
-    cornerArrow.scale.setScalar(Math.max(0.001, ease(t, wordT('but', 5), wordT('but', 5) + 0.5)));
-    drawChalkIf(t);
-    // storm
-    const storm = shot === 'storm';
-    rain.visible = storm; stormClouds.visible = storm;
-    if (storm) {
-      for (let i = 0; i < RN; i++) {
-        const [a, b, c] = rs[i];
-        const x = cam.position.x + (a - 0.5) * 40, z = cam.position.z - 2 - b * 30;
-        const y = ((c * 40 - t * 22) % 40 + 40) % 40;
-        rp[i * 6] = x; rp[i * 6 + 1] = y; rp[i * 6 + 2] = z; rp[i * 6 + 3] = x - 0.15; rp[i * 6 + 4] = y + 0.9; rp[i * 6 + 5] = z;
-      }
-      rainGeo.attributes.position.needsUpdate = true;
-      towerD.rotation.z = Math.sin(t * 2.3) * 0.004;
-    } else towerD.rotation.z = 0;
-    // joint: weld glow pulses; bolts tremble on "only as strong as the bolts"
-    jW.userData.bead.material.color.setHSL(0.075, 0.85, 0.5 + Math.sin(t * 6) * 0.05);
-    const shake = ease(t, wordT('yousee', 11), wordT('yousee', 11) + 0.4) * (1 - ease(t, wordT('yousee', 19) - 0.4, wordT('yousee', 19)));
-    jB.userData.bolts.forEach((b, i) => { b.position.z = 0.62 + Math.sin(t * 40 + i) * 0.03 * shake; });
-    // weather map
-    if (shot === 'ella' || shot === 'so') drawMap(ease(t, wordT('ella', 3), wordT('ella', 8)), ease(t, wordT('so', 6), wordT('so', 10)), t);
-    evac.visible = t > wordT('ella', 10); legs.visible = evac.visible; evac.scale.setScalar(Math.max(0.001, ease(t, wordT('ella', 10), wordT('ella', 10) + 0.5)));
-    // host waves during CTA
-    host.userData.armR.rotation.z = shot === 'cta' ? 2.4 + Math.sin(t * 8) * 0.35 : 0;
-    student.userData.armR.rotation.z = (shot === 'but') ? 1.9 : 0;
+    traffic(t, cam);
+    // hook: price tag pops on "three"
+    pop(tag, t, wordT('hook', 4)); tag.visible = shot === 'hook' ? t >= wordT('hook', 4) : true;
+    // schultz moves between locations
+    const sp = schultz.position;
+    if (shot === 's03') sp.set(cam.position.x + 0.7, 0.25, 6.4);
+    else if (shot === 's04' || shot === 's05') sp.set(O - 1.6, 0.05, 2.0);
+    else if (shot === 's06' || shot === 's07' || shot === 's08') sp.set(B - 3.8, 0.05, 0.9);
+    else if (shot === 's09') sp.set(Y - 1.6, 0.05, 2.4);
+    else if (shot === 's10') sp.set(D - 3.4, 0.25, 6.5);
+    else sp.set(D - 3.6, 0.25, 6.4);
+    schultz.userData.armR.rotation.z = shot === 's08' ? (t > wordT('s08', 6) ? 2.4 : 0) : shot === 's10' ? 2.2 + Math.sin(t * 5) * 0.15 : shot === 's05' ? 0.3 : 0;
+    founder.userData.armR.rotation.z = shot === 's04' && t > wordT('s04', 5) ? 1.3 : 0;
+    // s02 numbers
+    nums.forEach((n, i) => pop(n, t, wordT('s02', 3.6) + i * 0.09, 1));
+    // s05
+    pop(hurry, t, wordT('s05', 11)); hurry.visible = shot === 's05' ? t >= wordT('s05', 11) : false;
+    pop(price, t, wordT('s05', 3)); price.visible = shot === 's05' ? t >= wordT('s05', 3) : shot !== 's04';
+    // gauge fills slowly, then complete
+    const gp = shot === 's06' ? 0.5 * ease(t, wordT('s06', 4), wordT('s06', 8)) : shot === 's07' ? 0.5 + 0.1 * ease(t, wordT('s07', 6), wordT('s07', 13)) : shot === 's08' ? 0.6 + 0.4 * ease(t, wordT('s08', 5), wordT('s08', 8.5)) : 0;
+    if (gp !== gauge._last) { gauge.redraw(gp); gauge._last = gp; }
+    // s08 calendar
+    pop(calBoard, t, wordT('s08', 1)); calBoard.visible = shot === 's08' ? t >= wordT('s08', 1) : false;
+    // s09 pop signs
+    popsY.forEach((s, i) => { const t0 = wordT('s09', [3, 6, 9][i]); pop(s, t, t0); s.userData.pole.visible = t >= t0; });
+    pop(soldSign, t, wordT('s09', 1)); soldSign.visible = t >= wordT('s09', 1);
+    // s11: shops multiply, check appears
+    shops.forEach((g, i) => { if (i < 6) return; const t0 = wordT('s11', 4) + (i - 6) * 0.05; const k = shot === 's11' ? ease(t, t0, t0 + 0.4) : 0; g.visible = k > 0.01; g.scale.set(1, Math.max(0.001, k), 1); });
+    pop(check, t, wordT('s11', 9)); check.visible = shot === 's11' ? t >= wordT('s11', 9) : false;
   };
-  let lastChalk = -1;
-  function drawChalkIf(t) { const p = ease(t, wordT('but', 12), wordT('but', 12) + 0.5); if (Math.abs(p - lastChalk) > 0.02) { drawChalk(p); lastChalk = p; } }
-
   return {group: W, update};
 }

@@ -56,6 +56,7 @@ export const PALETTES = {
   teal: {jacket: '#2f8f8a', jacket2: '#277873', tie: '#f07a2b', hair: '#2b1d17'},
   mustard: {jacket: '#d9a441', jacket2: '#bf8f36', tie: '#3e5a7a', hair: '#5a3a26'},
   pink: {jacket: '#d77a9c', jacket2: '#bf6687', tie: '#2f5d62', hair: '#6b4430'},
+  green: {jacket: '#f2ead6', jacket2: '#1e6b4a', tie: '#1e6b4a', hair: '#3b2a22'},
   navy: {jacket: '#2e3f6b', jacket2: '#26355a', tie: '#e0533d', hair: '#1f1a18'},
 };
 
