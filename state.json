@@ -1478,9 +1478,14 @@
         {
           "t": "2026-11-29T17:09:42Z",
           "msg": "🎙 Voice ban rahi hai… (~60 min baqi, phir render ~40 min)"
+        },
+        {
+          "t": "2026-11-29T17:18:33Z",
+          "msg": "✅ Check frames theek hain, 🖼 Thumbnail tayyar. Render GitHub par shuru ho raha hai (~40 min baqi)",
+          "image": "jobs/020-starbucks-sold/review/round1.jpg"
         }
       ],
-      "progress_count": 2,
+      "progress_count": 3,
       "decided_via": "dashboard",
       "decided_at": "2026-11-29T16:51:41Z"
     },
