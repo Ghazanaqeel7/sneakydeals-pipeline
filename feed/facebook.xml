@@ -6,6 +6,17 @@
 <description>Approved videos for the Sneaky Deals Facebook Page. Zap "Sneaky Deals -> Facebook" (RSS by Zapier -> Facebook Pages Create Page Video) reads this feed. n8n adds one item per publish day, right after feed/youtube.xml.</description>
 <!--ITEMS-->
 <item>
+<title>Red Bull Paid $13 Million Over Its Wings Slogan</title>
+<description><![CDATA[Red Bull never gave anyone wings, but it settled a $13 million lawsuit over its slogan and denied any wrongdoing. Buyers could claim $10 cash or $15 in product. Did you claim yours?
+
+#redbull #businesshistory]]></description>
+<link>https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/019-red-bull-wings/thumbnail.jpg</link>
+<guid isPermaLink="false">019-red-bull-wings</guid>
+<pubDate>Mon, 30 Nov 2026 01:59:23 GMT</pubDate>
+<enclosure url="https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/019-red-bull-wings.mp4" type="video/mp4" length="0"/>
+</item>
+
+<item>
 <title>McDonald's Secretly Collects Rent From Its Own Franchisees</title>
 <description><![CDATA[McDonald's does not only sell burgers. It owns the land under many of its restaurants and rents it to franchisees, and about a third of its revenue is rent. Did you know?
 
