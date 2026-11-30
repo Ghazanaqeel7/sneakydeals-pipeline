@@ -1575,9 +1575,13 @@
         {
           "t": "2026-11-30T07:01:42Z",
           "msg": "⏳ Render 50% (705/1405 frames). Baqi waqt: 2h 49m 48s"
+        },
+        {
+          "t": "2026-11-30T07:22:45Z",
+          "msg": "⏳ Render 75% (1066/1405 frames). Baqi waqt: 1h 21m 5s"
         }
       ],
-      "progress_count": 7,
+      "progress_count": 8,
       "decided_via": "dashboard",
       "decided_at": "2026-11-29T16:52:00Z",
       "run": "46365318880"
