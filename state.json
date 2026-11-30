@@ -1139,9 +1139,13 @@
         {
           "t": "2026-11-23T06:10:19Z",
           "msg": "📅 Is hafte 7 Shorts: Mon IKEA · Tue Domino's · Wed Pringles · Thu McDonald's real estate · Fri Heinz · Sat Red Bull · Sun Starbucks"
+        },
+        {
+          "t": "2026-11-30T06:10:38Z",
+          "msg": "📊 Hafta: 16 Shorts, 15K views total, subs 16 (+2)"
         }
       ],
-      "progress_count": 5
+      "progress_count": 6
     },
     "015-ikea-flat-pack": {
       "status": "video_approved",
