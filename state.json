@@ -1563,9 +1563,13 @@
           "t": "2026-11-30T06:17:44Z",
           "msg": "🖼 Thumbnail tayyar — ab GitHub par render shuru hoga (~40 min)",
           "image": "jobs/021-microsoft-saved-apple/thumbnail.jpg"
+        },
+        {
+          "t": "2026-11-30T06:18:38Z",
+          "msg": "🎞 Render shuru (GitHub). Andaza: ~30-50 min."
         }
       ],
-      "progress_count": 4,
+      "progress_count": 5,
       "decided_via": "dashboard",
       "decided_at": "2026-11-29T16:52:00Z",
       "run": "46365318880"
