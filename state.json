@@ -130,10 +130,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-11-10T22:12:49Z",
-          "msg": "🏷 Garam words: products, billions, doing, trick, viral, became, storytime, everyone"
-        },
-        {
           "t": "2026-11-10T22:12:50Z",
           "msg": "👀 RankZilla: \"DON'T CHECK THE SOUND 😭😭\" 18.5x chali"
         },
@@ -188,9 +184,13 @@
         {
           "t": "2026-11-23T08:24:04Z",
           "msg": "📈 Barh rahe topics (7 din): coca-cola (+4), pepsi (+2), toyota (+2), popeyes (+2)"
+        },
+        {
+          "t": "2026-11-30T09:13:02Z",
+          "msg": "🔎 Research update tayyar (dashboard → Research)"
         }
       ],
-      "progress_count": 24
+      "progress_count": 25
     },
     "003-pudding-guy-free-flights": {
       "status": "published",
