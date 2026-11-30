@@ -1,0 +1,77 @@
+{
+  "week": "2026-11-23",
+  "made": "2026-11-23T11:30:00+05:00",
+  "note": "Long-form paused by owner on 23 Nov: all 7 days are Shorts. Big-brand hidden-trick stories first (see docs/reviews/2026-11-23.md). All titles are drafts; fact-check each.",
+  "items": [
+    {
+      "day": "Mon 23 Nov",
+      "format": "short",
+      "topic": "IKEA's flat-pack furniture was born when an employee took the legs off a table to fit it in a car (1950s)",
+      "angle": "A famous brand's whole model came from one small packing problem",
+      "title": "IKEA's Flat Pack Idea Started With a Table That Wouldn't Fit",
+      "why": "Famous-brand hidden-trick hook (early signal: McDonald's 1.7K, Disney 1.4K). Verify before scripting.",
+      "status": "scripted",
+      "job": "015-ikea-flat-pack"
+    },
+    {
+      "day": "Tue 24 Nov",
+      "format": "short",
+      "topic": "Domino's 30-minutes-or-free guarantee was dropped in 1993 after a huge court verdict over a crash involving a delivery driver",
+      "angle": "A marketing promise that became a legal problem",
+      "title": "Domino's Promised 30 Minutes. A Court Verdict Ended It.",
+      "why": "Famous-brand hidden-trick hook (early signal: McDonald's 1.7K, Disney 1.4K). Verify before scripting.",
+      "status": "scripted",
+      "job": "016-dominos-30-minutes"
+    },
+    {
+      "day": "Wed 25 Nov",
+      "format": "short",
+      "topic": "Pringles inventor Fredric Baur asked for his ashes to be buried in a Pringles can",
+      "angle": "The weirdest ending to a famous product's story",
+      "title": "The Pringles Inventor Was Buried in a Pringles Can",
+      "why": "Famous-brand hidden-trick hook (early signal: McDonald's 1.7K, Disney 1.4K). Verify before scripting.",
+      "status": "scripted",
+      "job": "017-pringles-baur-can"
+    },
+    {
+      "day": "Thu 26 Nov",
+      "format": "short",
+      "topic": "McDonald's first CFO built the company on real estate, not burgers (Franchise Realty Corporation)",
+      "angle": "The hidden business under the biggest brand",
+      "title": "McDonald's Is Secretly a Real Estate Company",
+      "why": "Famous-brand hidden-trick hook (early signal: McDonald's 1.7K, Disney 1.4K). Verify before scripting.",
+      "status": "scripted",
+      "job": "018-mcdonalds-landlord"
+    },
+    {
+      "day": "Fri 27 Nov",
+      "format": "short",
+      "topic": "Heinz redesigned the ketchup bottle to sit upside down so kids could squeeze it",
+      "angle": "A famous brand fixing one annoying thing and selling more",
+      "title": "Heinz Turned Its Bottle Upside Down. Sales Jumped.",
+      "why": "Famous-brand hidden-trick hook (early signal: McDonald's 1.7K, Disney 1.4K). Verify before scripting.",
+      "status": "needs_verification",
+      "note": "27 Nov: no source reports post-launch sales for the 2002 upside-down bottle, and the kids reason is tied to EZ Squirt, not that bottle. Needs a real sales source or a reframe (e.g. 1983 squeeze bottle / 2002 valve)."
+    },
+    {
+      "day": "Sat 28 Nov",
+      "format": "short",
+      "topic": "Red Bull was sued over 'gives you wings' and paid $13 million (2014 settlement)",
+      "angle": "Slogan taken literally by the court of public opinion",
+      "title": "Red Bull Got Sued for Not Giving Wings",
+      "why": "Famous-brand hidden-trick hook (early signal: McDonald's 1.7K, Disney 1.4K). Verify before scripting.",
+      "status": "scripted",
+      "job": "019-red-bull-wings"
+    },
+    {
+      "day": "Sun 29 Nov",
+      "format": "short",
+      "topic": "Starbucks was nearly sold in 1987 to Howard Schultz by its founders, who then kept the Seattle store count tiny",
+      "angle": "From six stores to a global brand",
+      "title": "Starbucks Was Sold for $3.8 Million",
+      "why": "Famous-brand hidden-trick hook (early signal: McDonald's 1.7K, Disney 1.4K). Verify before scripting.",
+      "status": "scripted",
+      "job": "020-starbucks-sold"
+    }
+  ]
+}
