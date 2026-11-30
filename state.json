@@ -130,10 +130,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-11-16T07:27:21Z",
-          "msg": "🔥 Top Short: \"Engineer vs. Mathematician Which solution is better? #Math #Engineerin\" — 8.9M views, 61.0x apne channel se zyada"
-        },
-        {
           "t": "2026-11-16T07:27:23Z",
           "msg": "🎬 Top lambi video: \"The Rise and Fall of Black Rifle Coffee\" — 2.0M views, 222.2x"
         },
@@ -188,9 +184,13 @@
         {
           "t": "2026-11-30T09:13:07Z",
           "msg": "🏷 Garam words: marketing, stunt, best, trick, money, genius"
+        },
+        {
+          "t": "2026-11-30T09:13:09Z",
+          "msg": "👀 RankZilla: \"DON'T CHECK THE SOUND 😭😭\" 19.5x chali"
         }
       ],
-      "progress_count": 28
+      "progress_count": 29
     },
     "003-pudding-guy-free-flights": {
       "status": "published",
