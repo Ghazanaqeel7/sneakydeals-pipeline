@@ -1598,7 +1598,9 @@
       "run": "46365318880",
       "video_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-021-microsoft-saved-apple/final.mp4",
       "preview_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-021-microsoft-saved-apple/preview.mp4",
-      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/021-microsoft-saved-apple.mp4"
+      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/021-microsoft-saved-apple.mp4",
+      "yt_scheduled_for": "2026-12-02T12:00:00Z",
+      "yt_queued_at": "2026-12-01T14:18:28Z"
     }
   },
   "ideas": [
