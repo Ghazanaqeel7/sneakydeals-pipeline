@@ -1542,7 +1542,9 @@
       "run": "46288872143",
       "video_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-020-starbucks-sold/final.mp4",
       "preview_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-020-starbucks-sold/preview.mp4",
-      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/020-starbucks-sold.mp4"
+      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/020-starbucks-sold.mp4",
+      "yt_scheduled_for": "2026-12-02T00:00:00Z",
+      "yt_queued_at": "2026-12-01T14:18:25Z"
     },
     "021-microsoft-saved-apple": {
       "status": "video_approved",
