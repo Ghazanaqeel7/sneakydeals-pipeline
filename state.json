@@ -1545,8 +1545,8 @@
       "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/020-starbucks-sold.mp4"
     },
     "021-microsoft-saved-apple": {
-      "status": "video_sent",
-      "updated": "2026-11-30T12:25:13Z",
+      "status": "video_approved",
+      "updated": "2026-12-01T14:18:08Z",
       "title": "Microsoft Paid $150 Million to Save Apple",
       "vote_msg": "1796041518.485739",
       "vote_kind": "video",
@@ -1584,11 +1584,15 @@
         {
           "t": "2026-11-30T07:22:45Z",
           "msg": "⏳ Render 75% (1066/1405 frames). Baqi waqt: 1h 21m 5s"
+        },
+        {
+          "t": "2026-12-01T14:18:08Z",
+          "msg": "✅ You approved the video + thumbnail on the dashboard. It goes to YouTube at the next publish slot."
         }
       ],
-      "progress_count": 8,
+      "progress_count": 9,
       "decided_via": "dashboard",
-      "decided_at": "2026-11-29T16:52:00Z",
+      "decided_at": "2026-12-01T14:18:08Z",
       "run": "46365318880",
       "video_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-021-microsoft-saved-apple/final.mp4",
       "preview_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-021-microsoft-saved-apple/preview.mp4",
