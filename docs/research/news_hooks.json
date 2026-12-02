@@ -1,76 +1,105 @@
 {
- "updated": "2026-12-01T16:48:57Z",
+ "updated": "2026-12-02T22:13:11Z",
  "hooks": [
   {
-   "title": "Parent company of Norse Atlantic airline to file for bankruptcy — AeroTime",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbDJMQnpNZmpxdjdNRWJpWGhHTzVUSk1OVUs3bm5jazY1dDJWaU00aVFTM1l3aGV0T2tkR0U3WjAtdUxGWDYyUmpjT2JrNTdldnVST2ZxOWw1ZUNBWnhBYmpubmdqV2Y2TXhOWVNtZUV1Zjc1eUFsQVo0dEdOTVBTQVJXOXVTWU8tVlc1aFFOR1lPT2FEYUJiVlZTaU1FU2kteEYwWS1kVUp3TlRvdEo3cjYwOGF2MVJqVVhuc1Z1MzU?oc=5",
-   "source": "UA.NEWS",
+   "title": "All Stores Closing For Popular Kids' Clothing Chain After Bankruptcy Filing",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUpEWUNnUC1kMVpDaUE0c0hzSmdnTTJMclBKTl82c1AtNzJydXZleTJpSjNVaWFhaWdCZkVOb3V6TjNuRFZ2cjkzSnVESnlFTFNDOXRBc3g5LXUwQnRsc2ZIMTZCQmtTRjhVT01JVmlVTmVwcF9yUk54WWxJcjg1LVhTQWtYNWl3cnFRX1JXaw?oc=5",
+   "source": "DailyVoice.com",
    "region": "US",
-   "date": "2026-11-30T22:48:15Z",
-   "score": 14,
+   "date": "2026-12-02T17:18:36Z",
+   "score": 21,
    "why": [
     "bankruptcy",
-    "airline",
+    "closing",
+    "stores",
+    "chain"
+   ]
+  },
+  {
+   "title": "The Children's Place is closing stores after bankruptcy filing, including 8 in Tennessee",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRzJVU25ES2VBMERQWXRfZUlIcmRqNWdxQXA1b2VET2piUmgzU1JxNGVXNlFNc2VRNjFmRVdPRG1mYXdub3ZHcENFZmVpZFk0SVR0d1RBMFBHRjVqZmVGdVNwdmtIbEZFYkhmTS05Zk1PbmRMVVpvR09ZOW9DUzhqUWlRcHI1TTRsTXBpbDNoWHpIRmlCTE1hRDFzYjFqdFA2UUhNckRpOVl4MFljN0V3V0pn?oc=5",
+   "source": "The Tennessean",
+   "region": "US",
+   "date": "2026-12-02T19:18:00Z",
+   "score": 18,
+   "why": [
+    "bankruptcy",
+    "closing",
+    "stores",
     "bank"
    ]
   },
   {
-   "title": "Airline group Norse Atlantic files for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUMwaWc2YTBPSm5mb2Q0M1A2akZmOU1uZ0tPa2I3WDZQUkdRT18xNlllOTlQc2dOODhtQnZYUkFtdS10VkE2Y29nbnQwRkF2Q1BUOUZ5YmZBckxHUzZXT09LRllkTUZPbHBfOS0wQkk3RWpCdjN0QnNVYkFqVXBzSEtPV3RmWVd1S1hEa0dQY1dPUFNoR0ZtblNXQjAtajhqbHo1LU9WWDl1bzJERUpaaXRobUxxQ1ZPQ2pEZUI5b0o0MXBz?oc=5",
-   "source": "Reuters",
-   "region": "UK",
-   "date": "2026-11-30T23:29:19Z",
-   "score": 14,
+   "title": "Obvi Surpassed $100 Million in Sales. Now the Popular Collagen Brand Is in Bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWx4NVBwOUkwdnJ2VGFYcEVieWFmMGlkRXRjLUtyaC1MeGpMblN4Z2NsUVhvQnJiTGJJQTJCSHpPSnpoOEpCLWJEZ0JwMjVZc0MtcHRuRDhvOUdOSXdDcXlNNzVpYmJqMXRLS29Bd3NOdGhvTkZrYXB6Slg3SWlKZlFCQmlzRjJHNTV6cVdQQmVhSUx4UGJxeHBfcHAtUzg2c1RDQ0JZQ29oTXVUUlhHQ2tHZDh4bXFwX0JQRG9n?oc=5",
+   "source": "Inc.com",
+   "region": "US",
+   "date": "2026-12-01T22:53:08Z",
+   "score": 16,
    "why": [
     "bankruptcy",
-    "airline",
-    "bank"
+    "brand",
+    "bank",
+    "sales"
    ]
   },
   {
-   "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVG5PUExma2IzRnFWSlpqY3ZRVEhkZXQ0dXdwZVBsTnpaUmNPNHl2eDdmQ2NaNTdaWkRQV0g5UUFfbktxdVYzcmpBbUR0S1VKLXFMYnpoWlVtREd0SUFzaC12Q3d1cFU4a29nVzV2amdwYm1zVUxsZlZGR1pWbHY0OU9QTldXNzAtb08xY29qUEsxY1NLczFRYmo4cHpHQU1meUJHbHpfWVdJZVk?oc=5",
-   "source": "WSJ",
-   "region": "UK",
-   "date": "2026-12-01T08:54:00Z",
-   "score": 14,
-   "why": [
-    "bankruptcy",
-    "airline",
-    "bank"
-   ]
-  },
-  {
-   "title": "Joseph Ribkoff CEO: ‘Storytelling’ is behind launch of brand’s first DTC website",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGk2N1plY3RvQnVSclpWMTJjZlhwSkFWc0VSWF9DWlQ0MU4tal9CRjVCR3hhNUNWR3hrNFZrT2NpRU52ZFJXWmh1ZVhSajRFQ3BFdmpkVnZjeElzUUNjc1dTTkZrWTdFSHdFUTBQZmwyWTNwX2dnOWRFYzZnREZ5TVlFZk5ZbFZrQ2Y2X3ExQmFLb0l5T1NYWUNoRU9qVGhjNVdqeEdJNy1RSmxueV9kT1lpSnhMVjRHVVFUR0hXbC0?oc=5",
-   "source": "Drapers",
-   "region": "UK",
-   "date": "2026-12-01T16:20:42Z",
+   "title": "Popular Italian food brand accused of 'tomato fraud' in new lawsuit company says is meritless - ABC News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHM1d0ZhcGhtTTZmZ3pSdWhZZ1o4TDZXOHIyQk1DNmMyUU16ZmRMemY3ZHFieDRId3BJWWJWR3FRY3RkQTM0WW8yNDloVW9XREQ3dkx4dTczd05WMWxkRnRWWW5ZV3ZIaWZtZU5JN1RUajdDRjBZSnFCczVVQk9hYmV2OG5CYXNpdjdxc0M1aUtfR0tQWnFiNXE3RGFCSEFZ0gGmAUFVX3lxTE02c3dCN1BqNXRBdjlselNmdExVRm5KUy14emdacXU2dWdrOXdmOWd5T2dKRnpzMmtYaEtlRUkyNXE1cE1wZjgzNEFwbzNrcGZ5eXBkM2ZyTkJQTF9wenYxVl9MSE84OWxNNVBUQ1dfUUtoZWRhWVpSWm45ZWZWaWZmdlI3aVZpMGsyVVNSV3dkN0tGUldOaDdkNk5ZZmFIUUwxYnVqd2c?oc=5",
+   "source": "Breaking News, Latest News and Videos",
+   "region": "US",
+   "date": "2026-12-01T01:07:51Z",
    "score": 13,
    "why": [
-    "ceo",
-    "brand",
-    "launch"
+    "lawsuit",
+    "fraud",
+    "brand"
    ]
   },
   {
-   "title": "Two Retailers Set To Benefit Most From Poundland’s Collapse",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaXRGUVFOV0hPa3MzeFhpcUpvQXBOVVJzR01Dc01iYUROeDN5b2QySUFZWmZEcW9IengyV0haUm9RR0gzcVM4Yko2QmRsRml0M1dXMzRSa2VySnh3b0NNMW5KM0xiNHpFdmhUcmlNNm44WkVmSG56QmhFdVBhYlh2NS1mS2pyMnEwSmJvUlBNalVvV0ZCTzZMRDVLcXdIZnAxM3Jlay04UDZKR2N3dTJLeWZ5V0dsVzZ1?oc=5",
-   "source": "ESM Magazine",
+   "title": "A 48-Year-Old Bicycle Brand Filed for Bankruptcy. Its $2.86 Million Manufacturer Fight Was Only Part of the Problem",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGRwZmNadU1YYzA5bnNfUWpza3VWcUdrSDJWaUs2UlBTTm4zdTdrZXVjVTAyS3RlQ09wREFMVFpVYkdMTWY0RlI5QmhTNmlIWXJzRHNPRXdEdFlibnhaWUk2RXNSV250clBoT2Z6ZUhfRVZ6dmQzWG1mWXNMeVB5ckFuRmRVTjdwWFR6LXNGRjVKTjhvNlE?oc=5",
+   "source": "Inc.com",
+   "region": "US",
+   "date": "2026-12-01T16:44:19Z",
+   "score": 13,
+   "why": [
+    "bankruptcy",
+    "brand",
+    "bank"
+   ]
+  },
+  {
+   "title": "Prada rebrands as 1913 Group after Versace acquisition",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81YUZxaDI2TzhHUHZ1SVB0YW03VzBoWVBKZ255bUVGcEVsWlFla1hISHRESHNkaWRBclVfdjBYRm5ONVBPdDV2MmhXMHo1TG9jTWFYV2V6dk5qVm9CX2N4Yy11dWNicnZZMVhGWXNsc1E1dEnSAXhBVV95cUxQNW1yVVNEcTR5ZS1LbGpFb01nMk9hY01MN1Q3UVRNY0pEcERlQVJ3MFc5cmFVbEg0YTZLRHIyV2dGVVk1WkJuMUtyaDlMQW01VVYxazBFUzVKQ2N1M09LQzFsak5uOVYwVTNncEZKT1Z5RldaYVM0NXc?oc=5",
+   "source": "CNBC",
+   "region": "US",
+   "date": "2026-12-01T13:03:37Z",
+   "score": 13,
+   "why": [
+    "acquisition",
+    "brand",
+    "rebrand"
+   ]
+  },
+  {
+   "title": "Customers warned about Chippenham high street chain's collapse as statement issued",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWZRN1NadExEaENSTzZHNlk5S0pnWWNEY2RJM2U4VlRYWXROc2xSQnk5bklGc2p1UnNTTGNFaDJmRFBWbkFYRElNUm02cGJJemszUjYzNlExeG1LQkFsRzNiRV9rNWgxS1Yzak5ObWtBQjN4X0RDVjEwdkwyUXlxN3JCNHdhNHU0ek9jc1ozQ01QZVdGUXZiV2ZadUV2LTFLNS1NbERsdlU?oc=5",
+   "source": "The Wiltshire Gazette and Herald",
    "region": "UK",
-   "date": "2026-12-01T16:07:39Z",
+   "date": "2026-12-02T15:34:00Z",
    "score": 13,
    "why": [
     "collapse",
-    "retailer"
+    "chain"
    ]
   },
   {
-   "title": "The Federal Corporate Law of Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWmpndjlPVmVTamdXOXJWNFhnMERQRnBLeW5LVGptNGctTFF3a0d2VHlncG4zN0llb1BTbDVVOWVRV1FGeU00WUhHU0p1cjFhTlk0YXJTdWZyLVhxUl9vR1VuYUdiajdKUEhtSDdaQnl5SG5odE9oaDNXWlhrT21GQWRfVUlFXzBuZ3BJUjAzd2dGYXZnTkVPM0tPVDU?oc=5",
-   "source": "Harvard Law School Bankruptcy Roundtable",
+   "title": "After $175M San Antonio jury win, tech company winds up in Chapter 11 bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeFBLdWNacmMyU0VCX3ZtUW13aE5zQ1laZ1prbVZhMWFodFZUcDI4LXhXQjMtQzJRRHUyQjhiLU43Z2hZOHJweVg2UDVSNldKNjU4aHBpMjdCWjdRNVVIV0hBRVpISHlTRkFrX0NPTHZzdUNQM2ZGVWhZR0VBWTl3NXg2NXpsVzg1NmhTQ2ZsbFBEVFJLekpWZk5XUzFrZ01pQmc?oc=5",
+   "source": "San Antonio Express-News",
    "region": "US",
-   "date": "2026-12-01T16:00:00Z",
+   "date": "2026-12-02T18:58:19Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -78,11 +107,11 @@
    ]
   },
   {
-   "title": "Norse Atlantic Files for Bankruptcy of Parent Company After Halting Flights",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QdHNaMFo2QXhKMG1VSG92TWxvTUJfdUFzcmhUbWZJQ1FJR3pzT05zWUNpYlRnVDRWZzY0UWItTnRqb3dTaHZpNm1Kbk9kcFFELTdhX2h5YmZXVWxWc250OUIydl9ER2tIa2pBSzRpMWlxYjlONHc?oc=5",
-   "source": "BigGo Finance",
+   "title": "Apollo’s Brightspeed Says It’s Weighing a Potential Bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjg5bUNJbWZJbWo5dFA5ell3ZUlMbU0tLXB3WTJqVEJrUDJtTW5objZrSy1IbVFKUUQybnQ2WVB1NjlGd2k3am5YQ05pZVlCN1ZVTzVyRXpGalowaXZ2QXp3cWJuaEhsNnl3bWlhRHNHamo5S0FwQ3Vkc3FBY0lCVzQ1b0tVYWJ6Rk5ocDc3WXJJa2hEcHhkVlY2Yjh1VE9GS3VSTGktOHVSMU5KcGtzOGdxSQ?oc=5",
+   "source": "Bloomberg.com",
    "region": "US",
-   "date": "2026-12-01T10:35:00Z",
+   "date": "2026-12-02T17:22:01Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -90,11 +119,11 @@
    ]
   },
   {
-   "title": "Obvi Files For Chapter 11 Bankruptcy With The Goal Of Emerging As A Stronger Company",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0FaV3JRTWhjcFJZb251ajhsazJ2NlNxQ0RJaWE3TnNWUHlWSE91Z3BZR0NWcjBhM054UHE3RW9VaU1qWWd4eU5VMGhSbXdyVWJUU3NLTEdOc2tYc3FPSU1aSUxaOWpybHFBdVZURHROcmN6M1d6VzhHTENsUXB6d0VseE5ZSUVCamZZZElkX2tUT1ZhbHlQQTF6R2lORU0?oc=5",
-   "source": "Beauty Independent",
+   "title": "HydrogenPro Board Decides to File for Bankruptcy After Financing Efforts Fail",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd1ZSZWFqRjVvaEY0RnI1WXl4cThNMFpFQ0dMcHdiU29Pb24wNlNKempzNkxkaG0xNlNrMW1ULUx5c1RYbEx2Z3dXLVJndGJLalN4QnlQY21lS2xZVFZtRHVXNnFsVUVRU2NpZnFmNGlQNUxIdWlvejhZbTJyTDB4bTlKdUtHYlhzbnp5RzdnTEE5aWVrOTZra2R3?oc=5",
+   "source": "Fuel Cells Works",
    "region": "US",
-   "date": "2026-11-30T23:22:49Z",
+   "date": "2026-12-02T12:30:00Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -102,11 +131,11 @@
    ]
   },
   {
-   "title": "Judge allows investors’ attorneys to investigate claims in Banyan Medical Solutions bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTHFwekdEa2lGVE1vbzlGUVNCdDB4WDU3Wm9jTXdVU1QzYm0zellXazZmcnJudEdEb1djV3pBQzFSUjJHaEtXb2x4a1ZvVzNUMDJzdDZ5bGlKNkFyWGZYX2NGaFgzOUFheFR5Vzk1V3V1R2Z6cUxMMmtkd0djS2loUnliX2o2aVhRU2ZUa01YS3BIMnJGbmRGaFVNZ1N3Qnl5WmJMdlpYQms3cjc3RC03RzZEZE52SHlId0ZNT9IB0AFBVV95cUxPbWM5OGx5ZU5IMWFfQmc5Z243b2hCUFhjYVFUUWMyeHRsVGlQcUdoRl9HbjIzWWNIVUZxcTRyRW1fcFFsa1g0eGdSaWJjblJJVTA0cld0LWRac04tdWJEQUpnbTQyTmhyNDdNRXlUSDlHNi1BMUg3c0g5UlVlQ3lWMzhEN29lOUtxVjFJWXVWVTVTTzBhY0pqMHh6a2JSRXhWUnRoRnpUODBhVjhuUjcwTXRxZnZVcGltV0tJSjd3MFhuVXk5SlE3Umd5Yk1xemxf?oc=5",
-   "source": "WOWT",
+   "title": "UK Utility Aircraft Maker Britten-Norman Faces Bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQTEwU2pEd1J4UVFLYzVZOUgxWXRRZUNmN25pUUh2cElNSTUwTGlQNnFqR0dTRlBrU0lBc1B2ekJZSDN0MzJybWUwZ0JFbHZzZXNOQmpTcE9tc0xaY1lDVTJPMkZNZ082WUpzMXNIcDJFSEhPZzY3dGI2VmVqQlFTYnNRS2ZBeTdxMkJEeU5ZMklRVzBLc2czTlA1YXVJOWcwb25wRlNoWEhCcHlC?oc=5",
+   "source": "Aviation International News",
    "region": "US",
-   "date": "2026-12-01T04:14:00Z",
+   "date": "2026-12-02T17:02:21Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -114,11 +143,11 @@
    ]
   },
   {
-   "title": "Norse Atlantic's parent company files for bankruptcy too: what changes for passengers and the UK arm",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUJ3ajVMWS1PcmFUOEtLQ1hSdVg0N3hRN2g4WWZ4ZXVZQ2hWNE9uc3JLa2VDMjZXb0tBcEVMSnBSLWlKZHlWaDhOSDVKUzVvaEQzcXlQSzEtVElqVnJkWFdHNjJmT2xoTjVnQ1VLaXpfM3RrZ3IxNGh2WDU4NjBpeW5jbm0yTHVLalRGTEVaY25ZOV81ZjVqaHJycm10RkZJc1lwN01LQ1NVanZySm5BQ01mWk1FWFFhUHdr?oc=5",
-   "source": "Nacionale",
+   "title": "HydrogenPro files for bankruptcy citing poor market growth",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdGNtdXFaa2Z2WXNWam10NS1oZlMtejVnaWJIV3RSNWpnTEFmRTdCMWMySnlxNDVheTNwWV9tV2VQei14WVZUVThlUElIVzFudnlHUmVqNkZLSWdIb01lLXNPUS1CQi02SzNjbzZ3YnZ1VkdDSS1PTEo3Z0pKOGVteWUxMlR3VmdUMDBzYU5HcWxBaGdiS3pYaV9WU3lIMUJTWFY1OWlhU25Cdw?oc=5",
+   "source": "gasworld",
    "region": "US",
-   "date": "2026-12-01T09:15:37Z",
+   "date": "2026-12-02T10:38:06Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -126,11 +155,11 @@
    ]
   },
   {
-   "title": "Westmed Files for Bankruptcy in Advance of NY-Presbyterian Sale",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRlNnbHZqaTFTUlkyRUFvS3czSVZNY29La0hhTVM2Ri1VNERLWHdCVmRnMWZ1c1M0dzZyTWxQWU9lN211aTlwMm5lTTZBeXdhYTY0RDY0MzdLUFJVUXlXWUczSHJzSEVEZ3JJSTVDWnVvME9EeXFjeWNGbWVRRmMtMHpGeVhkbmViRWJtRERfaw?oc=5",
-   "source": "Rye Record",
+   "title": "Norse Atlantic cancels all flights as parent company files for bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQURJSXlZSFUzRlBocHZQYkhiRkFMbGs0V0FnWnRvU3dkeE9WRTZHZTVIRVR4X0w1YTJnbGlnellFRjZZOHRGRVlNdFN2NThRXzhyU1VybE9peWJhQkRoenljdU1nTDIzbkhCckZnZ3hCVEI2WlhxUXBsbXFLbml5TUZsVzJWX3lWLXAwU3JtTzBWREFKMnVPUy1nU2o0T2x4?oc=5",
+   "source": "Parikiaki",
    "region": "US",
-   "date": "2026-11-30T23:51:12Z",
+   "date": "2026-12-02T17:27:58Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -138,11 +167,23 @@
    ]
   },
   {
-   "title": "News - Another Norwegian seafood company faces bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUVnSDBDS0pydnFfMXpsSnhaMVA1Y2lVc3U4VjFjMVRKNnRrcDMxQzJOVDBlZERXdmVTbjNEaExTT3dRS3pUMWdSQnlnZkQ0X08wUUJKSXhzaGdlZTQxejY3cVpsU0d3U3Axdlg1S2ltQ3dVNWtfYk5zNkl6SXMwYzZ1c2J3ZW1zUUJELVVxOU5DUU54?oc=5",
-   "source": "Fish Farmer",
+   "title": "Popular snack brand recalls granola that may contain undeclared peanuts",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXlncFRvYUZNNzljbzlUQjhmb1J1WGdwdE5lb0FSbTNzZXNZaUVJZlVMM2Y2bF82eW5MUVoyRjRmUmpvUU9WYVRXWi1QTzU2cWc3WlhLZ3RveHVGOXRBMlBpellKMWN4V1BSd2puWncweUFYTWV6RkV0Mkp4LVczTEwwX0pnQzdsYkh1eWxMYWJGNmxkd1oyZVh1T1JFRDRaVHRoS3Zaem5fWFlYTV9xOTFmZDJnNWdXOGFYSVI1blDSAcgBQVVfeXFMT0pGaEx1ckZPMmtweTVCWjdTMXVlTG1SMjlCNnVkUmI1R3A4YWRmQjZ6V0Ezakstb1p3ZEMwMDladWxLQW54RmJSdmRVTVI5WnFPR21WdFFQWURmdHRnZWY5X2dRWkZYNTAtcEZmSzdwWHI2amQxbWZYUWhmd2E4WU9KVUxrS3pIWjg0SGx0SzhJOGV2SXB2VVg1MVNtR01JcU9ScDNPRDdqSl9tTEdWRFFfTXdQUkNKSERvR3podFRMMnhkVjFjcVg?oc=5",
+   "source": "NBC 5 Chicago",
    "region": "US",
-   "date": "2026-12-01T12:02:09Z",
+   "date": "2026-12-02T02:34:03Z",
+   "score": 12,
+   "why": [
+    "recall",
+    "brand"
+   ]
+  },
+  {
+   "title": "Norse Atlantic Airways parent files for bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQemlIZkZSdFVQTWZjVDFkOXI0U2dSUEhJVHRscmtwcmRxX1R3UUtMVnUwbm4wWFBxd1dCdGEyaXlublphSlZuVWUtbXVIaWtOakoycFdBd2lPYTVleFgwUHp0RlVRMzB3MnM3MFZQNE1uNlRTNEdORkJycTVwWXVOcmRsMy1QZUg1dW1rWml3TDFnNmli?oc=5",
+   "source": "ch-aviation",
+   "region": "US",
+   "date": "2026-12-02T07:46:11Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -150,11 +191,23 @@
    ]
   },
   {
-   "title": "After rescue talks fail, Norse Atlantic’s parent company to file for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZejhtVFZEbmd6SXNhZzZaRGdYVVhFUTEyR1p4dlZMZFd0RDE0WnpfRllaR3B1c2ZKSE9MOXYxLVItQVR2M3pOM0lRRjVrNUM0eGFuX0V5U290M01EREZUZDlEWHdQUzlQSl85Y3dQdk5FYVFvM3fSAXtBVV95cUxOeXFqY2FPSmhhbWJUamdxTGVyOHpNaW16NnRUWWhGTlNLZnAzTi1GTUcxMXBVeFl6VFdjaXFoVlhJcjhwUWVuOWNLd3N4ZGZBcFhfdE1IajBaMENSZ0l1M1VRdnJFLVlHMThLMFZDWVdBYU1qVkliWUU3bnM?oc=5",
-   "source": "AeroTime",
-   "region": "US",
-   "date": "2026-11-30T21:56:00Z",
+   "title": "Leticia Ocampos: Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBza0kwenM0c3JDSF9qaUp0c2FON0k3azAydk5GWW82TGpKaVlyMnd2M0lOQndBSGYxYXgzXzNFSEJDVUtnUTctUHRTejNxUVBpb2hPTDl6UVpyME4zSWc?oc=5",
+   "source": "BBC",
+   "region": "UK",
+   "date": "2026-12-02T15:24:09Z",
+   "score": 12,
+   "why": [
+    "collapse",
+    "bank"
+   ]
+  },
+  {
+   "title": "Sauter, Historic German Piano Maker, Files for Bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnh4QnpUV3VvcTBsYV9raDB1Zmx6aGtadktGQXVJOV9PdFM0a19ZU3U0QjJwUUloZ2QyMmYxY1ktUzUtaHc3UnlkZmY4TUx1WEx0VFNtNGtTSzFMYU40ZG9pZW1MM2hSSHM0LWhndDVablBMeDUycWxidWhMdWYydC0ybmYzN1NKZndfNkhR?oc=5",
+   "source": "The Violin Channel",
+   "region": "UK",
+   "date": "2026-12-02T21:32:28Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -162,11 +215,23 @@
    ]
   },
   {
-   "title": "Jackson-based manufacturer files for bankruptcy - BizTimes",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GcHR3WGlkb3M4U1FzOUFqaUpuNTFReTN2RndRWktPZXBnT0Vrenl4RzItdkRZUVZBNlk1X1F6U1o4d042d1h6VWtySXhaRXNDNXNreTN6ZkRDT2RBWFdseDdoNFA4enVoYjB3RDlFOUpqa3N2SVpYeQ?oc=5",
-   "source": "Milwaukee Business News",
-   "region": "US",
-   "date": "2026-11-30T18:49:37Z",
+   "title": "Crazy Bear hotel group owed bank £14.5m at time of collapse",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNEx3MXhqUVRtM1BGbFhfd1p4RVFMWWhraVo5WXAwZzJTbFJPWUt3RjFLWkpnZm9UeTZWdWhBMGtQVGFSWU00NlM3N1Fndkl3Y3VRNlVVRFhia1VmWG1DMWI4OTUyV1doNnVpN2UtSEFYNXcyaGVRTWpILTRzMXpESVlTSGtyM2dPMUl2Z0R1MkhxTVU?oc=5",
+   "source": "The Caterer",
+   "region": "UK",
+   "date": "2026-12-02T14:11:21Z",
+   "score": 12,
+   "why": [
+    "collapse",
+    "bank"
+   ]
+  },
+  {
+   "title": "SNAP Blasts San Diego Bankruptcy Ruling That Keeps Survivors Waiting",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUtzNHdVUVV5RkNITHZnWjNxSk11SlFCVXJwX05nMTFCS2g1MVJLcmNSQkk4MVQtWkhMT0p5YlkwalZtLTBCd0xsWFZCNlZpeU9Ham9JSC1SdnZzZDVDdVVNaXhKRGs0c1BHalZSLWJtNmwzUjFucFlpdlMtOXJ5aGtCQkFjT2VacDhyYmc2TTY2NnpxSVQyM09uVHB5aENud2lUUk8ySQ?oc=5",
+   "source": "Survivors Network of those Abused by Priests",
+   "region": "UK",
+   "date": "2026-12-02T21:45:00Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -174,47 +239,11 @@
    ]
   },
   {
-   "title": "It Really Is the End: Norse Atlantic's Parent Company Files for Bankruptcy After Ending Frantic Scramble For Emergency Funding",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN2lseVZxS2ZVYzdQMVQ3YWFCaG9mOWxWTTljRlU3VkNDRmhlVkFsNWVhMER4NElQQ2F5al82Nk9ETE9USGxfbEVHQUI4Nm03Z2FzSWFHeGU2X3VMYVFlUEVfQ3RlWjljYU1jaGFfVWt4eGZWcWFvb1pkYWp1N1daY2VLTlBpV2lLM3JHcjBpRzF6empVNTdzalBNZEF5aGZtRTYyUGFLUVpIRDFLQXhrQ2o1UzVHQ0tZbUp5cGJ2YzNLVnJrQkZSSXlmZ0x6ZjFzV2NHV3BqZzZiWkEyQnowS0MyQmFyeVFFTW8wMEJ6QlVHQkFVWjRLbENMVjhjOU5Y?oc=5",
-   "source": "PYOK",
-   "region": "US",
-   "date": "2026-11-30T21:44:55Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Japan's Fingal Link Files for Bankruptcy as Parent Company's Business Halt Cuts Off Funding",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pTmszUHh4U2I5ajZOVEZNUlhjZDRVVklXd2QtN3ZHMVcyaXJIbDJmR1ZsVFc1eWxISDhQWTFOckl0NFctbnZpbXgzanR0OHBmdmRHYlhUMWtGUTZUU0dtRHFlMC00a0cxUWEzYTN4SXpQN29kcHc?oc=5",
-   "source": "finance.biggo.com",
-   "region": "US",
-   "date": "2026-12-01T00:55:00Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Norse Atlantic parent company files for bankruptcy after failing to secure financing",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlVCTTFiZm1wZTg2VEhsc2xtZW8yb2pnandsaGpQVUJNTUx5UmExdmQzWVlCejJJTVZBVVcyRWRTZ2k1dExXWFFuMGxRZm5QbnZUS1U1R1FaWTYxRjVDU3Fyb245SFUzWnh4amFVb3pPODF6LTZHSVVxbGJKam5kbE1WcUtTLVkzd2lvYWRHZmxHN3pXRHljUFNWN1YyN1hjSno1bWZsSTk3dHptd1poZVRKa3VJLUxoazQ3Nmh3VldiNVBlVE5rTkNTeHFVQjlHcXN1MFBaczRHMUFtd2l2SkJDUTEtOW1oZXhURTlOVnltdVk2ZUNwY1JZTE9ERmhWVUFwcQ?oc=5",
-   "source": "Aviacionline",
-   "region": "US",
-   "date": "2026-11-30T19:13:14Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Norse Atlantic ASA (The Parent Company) Files For Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnVHc1dqd2dITkRna29IYXRoLXJxVW1EeDJhcGU3cHpqbU1sT0xSM09rMnFYenZOd0xKbHhUaDdnQzVNcHdLUjdBVEJCVDgwT290VjhBSzZSMmkzY1pPMnprbTI5WklwTm1tdVRadjY5UTdEMmwzU2w3dnNfQTAwa0pzX1F6RTYxeEw1R2VNZWNyckhEc0VMN1B0NA?oc=5",
-   "source": "LoyaltyLobby",
-   "region": "US",
-   "date": "2026-12-01T10:16:22Z",
+   "title": "Dish Mexico files for bankruptcy after subscriber numbers slump",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbU9JV04wSE9PbldhSmlYa2RrcXpKX2xqVFBtRUZ4Z1g5TFBadjdCMHpzQjNfT1kzbk53NGZEektEY1NqS3U5aGpVUm1OVmpqWFhJY2VIM3A0aG5jQm5RYkkzQnN6aFVkRTJ1M0Z3YW01dkJzZTFkbU9TY1AxcEV2UlByOGF3U2VmdzNpaU1jelNFYzJTS0NTM1VKdmFGYnN5TXo0M3RFZHFQSWs?oc=5",
+   "source": "Data Center Dynamics",
+   "region": "UK",
+   "date": "2026-12-02T11:19:45Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -226,7 +255,7 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFpiX2dIZEpISFREYVdKT2pwU0RmblEzWUR6UTQ0Q1h0N0ZUSzJYc1dHeERUNDhtelkyS21Db0E1NUZWYUUxTExoWU1QclMycDJLTzEySi1ud3lyY3FKWThDTUx0ZjJzaWZSQno0alFMdkplZDVDQkpmTVdSMUNJYnBIdzdfUS1EVjFjSkNjRzlGNXFtUzRlNXRYMXh2Q2tf?oc=5",
    "source": "Aviation Week",
    "region": "UK",
-   "date": "2026-12-01T13:46:28Z",
+   "date": "2026-12-02T09:34:24Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -234,35 +263,11 @@
    ]
   },
   {
-   "title": "Nandy: TV bosses face legal duty to report suspected abuse after Brand scandal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYU44SUVJcG10UkdFVFhJTnJaVUVEa3duUGZreWFXeS1TS0loUkg3dXJrR1JJT0wxU1IxdDNON1ROT043OXRVMnJKWEdVNGI2Yy1JV0N1RUhDeTRQNm1Dd0Z6YTRla2IyRXU5QUdxY2dmeDNyNjJBZXlPTEYzSHJYaEFPZk1FcTN1VlZMVk0tcTMyZklFMWs3TU1jc1p2akZGbnZxaVlBSQ?oc=5",
-   "source": "The Telegraph",
+   "title": "Norse Atlantic parent files for bankruptcy as fuel costs deepen global aviation crisis",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeDJSQUlfZXlKN3ZoRWJLcU1rUWNEc0VCZjlGc3BIRGgwWi00N05IOEV1clZPN3ZKNnRqNG0tUjNsb3NYaW96RTA3M1h5TkNYQjZFOWRyUXJZRHlPMTNTbEhjdWdSTG5DUWZlX1lwOG9MeUxpWC1UaEIyc00zNnFBd1lJR254OGxMczNGWnFjNnowSHZCOU5uS1lndmJwNE1IbHZKLWR1Z2N4OXFGWEtrMDBXTDFuNnBqd2QwV0x2R1ZBZkEzOGFkOA?oc=5",
+   "source": "https://internationalfinance.com/",
    "region": "UK",
-   "date": "2026-12-01T11:05:00Z",
-   "score": 12,
-   "why": [
-    "scandal",
-    "brand"
-   ]
-  },
-  {
-   "title": "Popular granola brand issues urgent recall after report of allergic reaction",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdU9uSkpneGhaYW5nZlBPMjF5MmptTFpPd0FFQ2wxTUhCWm42XzNtd0syaDBjU2ktbXY2NHF2UjVtU1RhLTdPMTJKck11WmZ0QUdUVmI0UlhybldJRUdmenBjbGNmVFA3Uy00czNVaUJWWS0wZ21JRDRKbmpObGxlenpZRGU4bzVuRnFhSjBOM3Fsa2VmclNV?oc=5",
-   "source": "The Independent",
-   "region": "UK",
-   "date": "2026-12-01T14:26:00Z",
-   "score": 12,
-   "why": [
-    "recall",
-    "brand"
-   ]
-  },
-  {
-   "title": "Norse Atlantic Airways finalises bankruptcy citing soaring fuel costs and global air traffic disruption",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcEtrdVVLdTJGVnJsZHY5bUFBbjVCQVdjN0FjR05rWDV0UGNfOWZrbFVGb21wUmQ4V1pVN0RTelpYbjl5eWxNR2pfbld2bWlWQzlSNUNsS2ZVUWN5Um1xWkRGajhmZnZkNXJOMkNmcU5WUTZLcXdkN21OTF80UGExU013YWZ1dWJDU1ZJQW95N0IwenRPbzUxbk1uWDE2bmUya19SN2p3cnRCaVBRYUZpLWhGY0w2TzZXV0ZFejZOQQ?oc=5",
-   "source": "TTG Media",
-   "region": "UK",
-   "date": "2026-12-01T09:12:54Z",
+   "date": "2026-12-02T09:25:07Z",
    "score": 12,
    "why": [
     "bankruptcy",
@@ -270,40 +275,39 @@
    ]
   },
   {
-   "title": "When Black Friday sales end: All the brand and retailer dates to know",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTJ1STMzRE5RZnBfVXpFdzZScTdtLVdNa2pveERibjEybEJNMUVMRlRjeWdPZGVlMFdYVHozMHZNcTFVaHc5bjl4X29FSVJuUVNhZ3NqdXc3ek5mN1l0Qkd1UUliSHpDZngwbWR3UGg2Sm1PcmdoSV9WOHNPTTJiT1g4aDlrU3dvNFl2bkF4MlBHMUVSVlR3NmstdTYwLXFqd1Y5T3VR?oc=5",
-   "source": "The Independent",
+   "title": "Paraguay ex-first lady charged with money laundering after bank collapse",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTV9DZjV4REd0ZVo2cU5TZENNZ2MzV3ZMZUF0LTZIUWNzRmw0WEZJYzF4dWUwQnF1LUJaa1lJcjFSZmR2a01Ga3VneUJMOXZ2VmMwRkUtSHE5MUNhdU9pR3NNQmZSbVBMc0dwS2NtT3NaVXRwdzZkZnRSR2RSWFlUS2FzaWNPSXA3N0tlZDhlSGpPSkpCbXhySHdESHlZSXZvVGZKbGFpek9QenhzNFI0eUhfVHhTeWNlTjhQMXBXUQ?oc=5",
+   "source": "RFI",
    "region": "UK",
-   "date": "2026-12-01T05:56:51Z",
-   "score": 12,
-   "why": [
-    "brand",
-    "retailer",
-    "sales"
-   ]
-  },
-  {
-   "title": "IntelliDib takes full ownership of LibDib via RNDC bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNFhPZGVpczlVdXF2QnIzWU5XbzdVZ3lzeVZmVEhCSzctTG0wYkxKNFdjaTdPOEVTZWpnMVVaeDEzUFFLcllnZWN2YzNQeFNGRzNnNk9hd2VkQ3E5REp0WDYyekFYUTlfZ1Q1eUxRMmVhelY3Nmg4bGw5dzhaS0E3VjV0RHo1akVpZElRTFhyZS1VQkxuQlFTNTYzdw?oc=5",
-   "source": "Dealroom",
-   "region": "UK",
-   "date": "2026-12-01T14:53:40Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Gigante Salmon share price collapse cuts €21.8 million from Lorentsen family’s holdings",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1k2SzJ3c3ZOQ2tRNHhpMjlJclZ5aGppWjdYbHU2ZHFDNDRJSHgyWnhfcTZSbVZTR2hERndUUmh2bFdJby1BZVprdTB1Q1B2QktvUFlIcFZWMkM4aW1hRWVZRGJ0Y3JLSzNVZ29wa3hrV0lWdjktSk12cmxrYjVyZDVkZWxwNk1UREJvSlpJdTNkNmt1aGg4TWFzMHNIcTBuelR3UGI3TWlUdm93U1pDbjRZcF8zZjNaa2c?oc=5",
-   "source": "Salmon Business",
-   "region": "UK",
-   "date": "2026-12-01T08:59:15Z",
+   "date": "2026-12-02T20:19:39Z",
    "score": 12,
    "why": [
     "collapse",
-    "price"
+    "bank"
+   ]
+  },
+  {
+   "title": "The Mamba Brand Founder Dino Awadisian Unveils 2027 Expansion Plans Across Food, Beverage and Wellness",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVkR5TnhqMUpJbENPWVg0ajRKWnBpREY2NkFEX2xwVk9kUWRPd2Zuck9FVTNtMFB5clNqUm1wT01xRzhXWUtMVlV0aGlsLXk4eTZ3cXg2d3pJZzNLX2FHU0M4NGpKWWM4bi0teExYWWFhaEx1bGJvVlROMXNnakJhSmh2MnRmMEVhSlBBZjBKSk5PUUdiVDlpd1pIbjRsTlBZc0ZEbUxXNUxOY0h1X1VoRy0wUzFNYXJZQ0oyWW4tckMxQVJJQmNVMzA1TWlqQmI3NXlvSWRSTXBXcllid3ZOeHZadjJvQQ?oc=5",
+   "source": "Detroit Free Press",
+   "region": "US",
+   "date": "2026-12-02T17:46:44Z",
+   "score": 11,
+   "why": [
+    "founder",
+    "brand"
+   ]
+  },
+  {
+   "title": "Toms Footwear Brand Acquired in Iconix International, American Exchange Group Deal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzRpaTZBQ0xyYmRxZ3dZenQtTkw1NUlVSVdoQmNqRnF2Mk92Slc4R0ptVEt6VTdJOUdBaUVQal82c056c254d1FDUGZsdDRyQTFpTUgyWjhFWmZfZTdGN01wLVA2NEF5anQxTlpKN3I5dGlFNHdhYTczQjUxTmx0VjI3bllkZGttQ1BzOHNFMHF0NzZoVGc?oc=5",
+   "source": "SGB Media Online",
+   "region": "US",
+   "date": "2026-12-02T13:31:16Z",
+   "score": 11,
+   "why": [
+    "acquire",
+    "brand"
    ]
   }
  ],
