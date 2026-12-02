@@ -6,6 +6,17 @@
 <description>Approved videos for the Sneaky Deals Facebook Page. Zap "Sneaky Deals -> Facebook" (RSS by Zapier -> Facebook Pages Create Page Video) reads this feed. n8n adds one item per publish day, right after feed/youtube.xml.</description>
 <!--ITEMS-->
 <item>
+<title>Starbucks Was Sold for $3.8 Million</title>
+<description><![CDATA[In 1987 Starbucks had six stores and a $3.8 million price tag. A former employee raised the money and bought it. Would you have taken that deal?
+
+#starbucks #businesshistory]]></description>
+<link>https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/020-starbucks-sold/thumbnail.jpg</link>
+<guid isPermaLink="false">020-starbucks-sold</guid>
+<pubDate>Wed, 02 Dec 2026 17:33:10 GMT</pubDate>
+<enclosure url="https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/020-starbucks-sold.mp4" type="video/mp4" length="0"/>
+</item>
+
+<item>
 <title>Red Bull Paid $13 Million Over Its Wings Slogan</title>
 <description><![CDATA[Red Bull never gave anyone wings, but it settled a $13 million lawsuit over its slogan and denied any wrongdoing. Buyers could claim $10 cash or $15 in product. Did you claim yours?
 

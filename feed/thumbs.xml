@@ -6,6 +6,24 @@
 <description>One item per uploaded video: title = YouTube video ID, enclosure = its thumbnail. A Zap sets it (YouTube: Update Video Thumbnail) after YouTube has processed the Short.</description>
 <!--ITEMS-->
 <item>
+<title>WvIait4o-xo</title>
+<description>021-microsoft-saved-apple</description>
+<link>https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/021-microsoft-saved-apple/thumbnail.jpg</link>
+<guid isPermaLink="false">thumb-021-microsoft-saved-apple</guid>
+<pubDate>Wed, 02 Dec 2026 17:33:10 GMT</pubDate>
+<enclosure url="https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/021-microsoft-saved-apple/thumbnail.jpg" type="image/jpeg" length="0"/>
+</item>
+
+<item>
+<title>7GBSIIq6ZqE</title>
+<description>020-starbucks-sold</description>
+<link>https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/020-starbucks-sold/thumbnail.jpg</link>
+<guid isPermaLink="false">thumb-020-starbucks-sold</guid>
+<pubDate>Wed, 02 Dec 2026 17:33:10 GMT</pubDate>
+<enclosure url="https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/020-starbucks-sold/thumbnail.jpg" type="image/jpeg" length="0"/>
+</item>
+
+<item>
 <title>JdmivRsHLFw</title>
 <description>019-red-bull-wings</description>
 <link>https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/019-red-bull-wings/thumbnail.jpg</link>
