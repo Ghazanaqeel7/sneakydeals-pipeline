@@ -43,6 +43,8 @@ _Pasted by the owner via the dashboard Inbox. Claude follows these from now on a
 - [start] 3-5 precise hashtags (Instagram allows max 5): brand/topic + niche (#businesshistory) + #sneakydeals.
 - [start] End with a question + "follow for a new sneaky deal every day".
 
+- [signal 3 Dec] Red Bull (1.6K views) and Domino's (1.5K) reached ~10x our usual ~150 Instagram views; both are a famous brand's promise that ended up costing it (n=2).
+
 ## Facebook (Sneaky Deals Page)
 - [start] Short brand + shock title; description ends with a question to pull comments; 0-3 hashtags.
 

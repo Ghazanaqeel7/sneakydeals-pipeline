@@ -1,105 +1,369 @@
 {
-  "updated": "2026-11-15T06:10:12Z",
-  "source": "Composio (Instagram + Facebook Graph API), refreshed by Claude's production run every 6 h",
-  "instagram": {
-    "account": "sneakydealstv",
-    "followers": 0,
-    "posts": [
-      {
-        "id": "18156397963590857",
-        "job": "005-pepsi-harrier-jet",
-        "t": "2026-11-15T03:10:31Z",
-        "url": "https://www.instagram.com/reel/Dfvx0dvCW7f/",
-        "views": 147,
-        "reach": 109,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0
-      },
-      {
-        "id": "17958570777266173",
-        "job": "004-piggly-wiggly-wall-street",
-        "t": "2026-11-14T01:10:30Z",
-        "url": "https://www.instagram.com/reel/Dfs_SXbPgNR/",
-        "views": 138,
-        "reach": 109,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0
-      },
-      {
-        "id": "18098697707145068",
-        "job": "003-pudding-guy-free-flights",
-        "t": "2026-11-13T15:09:52Z",
-        "url": "https://www.instagram.com/reel/Dfr6kJ4gnlY/",
-        "views": 159,
-        "reach": 116,
-        "likes": 2,
-        "comments": 0,
-        "shares": 1,
-        "saved": 0
-      },
-      {
-        "id": "18152545258555305",
-        "job": "002-disney-secret-swamp",
-        "t": "2026-11-12T00:50:16Z",
-        "url": "https://www.instagram.com/reel/DfnzYMsiziT/",
-        "views": 157,
-        "reach": 115,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0
-      }
-    ]
-  },
-  "facebook": {
-    "page": "Sneaky Deals",
-    "page_id": "1392110527326521",
-    "followers": 0,
-    "posts": [
-      {
-        "id": "1392110527326521_122111218047537552",
-        "job": "005-pepsi-harrier-jet",
-        "t": "2026-11-15T03:07:33Z",
-        "url": "https://www.facebook.com/reel/1596177925862193/",
-        "views": 37,
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "id": "1392110527326521_122110268457537552",
-        "job": "004-piggly-wiggly-wall-street",
-        "t": "2026-11-14T00:58:22Z",
-        "url": "https://www.facebook.com/reel/1603896534375577/",
-        "views": 234,
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "id": "1392110527326521_122110022349537552",
-        "job": "003-pudding-guy-free-flights",
-        "t": "2026-11-13T15:01:48Z",
-        "url": "https://www.facebook.com/reel/1667491624769580/",
-        "views": 117,
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "id": "1392110527326521_122108479443537552",
-        "job": "002-disney-secret-swamp",
-        "t": "2026-11-12T00:57:26Z",
-        "url": "https://www.facebook.com/reel/1132990566292006/",
-        "views": 191,
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0
-      }
-    ]
-  }
+ "updated": "2026-12-03T06:13:40Z",
+ "source": "Composio (Instagram + Facebook Graph API), refreshed by Claude's production run once a day",
+ "instagram": {
+  "account": "sneakydealstv",
+  "followers": 0,
+  "posts": [
+   {
+    "id": "18109427024202282",
+    "job": "020-starbucks-sold",
+    "t": "2026-12-02T17:36:47Z",
+    "url": "https://www.instagram.com/reel/DgdGibgzjyZ/",
+    "views": 219,
+    "reach": 162,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "17980927278144795",
+    "job": "019-red-bull-wings",
+    "t": "2026-11-30T02:10:52Z",
+    "url": "https://www.instagram.com/reel/DgWS6vHBa7w/",
+    "views": 1592,
+    "reach": 1196,
+    "likes": 20,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1
+   },
+   {
+    "id": "18209295274373130",
+    "job": "018-mcdonalds-landlord",
+    "t": "2026-11-29T02:19:42Z",
+    "url": "https://www.instagram.com/reel/DgTvJe3hp2u/",
+    "views": 151,
+    "reach": 134,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "17994916206076480",
+    "job": "017-pringles-baur-can",
+    "t": "2026-11-28T05:12:22Z",
+    "url": "https://www.instagram.com/reel/DgReGD2B5rd/",
+    "views": 189,
+    "reach": 161,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "18115233490885955",
+    "job": "016-dominos-30-minutes",
+    "t": "2026-11-25T05:51:02Z",
+    "url": "https://www.instagram.com/reel/DgJ0IpZPCSd/",
+    "views": 1491,
+    "reach": 1150,
+    "likes": 22,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "18081701168412321",
+    "job": "014-nike-swoosh-35-dollars",
+    "t": "2026-11-24T01:08:46Z",
+    "url": "https://www.instagram.com/reel/DgGvCQUs2Mk/",
+    "views": 142,
+    "reach": 117,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "18122436758049210",
+    "job": "012-costco-hot-dog",
+    "t": "2026-11-23T03:09:07Z",
+    "url": "https://www.instagram.com/reel/DgEYBQduBxF/",
+    "views": 145,
+    "reach": 121,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "18416005402091784",
+    "job": "011-taco-tuesday-trademark",
+    "t": "2026-11-22T03:43:26Z",
+    "url": "https://www.instagram.com/reel/DgB3JnKREL5/",
+    "views": 314,
+    "reach": 244,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1
+   },
+   {
+    "id": "18470864908139361",
+    "job": "010-coca-cola-free-coupons",
+    "t": "2026-11-21T02:32:27Z",
+    "url": "https://www.instagram.com/reel/Df_KOytpcuH/",
+    "views": 190,
+    "reach": 145,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "18122520298994200",
+    "job": "009-blockbuster-netflix-long",
+    "t": "2026-11-19T02:54:18Z",
+    "url": "https://www.instagram.com/reel/Df6DJJGAXTR/",
+    "views": 148,
+    "reach": 117,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "18112015426945640",
+    "job": "007-wrigley-free-gum",
+    "t": "2026-11-17T02:48:52Z",
+    "url": "https://www.instagram.com/reel/Df047UAhRJT/",
+    "views": 254,
+    "reach": 179,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "18072325832514729",
+    "job": "006-hoover-free-flights",
+    "t": "2026-11-16T01:09:48Z",
+    "url": "https://www.instagram.com/reel/DfyIy4fBUjS/",
+    "views": 151,
+    "reach": 133,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "18156397963590857",
+    "job": "005-pepsi-harrier-jet",
+    "t": "2026-11-15T03:10:31Z",
+    "url": "https://www.instagram.com/reel/Dfvx0dvCW7f/",
+    "views": 148,
+    "reach": 110,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "17958570777266173",
+    "job": "004-piggly-wiggly-wall-street",
+    "t": "2026-11-14T01:10:30Z",
+    "url": "https://www.instagram.com/reel/Dfs_SXbPgNR/",
+    "views": 138,
+    "reach": 109,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
+    "id": "18098697707145068",
+    "job": "003-pudding-guy-free-flights",
+    "t": "2026-11-13T15:09:52Z",
+    "url": "https://www.instagram.com/reel/Dfr6kJ4gnlY/",
+    "views": 159,
+    "reach": 116,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0
+   },
+   {
+    "id": "18152545258555305",
+    "job": "002-disney-secret-swamp",
+    "t": "2026-11-12T00:50:16Z",
+    "url": "https://www.instagram.com/reel/DfnzYMsiziT/",
+    "views": 157,
+    "reach": 115,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   }
+  ]
+ },
+ "facebook": {
+  "page": "Sneaky Deals",
+  "page_id": "1392110527326521",
+  "followers": 2,
+  "posts": [
+   {
+    "id": "1392110527326521_122119713075537552",
+    "job": "020-starbucks-sold",
+    "t": "2026-12-02T17:50:26Z",
+    "url": "https://www.facebook.com/reel/1175389465242642/",
+    "views": 223,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122118715305537552",
+    "job": "019-red-bull-wings",
+    "t": "2026-11-30T02:08:39Z",
+    "url": "https://www.facebook.com/reel/1860897045092809/",
+    "views": 1,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122118327663537552",
+    "job": "018-mcdonalds-landlord",
+    "t": "2026-11-29T02:26:28Z",
+    "url": "https://www.facebook.com/reel/1516597597060739/",
+    "views": 355,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122117975391537552",
+    "job": "017-pringles-baur-can",
+    "t": "2026-11-28T05:06:42Z",
+    "url": "https://www.facebook.com/reel/2076128563046463/",
+    "views": 288,
+    "reactions": 2,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122116585695537552",
+    "job": "016-dominos-30-minutes",
+    "t": "2026-11-25T05:54:34Z",
+    "url": "https://www.facebook.com/reel/1192424497063918/",
+    "views": 176,
+    "reactions": 1,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122116025085537552",
+    "job": "014-nike-swoosh-35-dollars",
+    "t": "2026-11-24T01:11:55Z",
+    "url": "https://www.facebook.com/reel/1108796105531891/",
+    "views": 227,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 1
+   },
+   {
+    "id": "1392110527326521_122115571995537552",
+    "job": "012-costco-hot-dog",
+    "t": "2026-11-23T03:04:35Z",
+    "url": "https://www.facebook.com/reel/29655555414068256/",
+    "views": 419,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122115117789537552",
+    "job": "011-taco-tuesday-trademark",
+    "t": "2026-11-22T03:31:58Z",
+    "url": "https://www.facebook.com/reel/2210656443189232/",
+    "views": 288,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122114659659537552",
+    "job": "010-coca-cola-free-coupons",
+    "t": "2026-11-21T02:36:18Z",
+    "url": "https://www.facebook.com/reel/3388484194672718/",
+    "views": 224,
+    "reactions": 3,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122113642137537552",
+    "job": "009-blockbuster-netflix-long",
+    "t": "2026-11-19T02:45:57Z",
+    "url": "https://www.facebook.com/reel/1527430239214015/",
+    "views": 12,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122112456519537552",
+    "job": "007-wrigley-free-gum",
+    "t": "2026-11-17T02:32:36Z",
+    "url": "https://www.facebook.com/reel/1458923289088406/",
+    "views": 31,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122111914041537552",
+    "job": "006-hoover-free-flights",
+    "t": "2026-11-16T01:12:32Z",
+    "url": "https://www.facebook.com/reel/965720862964882/",
+    "views": 9,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122111218047537552",
+    "job": "005-pepsi-harrier-jet",
+    "t": "2026-11-15T03:07:33Z",
+    "url": "https://www.facebook.com/reel/1596177925862193/",
+    "views": 63,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 6
+   },
+   {
+    "id": "1392110527326521_122110268457537552",
+    "job": "004-piggly-wiggly-wall-street",
+    "t": "2026-11-14T00:58:22Z",
+    "url": "https://www.facebook.com/reel/1603896534375577/",
+    "views": 250,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "1392110527326521_122110022349537552",
+    "job": "003-pudding-guy-free-flights",
+    "t": "2026-11-13T15:01:48Z",
+    "url": "https://www.facebook.com/reel/1667491624769580/",
+    "views": 123,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 2
+   },
+   {
+    "id": "1392110527326521_122108479443537552",
+    "job": "002-disney-secret-swamp",
+    "t": "2026-11-12T00:57:26Z",
+    "url": "https://www.facebook.com/reel/1132990566292006/",
+    "views": 192,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  ]
+ }
 }
