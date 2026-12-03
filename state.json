@@ -1653,9 +1653,13 @@
         {
           "t": "2026-12-03T17:18:06Z",
           "msg": "🎞 Render shuru (GitHub). Andaza: ~30-50 min."
+        },
+        {
+          "t": "2026-12-03T17:42:09Z",
+          "msg": "⏳ Render 25% (341/1354 frames). Baqi waqt: 4h 38m 53s"
         }
       ],
-      "progress_count": 5,
+      "progress_count": 6,
       "decided_via": "dashboard",
       "decided_at": "2026-12-03T11:20:36Z",
       "run": "47160582310"
