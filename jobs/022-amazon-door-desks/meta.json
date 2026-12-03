@@ -17,7 +17,13 @@
     "DESKS MADE",
     "OF DOORS?!"
   ],
-  "thumb": {},
+  "thumb": {
+    "frame": 70,
+    "box": "AMAZON",
+    "line1": "DESKS MADE",
+    "line2": "OF DOORS?!",
+    "box_color": "#c8463a"
+  },
   "instagram": {
     "caption": "Amazon built its first desks out of doors 🚪\n\nIn 1995, with a Home Depot across the street, Jeff Bezos bought a door and put legs on it. It wobbled. The idea stayed.\n\nWould you work on one? 👇\nFollow for a new sneaky deal every day.\n\n⚠️ Dramatised illustration, real facts.",
     "hashtags": [

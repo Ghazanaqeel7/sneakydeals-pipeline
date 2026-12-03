@@ -1,10 +1,10 @@
 import * as THREE from 'three';
-import {INK, rng, toon, box, cyl, sign, signTex, facade, tower, lampPost, crate, ground, sidewalk, arrow, cloud, paintTex, ink} from './kit.js';
+import {INK, rng, toon, box, cyl, sign, facade, lampPost, crate, ground, sidewalk, cloud, paintTex, ink} from './kit.js';
 import {character} from './char.js';
 import {wordT} from './camera.js';
-import {dressStreet, dressPlaza, dressOffice, dressYard, dressJoint, dressWeather} from './dress.js';
+import * as P from './props.js';
 
-export const LOC = {night: 0, day: 300, office: 600, yard: 700, joint: 800, weather: 900};
+export const LOC = {work: 0, garage: 150, street: 300, grown: 600, talk: 900, award: 1050, modern: 1200};
 
 // smooth 0..1 between a and b (seconds)
 export const ease = (t, a, b) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x); };
@@ -49,28 +49,6 @@ function street(ox, {lit = false, seed = 1} = {}) {
   return g;
 }
 
-function sparks(seed, count = 120) {
-  const geo = new THREE.BufferGeometry();
-  const pos = new Float32Array(count * 3); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-  const mat = new THREE.PointsMaterial({color: '#ffcc55', size: 1.1, sizeAttenuation: true, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false});
-  const pts = new THREE.Points(geo, mat);
-  const r = rng(seed);
-  const seeds = Array.from({length: count}, () => [r(), r(), r(), r()]);
-  pts.userData.update = (t, origins, on = 1) => {
-    mat.opacity = on;
-    for (let i = 0; i < count; i++) {
-      const [a, b, c, d] = seeds[i];
-      const o = origins[i % origins.length];
-      const life = (t * (1.2 + a) + d) % 1;
-      pos[i * 3] = o[0] + (b - 0.5) * 3 * life;
-      pos[i * 3 + 1] = o[1] + (0.6 - life * 1.6) * 1.8 * c;
-      pos[i * 3 + 2] = o[2] + life * 1.5 * a;
-    }
-    geo.attributes.position.needsUpdate = true;
-  };
-  return pts;
-}
-
 function room(ox, {w = 14, h = 5, d = 10, wall = '#efe0c4', floor = '#a7764e', seed = 4} = {}) {
   const g = new THREE.Group();
   const wt = paintTex(wall, {seed, stains: 14}); wt.repeat.set(2, 1);
@@ -84,227 +62,225 @@ function room(ox, {w = 14, h = 5, d = 10, wall = '#efe0c4', floor = '#a7764e', s
   return g;
 }
 
+
+// a flat house door (panels + knob hole), lying in the x/z plane
+function doorSlab(len = 2.5, dep = 1.1, color = '#e3a862') {
+  const g = new THREE.Group(); const kx = len / 2.5, kz = dep / 1.1;
+  g.add(box(len, 0.12, dep, color, {thick: 0.028}));
+  // six raised door panels with dark mouldings
+  for (const [x, pw] of [[-0.86, 0.52], [-0.22, 0.58], [0.43, 0.54]]) for (const z of [-0.255, 0.255]) {
+    g.add(box(pw * kx, 0.022, 0.4 * kz, '#7c4824', {x: x * kx, y: 0.066, z: z * kz, thick: 0.007}));
+    g.add(box((pw - 0.13) * kx, 0.026, 0.28 * kz, '#c9884a', {x: x * kx, y: 0.076, z: z * kz, thick: 0.007}));
+  }
+  const kn = len / 2 - 0.2;
+  g.add(box(0.17, 0.02, 0.36 * kz, '#d9a933', {x: kn, y: 0.07, thick: 0.008}), cyl(0.045, 0.045, 0.09, '#d9a933', {x: kn, y: 0.11, z: -0.06 * kz, thick: 0.008}));
+  const ball = new THREE.Mesh(new THREE.SphereGeometry(0.078, 18, 12), toon('#ffd65a')); ball.position.set(kn, 0.19, -0.06 * kz); ink(ball, 0.012, false); g.add(ball);
+  g.add(cyl(0.025, 0.025, 0.012, '#2b1d17', {x: kn, y: 0.086, z: 0.1 * kz, thick: 0.002}));
+  return g;
+}
+const post = () => box(0.15, 0.9, 0.15, '#ecca8c', {thick: 0.018});
+function doorDesk(len = 2.5, dep = 1.1) {
+  const g = new THREE.Group();
+  const top = doorSlab(len, dep); top.position.y = 0.96; g.add(top);
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
+    const x = sx * (len / 2 - 0.14), z = sz * (dep / 2 - 0.13);
+    const p = post(); p.position.set(x, 0.45, z); g.add(p);
+    g.add(box(0.26, 0.05, 0.19, '#9aa3ab', {x: x - sx * 0.12, y: 0.875, z, thick: 0.008}), box(0.05, 0.24, 0.19, '#9aa3ab', {x: x - sx * 0.1, y: 0.78, z, thick: 0.008}));
+  }
+  return g;
+}
+function computer() {
+  const g = new THREE.Group();
+  g.add(box(0.56, 0.44, 0.42, '#e8dfc6', {y: 0.3}), box(0.44, 0.31, 0.02, '#3f7f9a', {y: 0.31, z: 0.215, thick: 0.006}), box(0.28, 0.08, 0.28, '#d8ceb2', {y: 0.04}), box(0.52, 0.04, 0.2, '#d8ceb2', {y: 0.02, z: 0.38}));
+  for (let i = 0; i < 4; i++) g.add(box(0.3 - (i % 2) * 0.08, 0.018, 0.005, '#cfeef5', {x: -0.04, y: 0.4 - i * 0.06, z: 0.228, edges: false, thick: 0.001}));
+  return g;
+}
+function books(n, seed) {
+  const g = new THREE.Group(); const r = rng(seed); const cols = ['#c43d32', '#2f6db3', '#4f8a4a', '#d9a441', '#7a4f73', '#e6d9b8'];
+  for (let i = 0; i < n; i++) g.add(box(0.5 + r() * 0.15, 0.11, 0.36, cols[Math.floor(r() * 6)], {x: (r() - 0.5) * 0.1, y: 0.06 + i * 0.115, ry: (r() - 0.5) * 0.5, thick: 0.01}));
+  return g;
+}
+function plant(x, z, W) { const g = new THREE.Group(); g.add(cyl(0.32, 0.25, 0.6, '#b35a3a', {y: 0.3})); for (let i = 0; i < 7; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.3, 10, 8), toon(i % 2 ? '#4f8a4a' : '#62a257')); l.position.set(Math.cos(i * 1.7) * 0.25, 0.8 + (i % 3) * 0.22, Math.sin(i * 1.7) * 0.25); ink(l, 0.015, false); g.add(l); } g.position.set(x, 0.05, z); W.add(g); }
+
 export function buildWorld() {
   const W = new THREE.Group();
-  const up = []; // per-frame updaters (t, cam)
   const chars = [];
+  const wallSign = (txt, w, h, x, y, z, o = {}) => { const s = sign(txt, w, h, {w: 80 * w * 4, h: 80 * h * 4, font: `bold ${Math.round(h * 80 * 4 * (o.sub ? 0.36 : 0.52))}px Arial, sans-serif`, ...o}); s.position.set(x, y, z); W.add(s); return s; };
+  const person = (o, x, z, y = 0.05) => { const c = character(o); c.position.set(x, y, z); W.add(c); chars.push(c); return c; };
+  const add = (o, x, y, z, ry = 0) => { o.position.set(x, y, z); o.rotation.y = ry; W.add(o); return o; };
+  const tex = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); draw(g, w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+  const board = (w, h, tx) => { const m = box(w, h, 0.1, '#ffffff', {thick: 0.03}); const e = toon('#6b4a36'); m.material = [e, e, e, e, new THREE.MeshBasicMaterial({map: tx}), e]; return m; };
+  const lamps = (O, y = 5.6) => { for (const x of [O - 3, O + 3]) { W.add(cyl(0.02, 0.02, 0.9, '#2b2b2e', {x, y: y - 0.2, z: -2})); W.add(cyl(0.15, 0.45, 0.35, '#2f5d62', {x, y: y - 0.75, z: -2, seg: 14})); } };
+  const founderLook = (seed) => ({palette: 'navy', hat: 'none', glasses: false, seed});
+  const deskStuff = (d, seed) => { const c = computer(); c.position.set(-0.55, 1.03, -0.12); c.rotation.y = 0.25; const pp = P.papers(5, seed); pp.position.set(0.1, 1.035, 0.12); const m = P.mug('#e0533d'); m.position.set(0.45, 1.03, 0.2); m.scale.setScalar(1.4); d.add(c, pp, m); return {c, pp, m}; };
 
-  // ======== NIGHT CITY ========
-  W.add(street(LOC.night, {lit: true, seed: 11}));
-  const towerN = tower({lit: true}); towerN.position.set(LOC.night, 0, -40); W.add(towerN);
-  const moon = new THREE.Mesh(new THREE.CircleGeometry(6, 32), new THREE.MeshBasicMaterial({color: '#f6ecc8', fog: false}));
-  moon.position.set(LOC.night - 60, 120, -150); W.add(moon);
-  const trafficN = dressStreet(W, LOC.night, {lit: true, seed: 11, chars, avoid: [LOC.night - 3]});
-  const welder1 = character({palette: 'welder', hat: 'cap', seed: 31}); welder1.position.set(LOC.night - 3, 0.25, 6.2); W.add(welder1); chars.push(welder1);
-  const spN = sparks(5, 160); W.add(spN);
-  // spark origins on the front face of the tower (z = -40 + 11)
-  const sparkOrigins = [[LOC.night - 5, 62, -28.6], [LOC.night + 6, 48, -28.6], [LOC.night - 2, 36, -28.6], [LOC.night + 4, 74, -28.6], [LOC.night + 11.2, 55, -36]];
-  for (let i = 0; i < 6; i++) { const c = cloud(LOC.night - 70 + i * 30, 95 + (i % 2) * 12, -120, 6, '#3d3f6b'); W.add(c); }
+  // ======== 1995 WORKROOM ========
+  const A = LOC.work;
+  W.add(room(A, {w: 18, h: 6, d: 11, wall: '#8fc4c0', floor: '#a7764e', seed: 8}));
+  lamps(A, 6);
+  const main = add(doorDesk(), A, 0.05, -0.4); const stuff = deskStuff(main, 3);
+  wallSign('AMAZON.COM', 3.8, 0.95, A - 0.2, 3.75, -5.35, {bg: '#f4ead4'});
+  const cal = wallSign('1995', 1.8, 1.15, A + 2.9, 2.9, -2.9, {bg: '#fff4cf', sub: 'SUMMER'}); cal.visible = false;
+  const online = wallSign('BOOKS ONLINE', 2.7, 0.7, A + 0.9, 2.1, -2.4, {bg: '#bfe3f0'}); online.visible = false;
+  W.add(P.at(P.bookshelf(4), A - 3.4, 0.05, -5.15), P.at(P.bookshelf(5), A + 3.4, 0.05, -5.15), P.at(P.bookshelf(6), A - 6.2, 0.05, -5.15), P.at(P.bookshelf(9), A + 6.2, 0.05, -5.15), P.at(P.wallClock(), A + 1.9, 4.9, -5.4), P.at(P.rug(4.4, 2.4, '#33607a', '#d9a441'), A, 0.05, -0.5));
+  [[-2.3, -0.6, 7], [-2.9, 0.4, 4], [2.2, -1.2, 9], [2.9, 0.2, 5], [-1.7, -3.2, 8], [1.5, -3.6, 6], [-4.2, -2, 10], [4.4, -2.4, 8]].forEach(([x, z, n], i) => add(books(n, 20 + i), A + x, 0.05, z));
+  for (const [x, y, z, s, lb] of [[3.9, 0.4, -0.9, 0.75, 'BOOKS'], [-3.8, 0.4, -0.4, 0.75, 'BOOKS'], [-3.7, 1.1, -0.5, 0.6, 'SHIP'], [2.0, 0.28, 0.9, 0.5, 'BOOKS']]) W.add(crate(lb, {x: A + x, y, z, s, ry: x * 0.1}));
+  W.add(P.at(P.poster('READ!', 0.9, 1.2), A - 1.9, 2.5, -5.38), P.at(P.poster('SHIP IT', 0.9, 1.2, '#e8a98a'), A + 1.7, 2.5, -5.38));
+  const boss = person(founderLook(11), A + 0.12, -1.45);
+  const team = [person({palette: 'teal', seed: 12}, A - 1.35, -1.7), person({palette: 'pink', glasses: true, seed: 13}, A + 1.2, -1.8), person({palette: 'mustard', hat: 'cap', seed: 14}, A - 1.9, 0.0), person({palette: 'engineer', seed: 15}, A + 1.85, -0.3)];
+  const nameTag = wallSign('JEFF BEZOS', 1.5, 0.36, A - 0.15, 2.5, -1.4, {bg: '#ffffff'}); nameTag.visible = false;
+  const handT = tex(400, 400, (g, w, h) => { g.fillStyle = '#fff4cf'; g.fillRect(0, 0, w, h); g.strokeStyle = INK; g.lineWidth = 12; g.strokeRect(6, 6, w - 12, h - 12); g.lineCap = 'round'; const fingers = [[130, 215, 95, 90], [175, 200, 165, 55], [225, 200, 235, 60], [272, 215, 305, 100], [130, 285, 60, 215]]; for (const [col, lw] of [[INK, 54], ['#f2c9a5', 34]]) { g.strokeStyle = col; g.lineWidth = lw; for (const [a, b, c, d] of fingers) { g.beginPath(); g.moveTo(a, b); g.lineTo(c, d); g.stroke(); } } g.fillStyle = '#f2c9a5'; g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); g.ellipse(200, 270, 95, 85, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = INK; g.font = 'bold 38px Arial'; g.textAlign = 'center'; g.fillText('TINY TEAM', 200, 385); });
+  const hand = board(1.4, 1.4, handT); add(hand, A + 0.9, 3.35, -2.2); hand.visible = false;
+  const legTag = wallSign('WOODEN LEGS', 0.92, 0.24, A + 0.4, 1.58, -0.1, {bg: '#ffd84a'}); legTag.visible = false;
+  const wob = [wallSign('WOBBLE!', 1.35, 0.46, A - 0.8, 2.85, -0.7, {bg: '#ffd84a'}), wallSign('SHAKE!', 1.2, 0.46, A + 0.9, 2.45, -0.6, {bg: '#f2a03d'}), wallSign('RATTLE!', 1.3, 0.46, A - 0.1, 3.4, -0.8, {bg: '#e0533d', fg: '#ffffff'})]; wob.forEach((s) => { s.visible = false; });
 
-  // ======== DAY CITY ========
-  W.add(street(LOC.day, {seed: 23}));
-  const towerD = tower(); towerD.position.set(LOC.day, 0, -40); W.add(towerD);
-  const trafficD = dressStreet(W, LOC.day, {seed: 23, chars, avoid: [LOC.day - 35, LOC.day + 20.5, LOC.day + 18.3]});
-  dressPlaza(W, LOC.day, chars);
-  // plaza + NOW OPEN banner on two poles
-  W.add(ground(40, 30, '#d8cdb8', {x: LOC.day, z: -22, seed: 5, repeat: 5}));
-  const banner = sign('NOW OPEN', 9, 2.4, {bg: '#c43d32', fg: '#fff4dc', font: 'bold 120px Arial, sans-serif', w: 768, h: 200});
-  banner.position.set(LOC.day, 6.2, -6); W.add(banner);
-  W.add(cyl(0.12, 0.14, 7.4, '#3a3a3a', {x: LOC.day - 4.7, y: 3.7, z: -6}), cyl(0.12, 0.14, 7.4, '#3a3a3a', {x: LOC.day + 4.7, y: 3.7, z: -6}));
-  for (let i = 0; i < 7; i++) W.add(cloud(LOC.day - 80 + i * 28, 100 + (i % 3) * 10, -130, 7));
-  // CTA billboard by the street (in-world label)
-  const bill = sign('LIKE  +  SUBSCRIBE', 7.5, 2.6, {bg: '#f2e6cc', w: 900, h: 300, font: 'bold 104px Arial, sans-serif'});
-  bill.position.set(LOC.day - 35.5, 4.2, 4.2); W.add(bill);
-  W.add(cyl(0.1, 0.1, 3, '#3a3a3a', {x: LOC.day - 38.5, y: 1.5, z: 4.2}), cyl(0.1, 0.1, 3, '#3a3a3a', {x: LOC.day - 32.5, y: 1.5, z: 4.2}));
-  const host = character({palette: 'clerk', hat: 'bowler', seed: 41}); host.position.set(LOC.day - 35.0, 0.25, 6.4); W.add(host); chars.push(host);
-  // storm: rain + dark clouds (only during the storm shot)
-  const rainGeo = new THREE.BufferGeometry(); const RN = 900; const rp = new Float32Array(RN * 6); rainGeo.setAttribute('position', new THREE.BufferAttribute(rp, 3));
-  const rain = new THREE.LineSegments(rainGeo, new THREE.LineBasicMaterial({color: '#d7e3ef', transparent: true, opacity: 0.55}));
-  const rr = rng(77); const rs = Array.from({length: RN}, () => [rr(), rr(), rr()]);
-  W.add(rain);
-  const stormClouds = new THREE.Group(); for (let i = 0; i < 9; i++) stormClouds.add(cloud(LOC.day - 70 + i * 18, 60 + (i % 3) * 10, -70 + (i % 2) * 10, 8, '#59606e')); W.add(stormClouds);
-  // newsstand for the closing shot (morning)
-  const stand = new THREE.Group();
-  stand.add(box(4, 2.4, 1.6, '#2f5d62', {y: 1.2}));
-  stand.add(box(4.6, 0.2, 2.2, '#c43d32', {y: 2.5}));
-  const mag = sign('1995', 1.3, 1.7, {bg: '#f4ead4', w: 260, h: 340, font: 'bold 92px Arial, sans-serif', sub: 'THE SECRET FIX'});
-  mag.position.set(-0.8, 1.4, 0.86); stand.add(mag);
-  const mag2 = sign('NEWS', 1.1, 1.5, {bg: '#e6d39a', w: 220, h: 300, font: 'bold 70px Arial, sans-serif'}); mag2.position.set(0.9, 1.3, 0.86); stand.add(mag2);
-  stand.position.set(LOC.day + 20.5, 0.25, 5.8); W.add(stand);
-  const reader = character({palette: 'official', hat: 'none', glasses: true, seed: 51}); reader.position.set(LOC.day + 18.3, 0.25, 7.2); W.add(reader); chars.push(reader);
+  // ======== GARAGE BUILD CORNER ========
+  const G = LOC.garage;
+  W.add(room(G, {w: 16, h: 6, d: 11, wall: '#e2a766', floor: '#8d8b86', seed: 15}));
+  lamps(G, 6);
+  W.add(P.at(P.toolRack(3), G - 2.6, 2.4, -5.35), P.at(P.toolRack(7), G + 2.6, 2.4, -5.35), P.at(P.ladder(3.2), G - 4.3, 0.05, -4.6), P.at(P.toolbox(), G - 1.8, 0.05, 0.7), P.at(P.barrel('#2f6db3'), G + 4.2, 0.05, -3.8), P.at(P.barrel('#c43d32'), G - 4.4, 0.05, -1.4), P.at(P.wallClock(), G, 4.8, -5.4), P.at(P.bookshelf(12), G + 5.4, 0.05, -5.15), P.at(P.filingCabinet(), G - 6, 0.05, -4.8));
+  for (let i = 0; i < 4; i++) W.add(box(2.6, 0.12, 0.18, '#ecca8c', {x: G - 1.2 + i * 0.12, y: 0.15 + i * 0.13, z: -4.3, thick: 0.012}));
+  [[-3.2, -2.8, 6], [3.1, -1.8, 8], [2.7, 0.6, 3]].forEach(([x, z, n], i) => add(books(n, 40 + i), G + x, 0.05, z));
+  W.add(crate('BOOKS', {x: G + 3.9, y: 0.45, z: -0.8, s: 0.8}), crate('BOOKS', {x: G - 3.3, y: 0.45, z: 0.2, s: 0.8}));
+  W.add(P.at(P.poster('BUILD IT', 1.0, 1.3, '#bfe3f0'), G + 0.2, 2.7, -5.38));
+  W.add(P.at(P.rug(5.2, 3.2, '#33607a', '#d9a441'), G + 0.2, 0.05, 0.0), P.at(P.toolbox(), G - 0.9, 0.12, 0.85, 0.3), P.at(P.barrel('#4f8a4a'), G + 2.6, 0.05, 0.3), P.at(P.cone(), G - 2.2, 0.05, 1.1));
+  add(books(4, 45), G + 1.2, 0.1, 0.9);
+  const builder = person(founderLook(21), G + 1.7, -1.3);
+  // door carried upright
+  const carried = new THREE.Group(); const cs = doorSlab(2.2, 1.0); cs.rotation.set(Math.PI / 2, 0, 0); const cs2 = new THREE.Group(); cs2.add(cs); cs2.rotation.z = Math.PI / 2; cs2.position.y = 1.15; carried.add(cs2); W.add(carried);
+  const bPosts = [[-1.11, 0.42], [1.11, 0.42], [-1.11, -0.42], [1.11, -0.42]].map(([x, z]) => { const p = post(); p.position.set(G + x, 0.5, -0.4 + z); W.add(p); return p; });
+  const bTop = doorSlab(); W.add(bTop);
+  const legsTag = wallSign('+ LEGS', 1.0, 0.4, G - 0.6, 2.35, -0.6, {bg: '#ffd84a'}); legsTag.visible = false;
+  const done = wallSign('DONE!', 1.5, 0.6, G - 0.2, 2.4, -0.5, {bg: '#4f8a4a', fg: '#ffffff'}); done.visible = false;
 
-  // ======== OFFICE (rules + student) ========
-  const O = LOC.office;
-  W.add(room(O, {w: 16, h: 5.5, d: 11, wall: '#bfe0db', seed: 8}));
-  const desk = new THREE.Group();
-  desk.add(box(4.2, 0.18, 2, '#8a5a3b', {y: 1.05}));
-  for (const [x, z] of [[-1.9, -0.8], [1.9, -0.8], [-1.9, 0.8], [1.9, 0.8]]) desk.add(box(0.15, 1.0, 0.15, '#6b4430', {x, y: 0.5, z}));
-  desk.position.set(O - 2.5, 0, 0.5); W.add(desk);
-  // open rule book: page drawing shows a square with arrows at its flat sides
-  const bookTex = (() => {
-    const c = document.createElement('canvas'); c.width = 512; c.height = 320; const g = c.getContext('2d');
-    g.fillStyle = '#f7f0de'; g.fillRect(0, 0, 512, 320); g.strokeStyle = INK; g.lineWidth = 6; g.beginPath(); g.moveTo(256, 0); g.lineTo(256, 320); g.stroke();
-    g.fillStyle = INK; g.font = 'bold 34px Arial, sans-serif'; g.textAlign = 'center'; g.fillText('BUILDING', 128, 52); g.fillText('CODE', 128, 92);
-    g.font = 'bold 24px Arial'; g.fillText('WIND: FLAT SIDES', 384, 44);
-    g.strokeRect(344, 120, 80, 80); g.fillStyle = '#e0533d';
-    const ar = (x, y, rot) => { g.save(); g.translate(x, y); g.rotate(rot); g.beginPath(); g.moveTo(-30, -7); g.lineTo(10, -7); g.lineTo(10, -16); g.lineTo(30, 0); g.lineTo(10, 16); g.lineTo(10, 7); g.lineTo(-30, 7); g.fill(); g.restore(); };
-    ar(310, 160, 0); ar(458, 160, Math.PI); ar(384, 90, Math.PI / 2); ar(384, 230, -Math.PI / 2);
-    for (let i = 0; i < 6; i++) { g.fillStyle = '#bcae92'; g.fillRect(30, 130 + i * 26, 190, 8); }
-    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
-  })();
-  const book = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.06, 1.0), [toon('#7a3b33'), toon('#7a3b33'), toon('#ffffff', bookTex), toon('#7a3b33'), toon('#7a3b33'), toon('#7a3b33')]);
-  ink(book, 0.01, true); book.position.set(O - 3.4, 1.18, 0.7); book.rotation.y = 0.15; W.add(book);
-  // model tower on the desk
-  const MX = O - 1.6, MY = 1.14, MZ = 0.4;
-  const model = tower(); model.scale.setScalar(0.008); model.position.set(MX, MY, MZ); W.add(model);
-  const AY = MY + 0.55;
-  const sideArrows = new THREE.Group();
-  for (const [x, z] of [[-0.62, 0], [0.62, 0], [0, 0.62], [0, -0.62]]) {
-    const a = arrow('#4f86b8', 0.4); a.position.set(MX + x, AY, MZ + z);
-    a.lookAt(new THREE.Vector3(MX, AY, MZ)); a.rotateY(-Math.PI / 2);
-    sideArrows.add(a);
+  // ======== STREET: HOME DEPOT ACROSS THE ROAD ========
+  const S = LOC.street;
+  W.add(street(S, {seed: 23}));
+  W.add(box(13, 7.6, 0.5, '#c9774a', {x: S, y: 3.8, z: 21.0, thick: 0.05}), box(13.6, 0.5, 1.2, '#8c5a4a', {x: S, y: 7.8, z: 20.8}));
+  const front = (m) => { m.rotation.y = Math.PI; return m; };
+  front(wallSign('THE HOME DEPOT', 7.6, 1.25, S, 4.9, 20.65, {bg: '#f7efd9'}));
+  front(wallSign('HARDWARE  •  LUMBER', 5.2, 0.55, S, 3.75, 20.68, {bg: '#2f5d62', fg: '#ffffff'}));
+  for (const x of [-4.8, 4.8]) W.add(box(2.2, 2.0, 0.1, '#9fd0dd', {x: S + x, y: 1.5, z: 20.68}));
+  W.add(box(11, 0.18, 1.5, '#3e5a7a', {x: S, y: 3.15, z: 20.1}));
+  [0.75, 1.5, 2.25].forEach((x, i) => { const d = new THREE.Group(); const sl = doorSlab(2.2, 0.68, ['#d08f4e', '#b9763c', '#dca262'][i]); sl.rotation.set(-Math.PI / 2, 0, 0); const h = new THREE.Group(); h.add(sl); h.rotation.z = Math.PI / 2; d.add(h); add(d, S + x, 1.35, 20.1); });
+  const fancy = new THREE.Group(); fancy.add(box(1.7, 0.14, 0.8, '#6b2f26', {y: 1.05}), box(0.45, 0.98, 0.72, '#7d3a2c', {x: -0.58, y: 0.5}), box(0.45, 0.98, 0.72, '#7d3a2c', {x: 0.58, y: 0.5})); for (const x of [-0.58, 0.58]) for (let i = 0; i < 3; i++) fancy.add(box(0.2, 0.05, 0.04, '#e6bd52', {x, y: 0.28 + i * 0.28, z: -0.39, thick: 0.004})); add(fancy, S - 1.55, 0.25, 19.5);
+  const tagD = front(wallSign('DOORS: $', 2.0, 0.72, S + 1.5, 2.9, 19.3, {bg: '#7ed07a'})); tagD.visible = false;
+  const tagF = front(wallSign('DESKS: $$$', 2.1, 0.68, S - 1.45, 2.05, 19.0, {bg: '#e0533d', fg: '#ffffff'})); tagF.visible = false;
+  const shopper = person(founderLook(31), S + 0.05, 18.5, 0.25);
+  const walkers = [person({palette: 'red', seed: 32}, S - 3.6, 18.6, 0.25), person({palette: 'teal', hat: 'cap', seed: 33}, S + 5, 17.6, 0.25), person({palette: 'pink', seed: 34}, S - 6, 17.8, 0.25)];
+  W.add(P.at(P.tree(1.1, 4), S - 5.2, 0.25, 17.2), P.at(P.tree(1.0, 5), S + 6.4, 0.25, 17.4), P.at(P.hydrant(), S - 2.9, 0.25, 17.0), P.at(P.trashCan(), S + 4.1, 0.25, 19.9), P.at(P.bench(), S - 4.6, 0.25, 19.8), P.at(P.newsBox(), S + 6.0, 0.25, 7.0));
+  W.add(P.at(P.pallet(), S - 3.5, 0.25, 17.8), P.at(P.beamStack(4, 1.6), S - 3.5, 0.45, 17.8), P.at(P.cone(), S - 1.7, 0.25, 17.4), P.at(P.cone(), S + 1.7, 0.25, 17.3), P.at(P.toolbox(), S + 3.0, 0.25, 17.8));
+  W.add(crate('LUMBER', {x: S - 3.1, y: 0.75, z: 19.2, s: 1.0}), crate('NAILS', {x: S + 3.5, y: 0.65, z: 19.6, s: 0.8}));
+  for (const c of [shopper, ...walkers]) { c.rotation.y = Math.PI; c.userData.yaw = Math.PI; }
+  const cars = [add(P.car('#2f6db3', {seed: 3}), S - 7.5, 0.05, 14.4), add(P.car('#d9a441', {taxi: true, seed: 4}), S + 8, 0.05, 9.8)];
+  for (let i = 0; i < 6; i++) W.add(cloud(S - 70 + i * 28, 70 + (i % 2) * 10, 130, 6));
+
+  // ======== GROWN OFFICE: ROWS OF DOOR DESKS ========
+  const R = LOC.grown;
+  W.add(room(R, {w: 20, h: 7, d: 16, wall: '#9db7d9', floor: '#9b7048', seed: 28}));
+  for (const x of [-6, -2, 2, 6]) { W.add(box(2.4, 2.2, 0.1, '#cdeefb', {x: R + x, y: 3.4, z: -7.9})); W.add(box(0.1, 2.2, 0.12, '#f4ead4', {x: R + x, y: 3.4, z: -7.86})); }
+  wallSign('AMAZON.COM', 4.2, 0.95, R, 5.6, -7.85, {bg: '#f4ead4'});
+  const rows = []; let k = 0;
+  for (const z of [1.0, -2.0, -5.0]) for (const x of [-3.1, 0, 3.1]) {
+    const g = new THREE.Group(); const d = doorDesk(2.3, 1.05); deskStuff(d, 50 + k); g.add(d);
+    const c = character({palette: ['teal', 'pink', 'mustard', 'engineer', 'red', 'clerk', 'welder', 'student', 'official'][k], glasses: k % 3 === 0, seed: 60 + k}); c.position.set(0.2, 0, -0.85); g.add(c); chars.push(c);
+    add(g, R + x, 0.05, z); rows.push(g); k++;
   }
-  W.add(sideArrows);
-  const cornerArrow = arrow('#e0533d', 0.55); cornerArrow.position.set(MX + 0.62, AY, MZ + 0.62); cornerArrow.lookAt(new THREE.Vector3(MX, AY, MZ)); cornerArrow.rotateY(-Math.PI / 2); W.add(cornerArrow);
-  // chalkboard with +40%
-  const chalk = document.createElement('canvas'); chalk.width = 640; chalk.height = 360; const cg = chalk.getContext('2d');
-  const chalkTex = new THREE.CanvasTexture(chalk); chalkTex.colorSpace = THREE.SRGBColorSpace;
-  const drawChalk = (p) => {
-    cg.fillStyle = '#2f4a3a'; cg.fillRect(0, 0, 640, 360); cg.strokeStyle = '#8a5a3b'; cg.lineWidth = 22; cg.strokeRect(0, 0, 640, 360);
-    cg.fillStyle = '#f2ead6'; cg.font = 'bold 40px Arial, sans-serif'; cg.textAlign = 'center'; cg.fillText('CORNER WINDS', 320, 80);
-    cg.save(); cg.globalAlpha = p; cg.font = 'bold 150px Arial, sans-serif'; cg.fillStyle = '#ffd66b'; cg.fillText('+40%', 320, 250); cg.restore();
-    chalkTex.needsUpdate = true;
-  };
-  drawChalk(0);
-  const board = box(4.4, 2.5, 0.12, '#ffffff', {thick: 0.02});
-  board.material = [toon('#5a3a26'), toon('#5a3a26'), toon('#5a3a26'), toon('#5a3a26'), new THREE.MeshBasicMaterial({map: chalkTex}), toon('#5a3a26')];
-  board.position.set(O + 3.2, 2.9, -5.35); W.add(board);
-  dressOffice(W, O, chars);
-  const student = character({palette: 'student', hat: 'cap', glasses: true, seed: 61}); student.position.set(O + 1.2, 0.05, -3.2); W.add(student); chars.push(student);
-  // window + plant (foreground blur object)
-  const win = sign('', 2.4, 2.0, {bg: '#bfe3f5', border: true}); win.position.set(O - 5, 3.1, -5.4); W.add(win);
-  const plant = new THREE.Group(); plant.add(cyl(0.35, 0.28, 0.7, '#b35a3a', {y: 0.35})); for (let i = 0; i < 6; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.35, 10, 8), toon('#4f8a4a')); l.position.set(Math.cos(i) * 0.3, 0.9 + (i % 3) * 0.25, Math.sin(i) * 0.3); ink(l, 0.02, false); plant.add(l); }
-  plant.position.set(O - 5.6, 0.05, 3.2); W.add(plant);
+  for (const x of [-6.2, 6.2]) { W.add(P.at(P.bookshelf(13), R + x, 0.05, -7.6)); plant(R + x, -0.5, W); add(books(8, 70 + x), R + x * 0.8, 0.05, -3.4); W.add(crate('BOOKS', {x: R + x * 0.85, y: 0.45, z: 1.6, s: 0.8})); }
+  const still = wallSign('STILL DOOR DESKS', 3.3, 0.65, R, 3.55, -2.6, {bg: '#ffd84a'}); still.visible = false;
 
-  // ======== YARD (bolts instead of welds) ========
-  const Y = LOC.yard;
-  W.add(ground(60, 50, '#b39a72', {x: Y, z: -5, seed: 14, repeat: 8}));
-  W.add(facade({w: 20, h: 9, color: '#a86f5c', cols: 4, rows: 2, door: true, seed: 71}).translateX(Y).translateZ(-8));
-  W.add(box(20, 9, 10, '#8f6c5e', {x: Y, y: 4.5, z: -13.2, thick: 0.04}));
-  for (let i = 0; i < 3; i++) for (let j = 0; j < 2 + (i % 2); j++) W.add(crate('BOLTS', {x: Y + 1.4 + i * 1.3, y: 0.6 + j * 1.2, z: -2.2 + (i % 2) * 0.2, ry: (i - 1) * 0.08}));
-  W.add(crate('WELDS', {x: Y - 2.6, y: 0.6, z: -1.6, ry: 0.25, color: '#9a8a7a', stamp: 'SWAPPED'}));
-  const costSign = sign('BOLTS COST LESS', 3.8, 1.0, {bg: '#e6d39a', w: 760, h: 200, font: 'bold 78px Arial, sans-serif'}); costSign.position.set(Y + 2.7, 4.6, -2.0); W.add(costSign);
-  W.add(cyl(0.07, 0.07, 4.1, '#3a3a3a', {x: Y + 1.0, y: 2.05, z: -2.05}), cyl(0.07, 0.07, 4.1, '#3a3a3a', {x: Y + 4.4, y: 2.05, z: -2.05}));
-  dressYard(W, Y, chars);
-  const engineer = character({palette: 'engineer', hat: 'bowler', glasses: true, seed: 71}); engineer.position.set(Y + 0.0, 0.05, 0.6); W.add(engineer); chars.push(engineer);
-  const clip = box(0.35, 0.45, 0.03, '#d8c9a8', {thick: 0.01}); clip.position.set(0.18, -0.4, 0.06); engineer.userData.armR.add(clip);
+  // ======== INTERVIEW SET ========
+  const T = LOC.talk;
+  W.add(room(T, {w: 18, h: 7, d: 11, wall: '#3d4a7a', floor: '#6a4b58', seed: 37}));
+  for (const x of [-5, -3.9, 3.9, 5]) W.add(box(0.8, 6.4, 0.3, '#a8433a', {x: T + x, y: 3.2, z: -5.2}));
+  W.add(P.at(P.rug(7, 4, '#2e3f6b', '#d9a441'), T, 0.05, 0));
+  const tdesk = add(doorDesk(2.2, 1.0), T - 0.35, 0.05, -0.4); const mic = cyl(0.03, 0.03, 0.35, '#2b2b2e', {x: 0.35, y: 1.2}); tdesk.add(mic, box(0.12, 0.16, 0.12, '#2b2b2e', {x: 0.35, y: 1.42})); const tm = P.mug('#d9a441'); tm.position.set(-0.6, 1.03, 0.1); tm.scale.setScalar(1.5); tdesk.add(tm);
+  const speaker = person(founderLook(41), T - 0.5, -1.3);
+  person({palette: 'clerk', glasses: true, seed: 42}, T + 1.2, -0.4);
+  const tv = new THREE.Group(); tv.add(box(0.5, 0.4, 0.7, '#2b2b2e', {y: 1.45}), cyl(0.13, 0.13, 0.25, '#55606a', {y: 1.45, z: -0.45}), cyl(0.03, 0.03, 1.3, '#55606a', {y: 0.65}), box(0.9, 0.06, 0.1, '#55606a', {y: 0.05}), box(0.1, 0.07, 0.07, '#e0533d', {x: 0.2, y: 1.7})); add(tv, T - 2.2, 0.05, 0.4, 0.8);
+  for (const x of [-3, 3]) { W.add(cyl(0.04, 0.04, 2.8, '#2b2b2e', {x: T + x, y: 1.4, z: -2})); W.add(box(0.6, 0.5, 0.3, '#2b2b2e', {x: T + x, y: 2.95, z: -2})); const l = new THREE.Mesh(new THREE.PlaneGeometry(0.45, 0.36), new THREE.MeshBasicMaterial({color: '#fff0b8'})); l.position.set(T + x, 2.95, -1.84); W.add(l); }
+  plant(T + 2.9, -3.2, W); plant(T - 2.9, -3.6, W); W.add(P.at(P.bookshelf(15), T, 0.05, -5.15));
+  const symbol = wallSign('A SYMBOL', 2.2, 0.62, T - 0.05, 4.1, -2.5, {bg: '#ffd84a'}); symbol.visible = false;
+  const yes = wallSign('CUSTOMERS ✓', 1.65, 0.6, T + 0.9, 3.15, -2.4, {bg: '#4f8a4a', fg: '#ffffff', font: 'bold 70px Arial'}); yes.visible = false;
+  const no = wallSign('FANCY STUFF ✗', 1.65, 0.6, T - 1.0, 3.15, -2.4, {bg: '#c8463a', fg: '#ffffff', font: 'bold 64px Arial'}); no.visible = false;
 
-  // ======== JOINT close-up ========
-  const J = LOC.joint;
-  W.add(room(J, {w: 22, h: 8, d: 12, wall: '#8a8fa3', floor: '#6a6570', seed: 19}));
-  const joint = (x, welded) => {
-    const g = new THREE.Group();
-    g.add(box(0.9, 7, 0.9, '#8d9199', {y: 3.5, thick: 0.03}));            // column
-    const b1 = box(0.7, 4.6, 0.7, '#9aa0a8', {thick: 0.03}); b1.position.set(-1.35, 2.2, 0); b1.rotation.z = -0.62; g.add(b1);
-    const b2 = box(0.7, 4.6, 0.7, '#9aa0a8', {thick: 0.03}); b2.position.set(1.35, 2.2, 0); b2.rotation.z = 0.62; g.add(b2);
-    g.add(box(2.6, 1.8, 0.14, '#b3b8bf', {y: 4.2, z: 0.5, thick: 0.02}));  // gusset plate
-    const bolts = [];
-    if (welded) {
-      const beadMat = new THREE.MeshBasicMaterial({color: '#e8902e'});
-      const bead = new THREE.Group();
-      for (const [bw, bh, bx, by] of [[2.7, 0.1, 0, 0.92], [2.7, 0.1, 0, -0.92], [0.1, 1.9, 1.32, 0], [0.1, 1.9, -1.32, 0], [0.1, 1.2, -0.45, -0.3], [0.1, 1.2, 0.45, -0.3]]) {
-        const m = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, 0.08), beadMat); m.position.set(bx, by, 0); bead.add(m);
-      }
-      bead.position.set(0, 4.2, 0.6); g.add(bead); bead.material = beadMat; g.userData.bead = bead;
-    } else {
-      for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) { const b = cyl(0.11, 0.11, 0.14, '#4b4e55', {x: -0.9 + i * 0.6, y: 3.6 + j * 0.55, z: 0.62, seg: 6, thick: 0.012}); b.rotation.x = Math.PI / 2; g.add(b); bolts.push(b); }
-    }
-    g.userData.bolts = bolts;
-    g.position.set(x, 0, -3); return g;
-  };
-  dressJoint(W, J, chars);
-  const jW = joint(J - 3.2, true), jB = joint(J + 3.2, false); W.add(jW, jB);
-  const sW = sign('WELDED', 2.6, 0.8, {bg: '#e6d39a', w: 600, h: 180, font: 'bold 96px Arial, sans-serif'}); sW.position.set(J - 3.2, 6.6, -2.4); W.add(sW);
-  const sB = sign('BOLTED', 2.6, 0.8, {bg: '#e6d39a', w: 600, h: 180, font: 'bold 96px Arial, sans-serif'}); sB.position.set(J + 3.2, 6.6, -2.4); W.add(sB);
-  const lampJ = new THREE.Mesh(new THREE.SphereGeometry(0.35, 12, 8), new THREE.MeshBasicMaterial({color: '#ffe2a6'})); lampJ.position.set(J, 7.0, -1); W.add(lampJ); W.add(cyl(0.03, 0.03, 1.2, '#2a2a2a', {x: J, y: 7.6, z: -1}));
+  // ======== AWARD STAGE ========
+  const D = LOC.award;
+  W.add(room(D, {w: 18, h: 7, d: 11, wall: '#7a4f73', floor: '#8a5a3b', seed: 44}));
+  W.add(box(5, 0.35, 3, '#a8433a', {x: D, y: 0.2, z: -1.4}), box(0.9, 1.0, 0.7, '#f4ead4', {x: D, y: 0.85, z: -0.7}));
+  const trophy = new THREE.Group(); const ts = doorSlab(1.05, 0.58, '#f0b54a'); ts.rotation.set(Math.PI / 2, 0, 0); const th = new THREE.Group(); th.add(ts); th.rotation.z = Math.PI / 2; th.position.y = 0.66; trophy.add(th, box(0.75, 0.14, 0.4, '#5a3a26', {y: 0.07})); add(trophy, D, 1.36, -0.7);
+  const awardSign = wallSign('DOOR DESK AWARD', 3.6, 0.75, D, 3.95, -2.4, {bg: '#f2d36b'}); awardSign.visible = false;
+  const prices = wallSign('LOWER PRICES ↓', 1.9, 0.48, D + 0.55, 3.0, -1.5, {bg: '#7ed07a'}); prices.visible = false;
+  const winner = person({palette: 'teal', glasses: true, seed: 51}, D - 1.35, -0.8, 0.38);
+  const fan = person({palette: 'mustard', seed: 52}, D + 1.35, -0.9, 0.38);
+  person({palette: 'pink', seed: 53}, D - 2.4, -2.2, 0.38); person({palette: 'red', glasses: true, seed: 54}, D + 2.4, -2.3, 0.38);
+  const bulbs = []; for (let i = 0; i < 17; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.1, 8, 6), new THREE.MeshBasicMaterial({color: '#ffe2a6'})); l.position.set(D - 4 + i * 0.5, 5.0 + Math.sin(i * 0.8) * 0.18, -3); W.add(l); bulbs.push(l); }
+  for (const x of [-4.3, -3.5, 3.5, 4.3]) W.add(box(0.7, 6.6, 0.3, '#a8433a', {x: D + x, y: 3.3, z: -4.9}));
+  const conf = []; const cr = rng(9); for (let i = 0; i < 70; i++) { const m = box(0.07, 0.1, 0.01, ['#ffd84a', '#e0533d', '#7ed07a', '#7fc4f0'][i % 4], {edges: false, thick: 0.001}); m.userData.s = [cr(), cr(), cr()]; W.add(m); conf.push(m); }
 
-  // ======== WEATHER ROOM ========
-  const R = LOC.weather;
-  W.add(room(R, {w: 16, h: 5.5, d: 11, wall: '#c9dbef', floor: '#8a6a4e', seed: 27}));
-  const mapC = document.createElement('canvas'); mapC.width = 800; mapC.height = 520; const mg = mapC.getContext('2d');
-  const mapTex = new THREE.CanvasTexture(mapC); mapTex.colorSpace = THREE.SRGBColorSpace; mapTex.anisotropy = 8;
-  const drawMap = (pIn, pTurn, t) => {
-    mg.fillStyle = '#7fb3cf'; mg.fillRect(0, 0, 800, 520);
-    mg.fillStyle = '#e8dcb8'; mg.strokeStyle = INK; mg.lineWidth = 5;
-    mg.beginPath(); mg.moveTo(0, 0); mg.lineTo(420, 0); mg.lineTo(400, 70); mg.lineTo(360, 130); mg.lineTo(330, 160); mg.lineTo(300, 230); mg.lineTo(250, 300); mg.lineTo(230, 380); mg.lineTo(170, 470); mg.lineTo(120, 520); mg.lineTo(0, 520); mg.closePath(); mg.fill(); mg.stroke();
-    mg.fillStyle = '#c43d32'; mg.beginPath(); mg.arc(335, 150, 12, 0, 7); mg.fill(); mg.stroke();
-    mg.fillStyle = INK; mg.font = 'bold 30px Arial, sans-serif'; mg.textAlign = 'right'; mg.fillText('NEW YORK', 318, 150);
-    mg.textAlign = 'center'; mg.font = 'bold 40px Arial, sans-serif'; mg.fillText('FORECAST', 620, 52);
-    // storm path: from south-east toward New York, then bending east (away)
-    const start = [600, 480], mid = [430, 230], away = [720, 90];
-    const sx = start[0] + (mid[0] - start[0]) * pIn + (away[0] - mid[0]) * pTurn;
-    const sy = start[1] + (mid[1] - start[1]) * pIn + (away[1] - mid[1]) * pTurn;
-    mg.strokeStyle = '#c43d32'; mg.lineWidth = 6; mg.setLineDash([16, 12]); mg.beginPath(); mg.moveTo(start[0], start[1]); mg.lineTo(start[0] + (mid[0] - start[0]) * pIn, start[1] + (mid[1] - start[1]) * pIn);
-    if (pTurn > 0) mg.lineTo(sx, sy); mg.stroke(); mg.setLineDash([]);
-    mg.save(); mg.translate(sx, sy); mg.rotate(-t * 3);
-    mg.fillStyle = '#ffffff'; mg.strokeStyle = INK; mg.lineWidth = 4;
-    for (let k = 0; k < 3; k++) { mg.rotate(2.09); mg.beginPath(); mg.arc(14, 0, 26, Math.PI * 0.9, Math.PI * 1.9); mg.lineWidth = 12; mg.strokeStyle = '#ffffff'; mg.stroke(); }
-    mg.beginPath(); mg.arc(0, 0, 12, 0, 7); mg.fillStyle = '#ffffff'; mg.fill(); mg.lineWidth = 4; mg.strokeStyle = INK; mg.stroke(); mg.restore();
-    mg.fillStyle = INK; mg.font = 'bold 26px Arial, sans-serif'; mg.textAlign = 'left'; mg.fillText('HURRICANE ELLA', sx + 34, sy + 10);
-    mapTex.needsUpdate = true;
-  };
-  drawMap(0, 0, 0);
-  const mapBoard = box(6.2, 4.0, 0.12, '#ffffff', {thick: 0.03});
-  mapBoard.material = [toon('#4a3a2e'), toon('#4a3a2e'), toon('#4a3a2e'), toon('#4a3a2e'), new THREE.MeshBasicMaterial({map: mapTex}), toon('#4a3a2e')];
-  mapBoard.position.set(R - 1.0, 2.9, -5.35); W.add(mapBoard);
-  const evac = sign('EVACUATION', 2.0, 1.4, {bg: '#f4ead4', w: 480, h: 336, font: 'bold 62px Arial, sans-serif', sub: 'PLAN'});
-  evac.position.set(R + 4.6, 1.75, -2.4); evac.rotation.y = -0.35; W.add(evac);
-  // easel legs
-  const legs = new THREE.Group(); legs.add(cyl(0.05, 0.05, 1.1, '#6b4430', {x: R + 4.15, y: 0.55, z: -2.55}), cyl(0.05, 0.05, 1.1, '#6b4430', {x: R + 5.05, y: 0.55, z: -2.85})); W.add(legs);
-  dressWeather(W, R, chars);
-  const off1 = character({palette: 'official', hat: 'top', seed: 81}); off1.position.set(R - 2.4, 0.05, 0.0); W.add(off1); chars.push(off1);
-  const eng2 = character({palette: 'engineer', hat: 'bowler', glasses: true, seed: 72}); eng2.position.set(R + 1.2, 0.05, 0.4); W.add(eng2); chars.push(eng2);
-  const plant2 = plant.clone(); plant2.position.set(R + 6.2, 0.05, 3.4); W.add(plant2);
+  // ======== MODERN OFFICE ========
+  const M = LOC.modern;
+  W.add(room(M, {w: 18, h: 6, d: 11, wall: '#e9dcc3', floor: '#7d5a40', seed: 61}));
+  const cityT = tex(1400, 700, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#4f9be0'); gr.addColorStop(1, '#ffd9a8'); g.fillStyle = gr; g.fillRect(0, 0, w, h); const r = rng(5); for (let i = 0; i < 26; i++) { const bw = 60 + r() * 60, bh = 150 + r() * 400, x = i * 55 - 20; g.fillStyle = ['#5c6f95', '#7a86a8', '#8e6f86', '#4d5c80'][i % 4]; g.fillRect(x, h - bh, bw, bh); g.strokeStyle = INK; g.lineWidth = 4; g.strokeRect(x, h - bh, bw, bh); g.fillStyle = '#ffe2a6'; for (let y = h - bh + 15; y < h - 20; y += 32) for (let xx = x + 10; xx < x + bw - 14; xx += 24) if (r() > 0.45) g.fillRect(xx, y, 10, 14); } });
+  add(board(8, 4, cityT), M, 3.1, -5.35); for (const x of [-4, -1.33, 1.33, 4]) W.add(box(0.14, 4.1, 0.14, '#4b4f55', {x: M + x, y: 3.1, z: -5.25}));
+  const mdesk = add(doorDesk(), M, 0.05, -0.4); deskStuff(mdesk, 66);
+  const rich = person(founderLook(61), M + 0.25, -1.45);
+  plant(M - 2.3, -2.2, W); plant(M + 2.4, -2.6, W); W.add(P.at(P.bookshelf(17), M - 5.8, 0.05, -5.15), P.at(P.bookshelf(18), M + 5.8, 0.05, -5.15), P.at(P.rug(6, 3.6, '#2e3f6b', '#d9a441'), M, 0.05, 0.2), P.at(P.filingCabinet(), M - 3.6, 0.05, -3.4));
+  add(books(6, 80), M + 2.1, 0.05, -0.6); add(books(4, 81), M - 2.0, 0.05, 0.2);
+  person({palette: 'pink', glasses: true, seed: 62}, M - 3.1, -1.6); person({palette: 'teal', seed: 63}, M + 3.3, -1.2);
+  const stillT = wallSign('STILL A DOOR', 2.1, 0.5, M, 2.85, -1.6, {bg: '#ffd84a'}); stillT.visible = false;
+  const follow = wallSign('FOLLOW', 2.7, 1.2, M, 3.3, -1.5, {bg: '#e0533d', fg: '#ffffff', sub: 'MORE SNEAKY DEALS'}); follow.visible = false;
 
-  // ======== per-frame update ========
+  const pop = (s, t, at, on = true) => { s.visible = on && t >= at; if (s.visible) { const k = ease(t, at, at + 0.22); s.scale.setScalar(0.3 + 0.7 * k + Math.sin(k * Math.PI) * 0.18); } };
   const update = (t, cam, shot) => {
-    for (const c of chars) c.userData.update(t, cam.position);
-    trafficN(t, cam); trafficD(t, cam);
-    // hook: sparks on tower; night shot: sparks after "welders"
-    const sparkOn = shot === 'hook' ? 1 : shot === 'night' ? ease(t, wordT('night', 6), wordT('night', 6) + 0.5) : 0;
-    spN.visible = sparkOn > 0.01; spN.userData.update(t, sparkOrigins, sparkOn);
-    // office windows go dark after "offices emptied"
-    towerN.userData.sideMat.emissiveIntensity = shot === 'night' ? 0.55 - 0.45 * ease(t, wordT('night', 5), wordT('night', 5) + 0.8) : 0.55;
-    // rules: only side arrows; but: corner arrow + +40%
-    cornerArrow.visible = t > wordT('but', 5);
-    cornerArrow.scale.setScalar(Math.max(0.001, ease(t, wordT('but', 5), wordT('but', 5) + 0.5)));
-    drawChalkIf(t);
-    // storm
-    const storm = shot === 'storm';
-    rain.visible = storm; stormClouds.visible = storm;
-    if (storm) {
-      for (let i = 0; i < RN; i++) {
-        const [a, b, c] = rs[i];
-        const x = cam.position.x + (a - 0.5) * 40, z = cam.position.z - 2 - b * 30;
-        const y = ((c * 40 - t * 22) % 40 + 40) % 40;
-        rp[i * 6] = x; rp[i * 6 + 1] = y; rp[i * 6 + 2] = z; rp[i * 6 + 3] = x - 0.15; rp[i * 6 + 4] = y + 0.9; rp[i * 6 + 5] = z;
-      }
-      rainGeo.attributes.position.needsUpdate = true;
-      towerD.rotation.z = Math.sin(t * 2.3) * 0.004;
-    } else towerD.rotation.z = 0;
-    // joint: weld glow pulses; bolts tremble on "only as strong as the bolts"
-    jW.userData.bead.material.color.setHSL(0.075, 0.85, 0.5 + Math.sin(t * 6) * 0.05);
-    const shake = ease(t, wordT('yousee', 11), wordT('yousee', 11) + 0.4) * (1 - ease(t, wordT('yousee', 19) - 0.4, wordT('yousee', 19)));
-    jB.userData.bolts.forEach((b, i) => { b.position.z = 0.62 + Math.sin(t * 40 + i) * 0.03 * shake; });
-    // weather map
-    if (shot === 'ella' || shot === 'so') drawMap(ease(t, wordT('ella', 3), wordT('ella', 8)), ease(t, wordT('so', 6), wordT('so', 10)), t);
-    evac.visible = t > wordT('ella', 10); legs.visible = evac.visible; evac.scale.setScalar(Math.max(0.001, ease(t, wordT('ella', 10), wordT('ella', 10) + 0.5)));
-    // host waves during CTA
-    host.userData.armR.rotation.z = shot === 'cta' ? 2.4 + Math.sin(t * 8) * 0.35 : 0;
-    student.userData.armR.rotation.z = (shot === 'but') ? 1.9 : 0;
+    for (const c of chars) c.userData.update(t, cam.position, c.userData.yaw || 0);
+    const in_ = (...a) => a.includes(shot);
+    // workroom
+    pop(legTag, t, wordT('s02', 3), in_('s02'));
+    pop(cal, t, wordT('s03', 4), in_('s03')); pop(online, t, wordT('s03', 13), in_('s03'));
+    pop(nameTag, t, wordT('s04', 0), in_('s04')); pop(hand, t, wordT('s04', 6), in_('s04'));
+    team.forEach((c, i) => { c.visible = !in_('hook', 's02'); if (in_('s02')) c.visible = i < 2; });
+    const shaking = shot === 's08' ? ease(t, wordT('s08', 3), wordT('s08', 4)) : 0;
+    main.rotation.z = Math.sin(t * 23) * 0.06 * shaking; main.rotation.x = Math.sin(t * 31) * 0.025 * shaking;
+    stuff.m.position.y = 1.03 + Math.abs(Math.sin(t * 17)) * 0.22 * shaking; stuff.m.rotation.z = Math.sin(t * 19) * 0.5 * shaking;
+    stuff.pp.position.y = 1.035 + Math.abs(Math.sin(t * 13)) * 0.12 * shaking; stuff.c.rotation.z = Math.sin(t * 21) * 0.09 * shaking;
+    [4, 6, 8].forEach((n, i) => pop(wob[i], t, wordT('s08', n), in_('s08')));
+    boss.userData.armR.rotation.z = shot === 's08' ? 2.3 + Math.sin(t * 9) * 0.25 : shot === 'hook' ? 1.0 + Math.sin(t * 5) * 0.2 : boss.userData.armR.rotation.z;
+    boss.userData.armL.rotation.z = shot === 's08' ? -2.3 - Math.sin(t * 9) * 0.25 : boss.userData.armL.rotation.z;
+    // garage: carry the door in, then build
+    const walk = shot === 's06' ? ease(t, wordT('s06', 0) - 0.4, wordT('s06', 6)) : 1;
+    builder.position.x = G + 2.9 - walk * 1.2; builder.position.y = 0.05 + (shot === 's06' && walk < 1 ? Math.abs(Math.sin(t * 8)) * 0.08 : 0);
+    carried.visible = shot === 's06'; carried.position.set(builder.position.x - 0.85, builder.position.y + 0.1, -0.7); carried.rotation.z = Math.sin(t * 8) * 0.04 * (1 - walk);
+    bPosts.forEach((p, i) => {
+      if (shot === 's07') pop(p, t, wordT('s07', i) - 0.08);
+      else { p.visible = shot === 's06' && t >= wordT('s06', 7) + i * 0.08; p.scale.setScalar(1); }
+    });
+    const drop = ease(t, wordT('s07', 4), wordT('s07', 6));
+    bTop.visible = shot === 's07' && t >= wordT('s07', 4); bTop.position.set(G, 1.01 + (1 - drop) * 1.7, -0.4);
+    pop(legsTag, t, wordT('s06', 7), in_('s06')); pop(done, t, wordT('s07', 9) - 0.05, in_('s07'));
+    builder.userData.armR.rotation.z = shot === 's07' && t > wordT('s07', 8) ? 2.4 + Math.sin(t * 8) * 0.2 : 0;
+    builder.userData.armL.rotation.z = shot === 's06' ? -1.5 : 0;
+    // street
+    pop(tagD, t, wordT('s05', 12), in_('s05')); pop(tagF, t, wordT('s05', 14), in_('s05'));
+    shopper.userData.armL.rotation.z = shot === 's05' ? -1.6 - Math.sin(t * 5) * 0.2 : 0;
+    walkers.forEach((c, i) => { c.position.x = S + [-3.9, 5.2, -6.2][i] + (shot === 's05' ? (t - wordT('s05', 0)) * [0.25, -0.35, 0.4][i] : 0); });
+    cars[0].position.x = S - 9 + (t - wordT('s05', 0)) * 0.8;
+    // grown office: desks arrive one by one
+    rows.forEach((g, i) => { const at = wordT('s09', 0) - 0.3 + [3, 4, 5, 0, 1, 2, 6, 7, 8].indexOf(i) * 0.14; g.visible = i < 3 || t >= at; const k = i < 3 ? 1 : ease(t, at, at + 0.25); g.position.y = 0.05 + (1 - k) * 1.5; });
+    pop(still, t, wordT('s09', 6), in_('s09'));
+    // interview
+    pop(symbol, t, wordT('s10', 4), in_('s10')); pop(yes, t, wordT('s10', 11), in_('s10')); pop(no, t, wordT('s10', 15), in_('s10'));
+    speaker.userData.armR.rotation.z = shot === 's10' ? 1.1 + Math.sin(t * 4) * 0.35 : 0;
+    // award
+    const up = ease(t, wordT('s11', 2), wordT('s11', 5));
+    trophy.position.y = 1.36 + (1 - up) * 0.25 + Math.sin(t * 3) * 0.03; trophy.rotation.y = Math.sin(t * 1.8) * 0.45;
+    pop(awardSign, t, wordT('s11', 4), in_('s11')); pop(prices, t, wordT('s11', 11), in_('s11'));
+    winner.userData.armR.rotation.z = 2.2 + Math.sin(t * 8) * 0.3; fan.userData.armL.rotation.z = -2.2 - Math.sin(t * 8 + 1) * 0.3;
+    bulbs.forEach((b, i) => b.scale.setScalar(1 + 0.25 * Math.sin(t * 6 + i)));
+    conf.forEach((m) => { const [a, b, c] = m.userData.s; const f = (t * (0.18 + 0.12 * a) + b) % 1; m.visible = shot === 's11' && t > wordT('s11', 4); m.position.set(D - 3 + a * 6, 5.5 - f * 5.4, -2.2 + c * 3); m.rotation.set(t * 3 * c, t * 2 * a, t * 4 * b); });
+    // modern office
+    pop(stillT, t, wordT('s12', 10), in_('s12')); pop(follow, t, wordT('s13', 0), in_('s13'));
+    rich.userData.armR.rotation.z = shot === 's13' ? 2.4 + Math.sin(t * 8) * 0.3 : shot === 's12' ? 0.9 + Math.sin(t * 4) * 0.2 : 0;
   };
-  let lastChalk = -1;
-  function drawChalkIf(t) { const p = ease(t, wordT('but', 12), wordT('but', 12) + 0.5); if (Math.abs(p - lastChalk) > 0.02) { drawChalk(p); lastChalk = p; } }
-
   return {group: W, update};
 }
