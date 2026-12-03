@@ -1626,8 +1626,8 @@
       "thumb_queued_at": "2026-12-02T17:33:10Z"
     },
     "022-amazon-door-desks": {
-      "status": "rendering",
-      "updated": "2026-12-03T17:18:04Z",
+      "status": "video_ready",
+      "updated": "2026-12-03T18:51:27Z",
       "title": "Amazon's First Desks Were Doors From Home Depot",
       "vote_msg": "1796278393.225319",
       "vote_kind": "script",
@@ -1670,7 +1670,10 @@
       "progress_count": 8,
       "decided_via": "dashboard",
       "decided_at": "2026-12-03T11:20:36Z",
-      "run": "47160582310"
+      "run": "47160582310",
+      "video_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-022-amazon-door-desks/final.mp4",
+      "preview_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-022-amazon-door-desks/preview.mp4",
+      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/022-amazon-door-desks.mp4"
     }
   },
   "ideas": [
