@@ -1649,9 +1649,13 @@
           "t": "2026-12-03T17:16:53Z",
           "msg": "🖼 Thumbnail ready (~2 min left, then render on GitHub)",
           "image": "jobs/022-amazon-door-desks/thumbnail.jpg"
+        },
+        {
+          "t": "2026-12-03T17:18:06Z",
+          "msg": "🎞 Render shuru (GitHub). Andaza: ~30-50 min."
         }
       ],
-      "progress_count": 4,
+      "progress_count": 5,
       "decided_via": "dashboard",
       "decided_at": "2026-12-03T11:20:36Z",
       "run": "47160582310"
