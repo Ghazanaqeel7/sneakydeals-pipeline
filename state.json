@@ -1626,8 +1626,8 @@
       "thumb_queued_at": "2026-12-02T17:33:10Z"
     },
     "022-amazon-door-desks": {
-      "status": "building",
-      "updated": "2026-12-03T17:09:26Z",
+      "status": "render_queued",
+      "updated": "2026-12-03T17:16:56Z",
       "title": "Amazon's First Desks Were Doors From Home Depot",
       "vote_msg": "1796278393.225319",
       "vote_kind": "script",
