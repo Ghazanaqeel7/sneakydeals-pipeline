@@ -1644,9 +1644,14 @@
           "t": "2026-12-03T17:16:50Z",
           "msg": "🔍 Check frames: doors made clearer, signs and street fixed. Frames are clean (~3 min left, then render ~40+ min)",
           "image": "jobs/022-amazon-door-desks/review/round1.jpg"
+        },
+        {
+          "t": "2026-12-03T17:16:53Z",
+          "msg": "🖼 Thumbnail ready (~2 min left, then render on GitHub)",
+          "image": "jobs/022-amazon-door-desks/thumbnail.jpg"
         }
       ],
-      "progress_count": 3,
+      "progress_count": 4,
       "decided_via": "dashboard",
       "decided_at": "2026-12-03T11:20:36Z"
     }
