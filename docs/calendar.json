@@ -20,7 +20,8 @@
       "angle": "Hidden trick on a famous brand",
       "title": "Heinz Turned Its Bottle Upside Down. Sales Jumped.",
       "why": "Carried over from last week (needs two sources for the sales claim).",
-      "status": "planned"
+      "status": "needs_verification",
+      "note": "3 Dec: 2002 upside-down bottle confirmed, but no two sources for a sales jump from it; Paul Brown valve details rest on weak secondary pages."
     },
     {
       "day": "Wed 2 Dec",
@@ -38,7 +39,8 @@
       "angle": "Frugality as a hidden weapon",
       "title": "Amazon's First Desks Were Doors From Home Depot",
       "why": "Famous brand + hidden trick; verify Home Depot detail.",
-      "status": "planned"
+      "status": "scripted",
+      "job": "022-amazon-door-desks"
     },
     {
       "day": "Fri 4 Dec",
