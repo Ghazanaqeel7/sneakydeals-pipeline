@@ -1639,9 +1639,14 @@
         {
           "t": "2026-12-03T17:09:28Z",
           "msg": "🎙 Voice ban rahi hai… (~60 min baqi, phir render ~40 min)"
+        },
+        {
+          "t": "2026-12-03T17:16:50Z",
+          "msg": "🔍 Check frames: doors made clearer, signs and street fixed. Frames are clean (~3 min left, then render ~40+ min)",
+          "image": "jobs/022-amazon-door-desks/review/round1.jpg"
         }
       ],
-      "progress_count": 2,
+      "progress_count": 3,
       "decided_via": "dashboard",
       "decided_at": "2026-12-03T11:20:36Z"
     }
