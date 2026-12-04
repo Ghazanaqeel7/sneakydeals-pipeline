@@ -1720,9 +1720,14 @@
           "t": "2026-12-04T17:16:25Z",
           "msg": "🔍 Check frames round 1: fixing a wall in the London shot, cut-off signs and two dim rooms (~25 min left, then render ~40 min)",
           "image": "jobs/023-monopoly-escape-maps/review/round1.jpg"
+        },
+        {
+          "t": "2026-12-04T17:18:08Z",
+          "msg": "✅ Check frames clean (~5 min left, then render ~40 min)",
+          "image": "jobs/023-monopoly-escape-maps/review/round2.jpg"
         }
       ],
-      "progress_count": 6,
+      "progress_count": 7,
       "decided_via": "dashboard",
       "decided_at": "2026-12-04T11:19:02Z"
     }
