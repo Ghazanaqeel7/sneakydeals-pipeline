@@ -24,6 +24,7 @@ _Pasted by the owner via the dashboard Inbox. Claude follows these from now on a
 - [signal 23 Nov] Hook "famous giant + rigged / secret / hidden trick" (McDonald's Monopoly 1.7K, Disney swamp 1.4K) beat obscure names and ordinary-person stories (Pudding 389, Piggly Wiggly 719). Early signal, n=2 each.
 - [signal 23 Nov] Pace vs goal: ~1-2K views/day vs ~222K needed. Biggest lever next week: only the most famous US brands, one hidden-trick hook each, 2 uploads/day.
 - [signal 30 Nov] Famous brand + weird/secret twist holds the top (Monopoly 1.7K, Pringles 1.5K, Red Bull 1.4K, Disney 1.4K); every Short since 2-a-day starts ~1.1-1.5K. Pace ~1.2-2.6K/day vs 222K needed (~90x gap). Change most likely to close it: one more famous brand per week with a closing follow-ask line, since subs are only 16.
+- [signal 4 Dec] Early signal: both 2 Dec uploads are far below normal on YouTube after 1+ day (Starbucks 12, Microsoft 111 views vs our usual 1.1-1.5K). Cause unknown (n=2), so no rule yet.
 
 ## Titles
 - [start] Brand + shocking action, no year, ≤ 60 characters (e.g. "Pepsi's Ad Showed a Fighter Jet. He Sent $700,000.").

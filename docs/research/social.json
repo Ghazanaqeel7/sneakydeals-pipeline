@@ -1,17 +1,29 @@
 {
- "updated": "2026-12-03T06:13:40Z",
+ "updated": "2026-12-04T06:12:00Z",
  "source": "Composio (Instagram + Facebook Graph API), refreshed by Claude's production run once a day",
  "instagram": {
   "account": "sneakydealstv",
   "followers": 0,
   "posts": [
    {
+    "id": "18357502771268767",
+    "job": "021-microsoft-saved-apple",
+    "t": "2026-12-04T00:59:24Z",
+    "url": "https://www.instagram.com/reel/Dggd72MhlOv/",
+    "views": 157,
+    "reach": 121,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   {
     "id": "18109427024202282",
     "job": "020-starbucks-sold",
     "t": "2026-12-02T17:36:47Z",
     "url": "https://www.instagram.com/reel/DgdGibgzjyZ/",
     "views": 219,
-    "reach": 162,
+    "reach": 163,
     "likes": 2,
     "comments": 0,
     "shares": 0,
@@ -22,7 +34,7 @@
     "job": "019-red-bull-wings",
     "t": "2026-11-30T02:10:52Z",
     "url": "https://www.instagram.com/reel/DgWS6vHBa7w/",
-    "views": 1592,
+    "views": 1594,
     "reach": 1196,
     "likes": 20,
     "comments": 0,
@@ -205,6 +217,16 @@
   "followers": 2,
   "posts": [
    {
+    "id": "1392110527326521_122120113713537552",
+    "job": "021-microsoft-saved-apple",
+    "t": "2026-12-04T01:09:02Z",
+    "url": "https://www.facebook.com/reel/1566189795343382/",
+    "views": 249,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "1392110527326521_122119713075537552",
     "job": "020-starbucks-sold",
     "t": "2026-12-02T17:50:26Z",
@@ -339,7 +361,7 @@
     "job": "004-piggly-wiggly-wall-street",
     "t": "2026-11-14T00:58:22Z",
     "url": "https://www.facebook.com/reel/1603896534375577/",
-    "views": 250,
+    "views": 251,
     "reactions": 0,
     "comments": 0,
     "shares": 0
