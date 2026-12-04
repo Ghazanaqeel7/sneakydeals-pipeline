@@ -1690,8 +1690,8 @@
       "yt_queued_at": "2026-12-04T11:19:17Z"
     },
     "023-monopoly-escape-maps": {
-      "status": "rendering",
-      "updated": "2026-12-04T17:19:22Z",
+      "status": "video_ready",
+      "updated": "2026-12-04T18:46:46Z",
       "title": "Monopoly Boards Secretly Helped Prisoners Escape",
       "vote_msg": "1796364736.246749",
       "vote_kind": "script",
@@ -1751,7 +1751,10 @@
       "progress_count": 12,
       "decided_via": "dashboard",
       "decided_at": "2026-12-04T11:19:02Z",
-      "run": "47385527182"
+      "run": "47385527182",
+      "video_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-023-monopoly-escape-maps/final.mp4",
+      "preview_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-023-monopoly-escape-maps/preview.mp4",
+      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/023-monopoly-escape-maps.mp4"
     }
   },
   "ideas": [
