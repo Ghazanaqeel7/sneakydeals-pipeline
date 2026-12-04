@@ -1690,8 +1690,8 @@
       "yt_queued_at": "2026-12-04T11:19:17Z"
     },
     "023-monopoly-escape-maps": {
-      "status": "render_queued",
-      "updated": "2026-12-04T17:18:13Z",
+      "status": "rendering",
+      "updated": "2026-12-04T17:19:22Z",
       "title": "Monopoly Boards Secretly Helped Prisoners Escape",
       "vote_msg": "1796364736.246749",
       "vote_kind": "script",
@@ -1734,7 +1734,8 @@
       ],
       "progress_count": 8,
       "decided_via": "dashboard",
-      "decided_at": "2026-12-04T11:19:02Z"
+      "decided_at": "2026-12-04T11:19:02Z",
+      "run": "47385527182"
     }
   },
   "ideas": [
