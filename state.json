@@ -1688,11 +1688,20 @@
       "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/022-amazon-door-desks.mp4"
     },
     "023-monopoly-escape-maps": {
-      "status": "script_sent",
-      "updated": "2026-12-04T06:12:09Z",
+      "status": "script_approved",
+      "updated": "2026-12-04T11:19:02Z",
       "title": "Monopoly Boards Secretly Helped Prisoners Escape",
       "vote_msg": "1796364736.246749",
-      "vote_kind": "script"
+      "vote_kind": "script",
+      "progress": [
+        {
+          "t": "2026-12-04T11:19:02Z",
+          "msg": "✅ You approved the script on the dashboard. Claude starts the video in the next run."
+        }
+      ],
+      "progress_count": 1,
+      "decided_via": "dashboard",
+      "decided_at": "2026-12-04T11:19:02Z"
     }
   },
   "ideas": [
