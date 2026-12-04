@@ -1703,9 +1703,13 @@
         {
           "t": "2026-12-04T17:10:02Z",
           "msg": "🎙 Making the voice now (~75 min left, then render ~40 min)"
+        },
+        {
+          "t": "2026-12-04T17:11:12Z",
+          "msg": "🎙 Voice ready (46 s) (~65 min left, then render ~40 min)"
         }
       ],
-      "progress_count": 2,
+      "progress_count": 3,
       "decided_via": "dashboard",
       "decided_at": "2026-12-04T11:19:02Z"
     }
