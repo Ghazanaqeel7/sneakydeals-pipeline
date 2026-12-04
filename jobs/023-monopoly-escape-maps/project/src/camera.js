@@ -28,24 +28,30 @@ export const LIGHTS = {
   yard: {sun: '#ffe7bd', si: 2.5, sky: '#b5dcff', gnd: '#d1ad7c', hi: 1.15, fog: '#e2e3d4', near: 70, far: 260, sunOff: [-14, 22, 14], shadow: 20, top: '#3d8fe0', hor: '#d9ecf5', pt: null},
   joint: {sun: '#ffe0b0', si: 2.3, sky: '#c4c8dc', gnd: '#5a5662', hi: 1.3, fog: '#4a4a58', near: 30, far: 80, sunOff: [-7, 12, 9], shadow: 12, top: '#222', hor: '#333', pt: {c: '#ffb066', i: 16, p: [-3.2, 4.6, -1.5], d: 12}},
   weather: {sun: '#eef2ff', si: 1.4, sky: '#eef3f6', gnd: '#8f7b66', hi: 1.1, fog: '#e3e7e1', near: 30, far: 90, sunOff: [-6, 9, 7], shadow: 10, top: '#56606e', hor: '#9aa4b0', pt: {c: '#ffd58a', i: 5, p: [0, 3.8, 0], d: 14}},
+  hall: {sun: '#fff4e4', si: 1.8, sky: '#dfe6ff', gnd: '#6a5a70', hi: 1.1, fog: '#2c3150', near: 60, far: 160, sunOff: [-8, 14, 10], shadow: 20, top: '#222a4a', hor: '#3a4070', pt: {c: '#ffd9a0', i: 10, p: [0, 6, 2], d: 30}},
+  shop: {sun: '#fff0cf', si: 2.5, sky: '#a9d8ff', gnd: '#d9a878', hi: 1.15, fog: '#cfe7f7', near: 160, far: 650, sunOff: [-30, 60, -50], shadow: 30, top: '#3d8fe0', hor: '#cde9f8', pt: null},
+  snow: {sun: '#fff3df', si: 2.0, sky: '#cfe2ff', gnd: '#aab4c8', hi: 1.0, fog: '#cdd9ea', near: 40, far: 170, sunOff: [-14, 22, 16], shadow: 22, top: '#6f9fd8', hor: '#dbe6f4', pt: null},
+  rain: {sun: '#b9c6ee', si: 1.6, sky: '#7f8fc4', gnd: '#45475a', hi: 1.15, fog: '#47547a', near: 20, far: 90, sunOff: [-10, 20, 14], shadow: 20, top: '#222c4e', hor: '#55648e', pt: {c: '#ffc877', i: 9, p: [-1.6, 2.8, 0.8], d: 12}},
+  dusk: {sun: '#ffe3b8', si: 1.4, sky: '#d9d4f0', gnd: '#7a6050', hi: 0.95, fog: '#4a3d48', near: 30, far: 90, sunOff: [-6, 9, 7], shadow: 10, top: '#333', hor: '#555', pt: {c: '#ffc77a', i: 9, p: [-1.8, 3.4, 0.8], d: 14}},
   morning: {sun: '#ffbf7a', si: 2.5, sky: '#ffe0bd', gnd: '#c08a5a', hi: 1.0, fog: '#f6d9b8', near: 160, far: 650, sunOff: [-60, 40, 50], shadow: 80, top: '#6fa6dd', hor: '#ffd3a1', pt: null},
 };
 
 const v = (a) => new THREE.Vector3(...a);
 // camera plan: per shot, location light, anchor (for the light), path keys {p, l}, optional beat times
 export const PLAN = {
-  hook: {light: 'night', anchor: [0, 0, -30], keys: [{p: [16, 66, 6], l: [0, 60, -29]}, {p: [12, 56, 9], l: [0, 54, -29]}, {p: [8, 44, 11], l: [0, 48, -29]}]},
-  cta: {light: 'day', anchor: [265, 0, 5], keys: [{p: [266.4, 2.8, 15.5], l: [265.4, 3.0, 5]}, {p: [265.8, 1.9, 11.5], l: [265.2, 2.0, 5.8]}, {p: [265.3, 1.45, 8.9], l: [265.0, 1.4, 6.4]}]},
-  tower: {light: 'day', anchor: [300, 0, -30], keys: [{p: [306, 3, 5], l: [300, 9, -40]}, {p: [304, 12, 4], l: [300, 35, -40]}, {p: [302, 24, 3], l: [300, 70, -40]}]},
-  rules: {light: 'office', anchor: [600, 0, 0], keys: [{p: [596.0, 2.4, 3.1], l: [596.8, 1.2, 0.6]}, {p: [596.9, 2.2, 2.7], l: [597.6, 1.35, 0.5]}, {p: [597.7, 2.05, 2.35], l: [598.4, 1.5, 0.4]}]},
-  but: {light: 'office', anchor: [600, 0, 0], keys: [{p: [597.7, 2.05, 2.35], l: [598.4, 1.5, 0.4]}, {p: [599.6, 2.0, 1.2], l: [600.8, 1.7, -2.4]}, {p: [601.5, 1.8, -0.5], l: [601.9, 1.9, -4.4]}], beats: 'words:but:0,6,15'},
-  then: {light: 'yard', anchor: [700, 0, 0], keys: [{p: [696.2, 1.6, 3.4], l: [697.6, 1.0, -1.2]}, {p: [699.8, 1.45, 2.9], l: [700.0, 1.3, 0.6]}, {p: [701.6, 2.1, 4.6], l: [701.9, 2.3, -1.5]}], beats: 'words:then:0,3,15'},
-  storm: {light: 'storm', anchor: [300, 0, -30], keys: [{p: [310.5, 2.5, 15.5], l: [300, 38, -40]}, {p: [309, 4, 14.5], l: [300, 46, -40]}, {p: [307.5, 6, 13.5], l: [300, 55, -40]}]},
-  yousee: {light: 'joint', anchor: [800, 0, 0], keys: [{p: [796.4, 4.3, 5.4], l: [796.8, 4.4, -2.6]}, {p: [800, 4.9, 8.2], l: [800, 4.5, -2.6]}, {p: [803.6, 4.3, 5.4], l: [803.2, 4.4, -2.6]}], beats: 'words:yousee:0,8,18'},
-  night: {light: 'night', anchor: [0, 0, -30], keys: [{p: [-9, 3, 20], l: [0, 45, -40]}, {p: [-6.5, 5.5, 14], l: [0, 50, -36]}, {p: [-4, 8, 8], l: [0, 55, -29]}]},
-  ella: {light: 'weather', anchor: [900, 0, 0], keys: [{p: [896.4, 2.0, 3.6], l: [898.4, 2.4, -5]}, {p: [899.8, 2.1, 3.9], l: [899.8, 2.3, -3]}, {p: [902.9, 1.85, 2.6], l: [904.3, 1.65, -2.4]}], beats: 'words:ella:0,6,13'},
-  so: {light: 'weather', anchor: [900, 0, 0], keys: [{p: [902.9, 1.85, 2.6], l: [904.3, 1.65, -2.4]}, {p: [901.2, 2.1, 3.6], l: [901.0, 2.1, -3.5]}, {p: [899.6, 2.4, 4.4], l: [899.2, 2.6, -5]}]},
-  close: {light: 'morning', anchor: [320, 0, 0], keys: [{p: [319.6, 2.3, 11.6], l: [319.6, 1.0, 6.6]}, {p: [321.0, 2.3, 12.8], l: [317, 9, -12]}, {p: [321.6, 2.8, 15.4], l: [312, 22, -40]}], beats: 'words:close:0,6,13'},
+  hook: {light: 'office', anchor: [0, 0, 0], keys: [{p: [0.45, 2.05, 1.15], l: [0, 1.1, -0.1]}, {p: [0.2, 2.3, 1.75], l: [0, 1.2, -0.4]}, {p: [-0.5, 2.45, 3.0], l: [0, 1.55, -1.0]}], beats: 'words:hook:0,3,6'},
+  s02: {light: 'office', anchor: [0, 0, 0], keys: [{p: [-1.0, 2.35, 1.75], l: [-0.3, 1.2, -0.3]}, {p: [0.0, 2.3, 1.75], l: [0, 1.25, -0.3]}, {p: [0.8, 2.35, 1.85], l: [0.2, 1.3, -0.35]}]},
+  s03: {light: 'snow', anchor: [150, 0, 0], keys: [{p: [152.6, 3.6, 7.2], l: [150, 1.9, -3]}, {p: [150.8, 2.4, 4.8], l: [150, 1.4, -1.5]}, {p: [149.1, 2.0, 3.5], l: [150, 1.25, -1]}]},
+  s04: {light: 'snow', anchor: [180, 0, 0], keys: [{p: [178.4, 2.25, 3.1], l: [180, 1.35, -0.6]}, {p: [179.6, 2.35, 3.0], l: [180.1, 1.3, -0.5]}, {p: [181.1, 2.15, 2.7], l: [180.1, 1.35, -0.6]}]},
+  s05: {light: 'office', anchor: [300, 0, 0], keys: [{p: [297.3, 2.2, 2.1], l: [296.7, 1.8, -1.3]}, {p: [299.2, 2.4, 3.6], l: [298.8, 1.9, -1.5]}, {p: [303.6, 2.4, 3.7], l: [304, 2.2, -2]}], beats: 'words:s05:0,7,10'},
+  s06: {light: 'office', anchor: [304, 0, 0], keys: [{p: [303.6, 2.4, 3.7], l: [304, 2.2, -2]}, {p: [304.6, 2.35, 2.9], l: [304.1, 1.45, -0.6]}, {p: [305.4, 2.3, 2.5], l: [304.2, 1.3, -0.4]}]},
+  s07: {light: 'rain', anchor: [210, 0, 0], keys: [{p: [208.7, 2.1, 2.7], l: [209.8, 1.35, -0.5]}, {p: [209.9, 2.2, 3.2], l: [210.2, 1.45, -1]}, {p: [211.2, 2.15, 3.0], l: [210.2, 1.4, -0.9]}]},
+  s08: {light: 'dusk', anchor: [600, 0, 0], keys: [{p: [601.3, 2.5, 2.3], l: [600, 1.25, -0.6]}, {p: [600.3, 2.5, 1.7], l: [600, 1.1, -0.2]}, {p: [599.1, 2.55, 2.0], l: [600, 1.15, -0.3]}]},
+  s09: {light: 'office', anchor: [0, 0, 0], keys: [{p: [0.9, 2.3, 1.7], l: [0, 1.25, -0.3]}, {p: [0.1, 2.3, 1.5], l: [0, 1.25, -0.2]}, {p: [-0.6, 2.2, 1.65], l: [0, 1.3, -0.25]}]},
+  s10: {light: 'snow', anchor: [750, 0, 0], keys: [{p: [746.6, 2.6, 5.4], l: [748.3, 1.7, -0.6]}, {p: [749.2, 2.7, 5.6], l: [750, 1.8, -0.8]}, {p: [751.8, 2.5, 5.0], l: [750.9, 1.8, -1]}]},
+  s11: {light: 'dusk', anchor: [900, 0, 0], keys: [{p: [901.6, 2.5, 3.0], l: [900, 1.3, -0.6]}, {p: [900.3, 2.45, 2.8], l: [900, 1.35, -0.7]}, {p: [899.0, 2.35, 3.1], l: [900.1, 1.5, -0.9]}]},
+  s12: {light: 'dusk', anchor: [1050, 0, 0], keys: [{p: [1047.8, 2.3, 3.6], l: [1049.4, 1.7, -1.5]}, {p: [1049.2, 2.2, 3.0], l: [1050, 1.55, -0.8]}, {p: [1050.7, 2.25, 2.5], l: [1050, 1.5, -0.6]}], beats: 'words:s12:0,6,14'},
+  s13: {light: 'office', anchor: [0, 0, 0], keys: [{p: [-0.8, 2.3, 2.5], l: [0, 1.6, -0.8]}, {p: [0, 2.4, 3.1], l: [0, 1.85, -1]}, {p: [0.6, 2.5, 3.6], l: [0, 1.9, -1]}]},
 };
 
 // precompute curves + beat times
@@ -76,7 +82,7 @@ export function cameraAt(t) {
   return {key: k, pos: C.p.getPointAt(u), look: C.l.getPointAt(u), plan: PLAN[k], a: C.a, b: C.b};
 }
 // dip-to-cream opacity around location changes (0.4 s total)
-const CONT = new Set(['but', 'so']); // these shots continue the previous camera move
+const CONT = new Set(['s02', 's06']); // these shots continue the previous camera move
 export function dipAt(t) {
   let o = 0;
   keys.forEach((k, i) => {
