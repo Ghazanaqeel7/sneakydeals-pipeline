@@ -1,90 +1,101 @@
 {
  "fps": 30,
- "duration": 63.23,
+ "duration": 46.15,
  "shots": [
   {
    "key": "hook",
    "start": 0.15,
-   "end": 5.582,
-   "words": 15,
-   "text": "In nineteen seventy-eight, welders secretly patched a brand new New York skyscraper, every single night."
+   "end": 2.73,
+   "words": 7,
+   "text": "Monopoly secretly helped prisoners of war escape."
   },
   {
-   "key": "cta",
-   "start": 5.974,
-   "end": 11.538,
-   "words": 23,
-   "text": "Before we go deep into today's story, take a second to like this video and subscribe if you haven't. Let's get into it."
+   "key": "s02",
+   "start": 3.15,
+   "end": 5.632,
+   "words": 6,
+   "text": "Maps. Tiny compasses. Even real money."
   },
   {
-   "key": "tower",
-   "start": 11.93,
-   "end": 16.684,
-   "words": 13,
-   "text": "It stood fifty-nine stories high on giant stilts, and it had just opened."
+   "key": "s03",
+   "start": 6.052,
+   "end": 10.852,
+   "words": 17,
+   "text": "You see, during World War Two, thousands of Allied airmen and soldiers were stuck in German camps."
   },
   {
-   "key": "rules",
-   "start": 17.077,
-   "end": 20.643,
-   "words": 11,
-   "text": "The building rules only asked about wind hitting the flat sides."
-  },
-  {
-   "key": "but",
-   "start": 21.036,
-   "end": 26.334,
-   "words": 16,
-   "text": "But a student asked about corner winds, and the numbers showed about forty percent more force."
-  },
-  {
-   "key": "then",
-   "start": 26.726,
-   "end": 31.59,
-   "words": 16,
-   "text": "Then the engineer learned the builders had swapped his welded joints for bolts to save money."
-  },
-  {
-   "key": "storm",
-   "start": 31.983,
-   "end": 35.961,
+   "key": "s04",
+   "start": 11.192,
+   "end": 14.477,
    "words": 14,
-   "text": "A big enough storm could snap those bolts, right in the middle of Manhattan."
+   "text": "To get home, they needed a map. But guards searched everything that came in."
   },
   {
-   "key": "yousee",
-   "start": 36.353,
-   "end": 42.624,
-   "words": 19,
-   "text": "You see, a weld turns a joint into one solid piece. Bolts are only as strong as the bolts."
-  },
-  {
-   "key": "night",
-   "start": 43.017,
-   "end": 48.297,
-   "words": 14,
-   "text": "Every night after the offices emptied, welders covered the bolted joints with steel plates."
-  },
-  {
-   "key": "ella",
-   "start": 48.69,
-   "end": 53.756,
+   "key": "s05",
+   "start": 14.897,
+   "end": 20.385,
    "words": 15,
-   "text": "During the repair, Hurricane Ella headed for New York, and evacuation plans were drawn up."
+   "text": "So British military intelligence called a company in Leeds. Waddingtons, the British maker of Monopoly."
   },
   {
-   "key": "so",
-   "start": 54.148,
-   "end": 58.165,
+   "key": "s06",
+   "start": 20.805,
+   "end": 22.875,
+   "words": 8,
+   "text": "Waddingtons already knew how to print on silk."
+  },
+  {
+   "key": "s07",
+   "start": 23.295,
+   "end": 25.705,
    "words": 10,
-   "text": "So everyone watched the forecasts, until the storm turned away."
+   "text": "Silk didn't rustle, and it didn't fall apart when wet."
   },
   {
-   "key": "close",
-   "start": 58.558,
-   "end": 62.476,
+   "key": "s08",
+   "start": 26.125,
+   "end": 29.711,
+   "words": 12,
+   "text": "Workers hid the maps inside special game sets, along with small tools."
+  },
+  {
+   "key": "s09",
+   "start": 30.032,
+   "end": 31.995,
+   "words": 7,
+   "text": "And under the play money? Real banknotes."
+  },
+  {
+   "key": "s10",
+   "start": 32.381,
+   "end": 35.761,
    "words": 13,
-   "text": "The repair worked, and the public didn't hear about it until nineteen ninety-five."
+   "text": "The games were sent through made-up charities, so nobody would suspect a thing."
+  },
+  {
+   "key": "s11",
+   "start": 36.181,
+   "end": 38.708,
+   "words": 10,
+   "text": "Inside the camp, it looked like just another board game."
+  },
+  {
+   "key": "s12",
+   "start": 39.128,
+   "end": 43.078,
+   "words": 15,
+   "text": "The secret was kept for years. And not one rigged set is known to survive."
+  },
+  {
+   "key": "s13",
+   "start": 43.498,
+   "end": 45.398,
+   "words": 7,
+   "text": "Follow for the next true sneaky deal."
   }
+ ],
+ "hookTitle": [
+  "ESCAPE MAPS",
+  "IN MONOPOLY?!"
  ]
 }
