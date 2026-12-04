@@ -76,9 +76,9 @@ export function buildWorld() {
   const comps = [0, 1, 2].map((i) => { const c = compass(); add(c, A + 0.12 + i * 0.26, 1.5 + (i % 2) * 0.14, 0.05 - i * 0.12); c.rotation.x = 0.8; c.scale.setScalar(0.8); return c; });
   const cash = new THREE.Group(); for (let i = 0; i < 4; i++) { const n = note(true); n.position.set((i - 1.5) * 0.1, i * 0.02, 0); n.rotation.y = (i - 1.5) * 0.22; cash.add(n); } add(cash, A + 0.42, 1.34, 0.28); cash.rotation.x = 0.6;
   // s09 money fan
-  const money = []; for (let i = 0; i < 7; i++) { const g = new THREE.Group(); const n = note(i >= 4); n.position.x = 0.2; g.add(n); add(g, A - 0.2, 1.32 + i * 0.025, 0.05); money.push(g); }
-  const playTag = hideSign(wallSign('PLAY MONEY', 0.8, 0.22, A - 0.45, 1.98, -0.3, {bg: '#f7c9d4'}));
-  const realTag = hideSign(wallSign('REAL MONEY!', 1.05, 0.3, A + 0.2, 1.72, -0.2, {bg: '#7ed07a'}));
+  const money = []; for (let i = 0; i < 7; i++) { const g = new THREE.Group(); const n = note(i >= 4); n.scale.setScalar(1.25); n.position.x = 0.25; g.add(n); add(g, A - 0.2, 1.32 + i * 0.025, 0.05); money.push(g); }
+  const playTag = hideSign(wallSign('PLAY MONEY', 0.82, 0.22, A - 0.05, 2.13, -0.3, {bg: '#f7c9d4'}));
+  const realTag = hideSign(wallSign('REAL MONEY!', 1.0, 0.3, A + 0.12, 1.77, -0.2, {bg: '#7ed07a'}));
   const follow = hideSign(wallSign('FOLLOW', 2.1, 0.95, A, 2.85, -1.1, {bg: '#e0533d', fg: '#ffffff', sub: 'MORE SNEAKY DEALS'}));
 
   // ======== PRISON CAMP YARD (s03) ========
@@ -133,8 +133,8 @@ export function buildWorld() {
   const N = LOC.rain;
   yard(N, W, 61);
   const flyer = person({palette: 'engineer', seed: 51}, N - 0.15, -0.9);
-  const back = person({palette: 'official', hat: 'cap', seed: 52}, N + 1.25, -3.2);
-  const held = new THREE.Group(); const hm = slab(0.86, 0.02, 0.66, mapTex(), '#d9c79a'); hm.rotation.x = Math.PI / 2 - 0.25; held.add(hm); add(held, N - 0.15, 1.18, -0.52);
+  const back = person({palette: 'official', hat: 'cap', seed: 52}, N + 1.25, -4.4);
+  const held = new THREE.Group(); const hm = slab(0.86, 0.02, 0.66, mapTex(), '#d9c79a'); hm.rotation.x = Math.PI / 2 - 0.25; held.add(hm); add(held, N - 0.15, 1.05, -0.52);
   W.add(crate('', {x: N - 1.7, y: 0.35, z: -0.9, s: 0.65}), P.at(P.barrel('#6b4a36'), N + 1.6, 0.05, -0.6));
   const lant = new THREE.Mesh(new THREE.SphereGeometry(0.13, 10, 8), new THREE.MeshBasicMaterial({color: '#ffd37a'})); add(lant, N - 1.7, 0.9, -0.9);
   const shh = hideSign(wallSign('NO RUSTLE', 1.35, 0.4, N - 0.4, 2.45, -1.0, {bg: '#ffd84a'}));
@@ -157,13 +157,13 @@ export function buildWorld() {
   W.add(P.at(P.toolRack(1), S - 2.0, 2.2, -5.35), P.at(P.toolRack(4), S + 2.0, 2.2, -5.35), P.at(P.bookshelf(22), S, 0.05, -5.15), P.at(P.deskLamp(), S - 1.15, 1.06, -0.65), P.at(P.papers(5, 8), S + 1.05, 1.065, 0.1), P.at(P.mug('#c8463a'), S + 1.15, 1.06, -0.6));
   for (let i = 0; i < 3; i++) W.add(slab(0.5, 0.07, 0.5, boardTex(), '#6b8a62').translateX(S - 1.0).translateY(1.1 + i * 0.075).translateZ(0.1));
   const secretTag = hideSign(wallSign('TOP SECRET', 1.6, 0.44, S, 2.75, -1.6, {bg: '#c8463a', fg: '#ffffff'}));
-  const tools = hideSign(wallSign('+ SMALL TOOLS', 1.35, 0.32, S + 0.15, 2.18, -0.9, {bg: '#ffd84a'}));
+  const tools = hideSign(wallSign('+ SMALL TOOLS', 1.5, 0.4, S + 0.05, 2.2, -0.9, {bg: '#ffd84a'}));
 
   // ======== CAMP GATE + TRUCK (s10) ========
   const T = LOC.gate;
   yard(T, W, 81);
   for (const x of [1.4, 4.6]) W.add(box(0.4, 4.2, 0.4, '#5a3a26', {x: T + x, y: 2.1, z: -2.2}));
-  wallSign('CAMP GATE', 2.2, 0.55, T + 3.0, 4.2, -2.0, {bg: '#f4ead4'});
+  wallSign('CAMP GATE', 2.0, 0.5, T + 1.9, 4.05, -2.0, {bg: '#f4ead4'});
   const truck = new THREE.Group(); truck.add(box(2.6, 0.25, 1.5, '#4b4f55', {y: 0.7}), box(1.0, 1.35, 1.5, '#5f7d4f', {x: 1.55, y: 1.35}), box(0.5, 0.55, 1.52, '#cdeefb', {x: 1.82, y: 1.62}));
   for (const x of [-0.8, 1.55]) for (const z of [-0.75, 0.75]) { const wh = cyl(0.42, 0.42, 0.28, '#2b2b2e', {seg: 18}); wh.rotation.x = Math.PI / 2; wh.position.set(x, 0.45, z); truck.add(wh); truck.add(box(0.22, 0.22, 0.06, '#aab3bb', {x, y: 0.45, z: z + Math.sign(z) * 0.16, thick: 0.008})); }
   for (const [x, y, s] of [[-0.85, 1.25, 0.8], [0.15, 1.25, 0.8], [-0.35, 2.0, 0.65]]) truck.add(crate('GAMES', {x, y, z: 0.1, s}));
@@ -174,21 +174,21 @@ export function buildWorld() {
 
   // ======== PRISON HUT TABLE (s11) ========
   const H = LOC.hut;
-  W.add(room(H, {w: 13, h: 5.4, d: 10, wall: '#a7764e', floor: '#6b4a36', seed: 91}));
+  W.add(room(H, {w: 13, h: 5.4, d: 10, wall: '#6f93a8', floor: '#8a6a50', seed: 91}));
   lamps(H, 5.0);
   add(gameTable('#8a5a3b', 2.4, 1.5), H, 0.05, -0.2);
   add(slab(1.0, 0.05, 1.0, boardTex(), '#6b8a62'), H, 1.08, -0.2);
   const dice = [0, 1].map((i) => { const d = box(0.11, 0.11, 0.11, '#fbf7ee', {thick: 0.01}); W.add(d); return d; });
   for (let i = 0; i < 5; i++) W.add(cyl(0.045, 0.045, 0.1, ['#c8363a', '#2f6db3', '#f2c12e', '#4f8a4a', '#7a4f73'][i], {x: H - 0.35 + i * 0.17, y: 1.16, z: -0.52 + (i % 3) * 0.3, thick: 0.007}));
   const gamers = [person({palette: 'engineer', seed: 81}, H - 1.35, -0.6), person({palette: 'welder', hat: 'cap', seed: 82}, H + 0.1, -1.5), person({palette: 'mustard', seed: 83}, H + 1.4, -0.55)];
-  const passer = person({palette: 'official', hat: 'cap', seed: 84}, H - 2.2, -2.8);
+  const passer = person({palette: 'official', hat: 'cap', seed: 84}, H - 2.2, -2.5, 0.2);
   for (const x of [-4.2, 4.2]) { for (const y of [0.6, 1.9]) { W.add(box(1.8, 0.14, 1.0, '#5a3a26', {x: H + x, y, z: -4.2}), box(1.7, 0.18, 0.9, '#9fb4c8', {x: H + x, y: y + 0.15, z: -4.2})); } for (const dx of [-0.9, 0.9]) W.add(box(0.12, 2.6, 0.12, '#5a3a26', {x: H + x + dx, y: 1.3, z: -3.75})); }
   W.add(box(1.7, 1.2, 0.1, '#cdd9ea', {x: H, y: 3.0, z: -4.92}), box(0.07, 1.2, 0.12, '#5a3a26', {x: H, y: 3.0, z: -4.9}), box(1.7, 0.07, 0.12, '#5a3a26', {x: H, y: 3.0, z: -4.9}), crate('', {x: H - 2.1, y: 0.35, z: -0.4, s: 0.65}), P.at(P.barrel('#6b4a36'), H + 2.4, 0.05, -1.6), P.at(P.mug('#2f6db3'), H + 0.85, 1.06, 0.2));
-  const just = hideSign(wallSign('JUST A GAME?', 1.75, 0.42, H, 2.55, -1.0, {bg: '#ffd84a'}));
+  const just = hideSign(wallSign('JUST A GAME?', 2.1, 0.52, H, 2.5, -0.9, {bg: '#ffd84a'}));
 
   // ======== ARCHIVE (s12) ========
   const E = LOC.archive;
-  W.add(room(E, {w: 14, h: 6, d: 11, wall: '#6a5a7a', floor: '#6b4a36', seed: 95}));
+  W.add(room(E, {w: 14, h: 6, d: 11, wall: '#7f86ad', floor: '#8a6a50', seed: 95}));
   lamps(E, 5.2);
   for (const x of [-5, -2.6, 2.6, 5]) { W.add(P.at(P.bookshelf(40 + x, 2.2, 3.0), E + x, 0.05, -4.9)); W.add(crate('FILES', {x: E + x * 0.75, y: 0.35, z: -2.8, s: 0.65})); }
   add(box(1.3, 1.0, 0.9, '#8a5a3b'), E, 0.55, -0.6);
@@ -196,13 +196,13 @@ export function buildWorld() {
   for (const x of [-0.62, 0.62]) for (const z of [-0.42, 0.42]) W.add(box(0.035, 0.76, 0.035, '#d9a933', {x: E + x, y: 1.44, z: -0.6 + z, thick: 0.006}));
   for (const z of [-0.42, 0.42]) W.add(box(1.28, 0.04, 0.04, '#d9a933', {x: E, y: 1.83, z: -0.6 + z, thick: 0.006}));
   const q = hideSign(wallSign('?', 0.34, 0.44, E, 1.4, -0.55, {bg: '#fff4cf'}));
-  wallSign('RIGGED SET', 1.15, 0.26, E, 0.8, -0.13, {bg: '#f4ead4'});
+  wallSign('RIGGED SET', 1.15, 0.26, E, 0.95, -0.13, {bg: '#f4ead4'});
   const stamp = hideSign(wallSign('KEPT SECRET', 1.85, 0.46, E - 0.3, 2.85, -1.3, {bg: '#c8463a', fg: '#ffffff'}));
   const none = hideSign(wallSign('NONE SURVIVE', 1.75, 0.42, E, 2.3, -0.8, {bg: '#ffd84a'}));
   const keeper = person({palette: 'clerk', glasses: true, seed: 91}, E - 1.45, -1.3);
   const webs = new THREE.Group(); for (let i = 0; i < 40; i++) { const r = rng(i + 3); const m = new THREE.Mesh(new THREE.SphereGeometry(0.012, 5, 4), new THREE.MeshBasicMaterial({color: '#ffe9b8'})); m.userData.s = [r(), r(), r()]; webs.add(m); } W.add(webs);
 
-  for (let i = 0; i < 4; i++) W.add(cloud(C - 30 + i * 200, 40, -90, 5));
+  for (let i = 0; i < 4; i++) W.add(cloud(C + 40 + i * 210, 62, -110, 5));
 
   const pop = (s, t, at, on = true) => { s.visible = on && t >= at; if (s.visible) { const k = ease(t, at, at + 0.22); s.scale.setScalar(0.3 + 0.7 * k + Math.sin(k * Math.PI) * 0.18); } };
   const hop = (o, t, at, y, on, s = 1) => { o.visible = on && t >= at; const k = ease(t, at, at + 0.28); o.position.y = y - (1 - k) * 0.3 + Math.sin(k * Math.PI) * 0.15 + Math.sin(t * 4) * 0.01; o.scale.setScalar(s * (0.4 + 0.6 * k)); };
@@ -242,7 +242,7 @@ export function buildWorld() {
     // rain
     const unfold = ease(t, wordT('s07', 0) - 0.3, wordT('s07', 3)); held.scale.set(0.3 + 0.7 * unfold, 1, 1);
     flyer.userData.armL.rotation.z = -1.25; flyer.userData.armR.rotation.z = 1.25;
-    back.position.x = N + 1.9 - (shot === 's07' ? (t - wordT('s07', 0)) * 0.35 : 0); back.userData.yaw = Math.PI; back.rotation.y = Math.PI;
+    back.position.x = N + 1.9 - (shot === 's07' ? (t - wordT('s07', 0)) * 0.35 : 0); 
     pop(shh, t, wordT('s07', 2), in_('s07')); pop(wet, t, wordT('s07', 9), in_('s07'));
     drops.forEach((m) => { const [a, b, c] = m.userData.s; const f = (t * (1.3 + 0.5 * a) + b) % 1; m.visible = shot === 's07'; m.position.set(N - 6 + a * 12, 6 - f * 6, -6 + c * 8); if (m.position.distanceTo(cam.position) < 1.6) m.visible = false; });
     // secret workshop: items slide into the cut-out board, then it is covered
@@ -260,7 +260,7 @@ export function buildWorld() {
     gateGuard.userData.armL.rotation.z = shot === 's10' && t > wordT('s10', 8) ? -2.1 - Math.sin(t * 7) * 0.3 : 0;
     // hut
     dice.forEach((d, i) => { const k = ease(t, wordT('s11', 3) + i * 0.1, wordT('s11', 6) + i * 0.1); d.position.set(H - 0.6 + k * (0.65 + i * 0.2), 1.17 + Math.abs(Math.sin(k * 9)) * 0.35 * (1 - k), 0.15 - i * 0.2); d.rotation.set((1 - k) * 8, i, (1 - k) * 6); });
-    passer.position.x = H - 2.0 + (shot === 's11' ? (t - wordT('s11', 0)) * 1.15 : 0); passer.position.y = 0.05 + Math.abs(Math.sin(t * 7)) * 0.05;
+    passer.position.x = H - 2.0 + (shot === 's11' ? (t - wordT('s11', 0)) * 1.15 : 0); passer.position.y = 0.2 + Math.abs(Math.sin(t * 7)) * 0.05;
     gamers.forEach((c, i) => { c.userData.armR.rotation.z = shot === 's11' ? 0.8 + Math.sin(t * 5 + i * 2) * 0.45 : 0; });
     pop(just, t, wordT('s11', 7), in_('s11'));
     // archive
