@@ -1685,7 +1685,9 @@
       "run": "47160582310",
       "video_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-022-amazon-door-desks/final.mp4",
       "preview_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-022-amazon-door-desks/preview.mp4",
-      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/022-amazon-door-desks.mp4"
+      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/022-amazon-door-desks.mp4",
+      "yt_scheduled_for": "2026-12-05T00:00:00Z",
+      "yt_queued_at": "2026-12-04T11:19:17Z"
     },
     "023-monopoly-escape-maps": {
       "status": "script_approved",
