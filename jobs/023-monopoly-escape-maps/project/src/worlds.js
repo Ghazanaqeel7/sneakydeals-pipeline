@@ -113,7 +113,7 @@ export function buildWorld() {
   W.add(P.at(P.filingCabinet(), L - 2.0, 0.05, -4.9), P.at(P.filingCabinet('#8f7d6a'), L + 1.9, 0.05, -4.9), P.at(P.bookshelf(7), L - 0.2, 0.05, -5.15));
   wallSign('LONDON', 1.5, 0.42, L, 3.55, -2.9, {bg: '#f4ead4'});
   add(slab(1.6, 1.2, 0.05, mapTex(), '#6b4a36'), L - 1.9, 2.5, -5.28).rotation.x = Math.PI / 2;
-  person({palette: 'clerk', seed: 44}, L - 1.35, -1.9); add(books(7, 61), L + 1.25, 0.05, -0.9); W.add(crate('FILES', {x: L - 1.6, y: 0.35, z: 0.1, s: 0.6}), P.at(P.rug(3.6, 2.4, '#2e3f6b', '#d9a441'), L, 0.1, -0.2), P.at(P.rug(4.4, 2.6, '#33607a', '#d9a441'), K + 4.1, 0.1, -0.4));
+  person({palette: 'clerk', seed: 44}, L - 1.35, -1.9); add(books(7, 61), L + 1.95, 0.05, -1.7); W.add(crate('FILES', {x: L - 1.6, y: 0.35, z: 0.1, s: 0.6}), P.at(P.rug(3.6, 2.4, '#2e3f6b', '#d9a441'), L, 0.1, -0.2), P.at(P.rug(4.4, 2.6, '#33607a', '#d9a441'), K + 4.1, 0.1, -0.4));
   const mi = hideSign(wallSign('BRITISH INTELLIGENCE', 2.25, 0.36, L + 0.15, 2.95, -2.3, {bg: '#ffd84a', font: 'bold 62px Arial'}));
   const ring = hideSign(wallSign('RING!', 0.85, 0.34, L + 0.65, 2.25, -0.9, {bg: '#f2a03d'}));
   const R = K + 4.0;

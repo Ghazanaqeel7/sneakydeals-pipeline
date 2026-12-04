@@ -44,7 +44,7 @@ export const PLAN = {
   s02: {light: 'office', anchor: [0, 0, 0], keys: [{p: [-1.0, 2.35, 1.75], l: [-0.3, 1.2, -0.3]}, {p: [0.0, 2.3, 1.75], l: [0, 1.25, -0.3]}, {p: [0.8, 2.35, 1.85], l: [0.2, 1.3, -0.35]}]},
   s03: {light: 'snow', anchor: [150, 0, 0], keys: [{p: [152.6, 3.6, 7.2], l: [150, 1.9, -3]}, {p: [150.8, 2.4, 4.8], l: [150, 1.4, -1.5]}, {p: [149.1, 2.0, 3.5], l: [150, 1.25, -1]}]},
   s04: {light: 'snow', anchor: [180, 0, 0], keys: [{p: [178.4, 2.25, 3.1], l: [180, 1.35, -0.6]}, {p: [179.6, 2.35, 3.0], l: [180.1, 1.3, -0.5]}, {p: [181.1, 2.15, 2.7], l: [180.1, 1.35, -0.6]}]},
-  s05: {light: 'office', anchor: [300, 0, 0], keys: [{p: [297.3, 2.2, 2.1], l: [296.7, 1.8, -1.3]}, {p: [299.2, 2.4, 3.6], l: [298.8, 1.9, -1.5]}, {p: [303.6, 2.4, 3.7], l: [304, 2.2, -2]}], beats: 'words:s05:0,7,10'},
+  s05: {light: 'office', anchor: [300, 0, 0], byKey: true, keys: [{p: [296.8, 2.2, 2.3], l: [296.5, 1.75, -1.4]}, {p: [297.2, 2.2, 2.5], l: [296.8, 1.8, -1.4]}, {p: [303.0, 2.45, 3.9], l: [303.5, 2.1, -2]}, {p: [303.6, 2.4, 3.7], l: [304, 2.2, -2]}], beats: 'words:s05:0,7,11,15'},
   s06: {light: 'office', anchor: [304, 0, 0], keys: [{p: [303.6, 2.4, 3.7], l: [304, 2.2, -2]}, {p: [304.6, 2.35, 2.9], l: [304.1, 1.45, -0.6]}, {p: [305.4, 2.3, 2.5], l: [304.2, 1.3, -0.4]}]},
   s07: {light: 'rain', anchor: [210, 0, 0], keys: [{p: [208.7, 2.1, 2.7], l: [209.8, 1.35, -0.5]}, {p: [209.9, 2.2, 3.2], l: [210.2, 1.45, -1]}, {p: [211.2, 2.15, 3.0], l: [210.2, 1.4, -0.9]}]},
   s08: {light: 'dusk', anchor: [600, 0, 0], keys: [{p: [601.3, 2.5, 2.3], l: [600, 1.25, -0.6]}, {p: [600.3, 2.5, 1.7], l: [600, 1.1, -0.2]}, {p: [599.1, 2.55, 2.0], l: [600, 1.15, -0.3]}]},
@@ -80,7 +80,8 @@ export function shotAt(t) {
 export function cameraAt(t) {
   const k = shotAt(t); const C = CURVES[k];
   const u = warpU(C.T, t);
-  return {key: k, pos: C.p.getPointAt(u), look: C.l.getPointAt(u), plan: PLAN[k], a: C.a, b: C.b};
+  const at = PLAN[k].byKey ? 'getPoint' : 'getPointAt';
+  return {key: k, pos: C.p[at](u), look: C.l[at](u), plan: PLAN[k], a: C.a, b: C.b};
 }
 // dip-to-cream opacity around location changes (0.4 s total)
 const CONT = new Set(['s02', 's06']); // these shots continue the previous camera move

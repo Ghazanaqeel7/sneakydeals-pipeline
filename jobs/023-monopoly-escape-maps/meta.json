@@ -17,7 +17,15 @@
     "ESCAPE MAPS",
     "IN MONOPOLY?!"
   ],
-  "thumb": {},
+  "thumb": {
+    "frame": 75,
+    "box": "MONOPOLY",
+    "line1": "HID ESCAPE",
+    "line2": "MAPS?!",
+    "box_color": "#2f8f8a",
+    "bg_zoom": 1.5,
+    "bg_shift": -170
+  },
   "instagram": {
     "caption": "Monopoly games once hid real escape maps for prisoners of war 🗺️\n\nBritish intelligence worked with the Leeds maker of the game.\nSilk maps, small tools and real money, all inside a box.\n\nWhat would you hide in a board game? 👇\nFollow for a new sneaky deal every day.\n\n⚠️ Dramatised illustration, real facts.",
     "hashtags": [
