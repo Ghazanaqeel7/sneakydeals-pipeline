@@ -1634,11 +1634,11 @@
       "fb_thumb_set": "2026-12-04T06:12:00Z"
     },
     "022-amazon-door-desks": {
-      "status": "video_ready",
-      "updated": "2026-12-03T18:51:27Z",
+      "status": "video_sent",
+      "updated": "2026-12-04T06:12:09Z",
       "title": "Amazon's First Desks Were Doors From Home Depot",
-      "vote_msg": "1796278393.225319",
-      "vote_kind": "script",
+      "vote_msg": "",
+      "vote_kind": "",
       "progress": [
         {
           "t": "2026-12-03T11:20:36Z",
@@ -1684,9 +1684,11 @@
       "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/022-amazon-door-desks.mp4"
     },
     "023-monopoly-escape-maps": {
-      "status": "script_ready",
-      "updated": "2026-12-04T06:11:49Z",
-      "title": "Monopoly Boards Secretly Helped Prisoners Escape"
+      "status": "script_sent",
+      "updated": "2026-12-04T06:12:09Z",
+      "title": "Monopoly Boards Secretly Helped Prisoners Escape",
+      "vote_msg": "",
+      "vote_kind": ""
     }
   },
   "ideas": [
