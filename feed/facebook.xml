@@ -6,6 +6,17 @@
 <description>Approved videos for the Sneaky Deals Facebook Page. Zap "Sneaky Deals -> Facebook" (RSS by Zapier -> Facebook Pages Create Page Video) reads this feed. n8n adds one item per publish day, right after feed/youtube.xml.</description>
 <!--ITEMS-->
 <item>
+<title>Microsoft Paid $150 Million to Save Apple</title>
+<description><![CDATA[In 1997 Apple's biggest rival, Microsoft, invested $150 million in it. Steve Jobs announced it on stage while Bill Gates appeared on a giant screen. Would you have taken the deal?
+
+#apple #businesshistory]]></description>
+<link>https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/021-microsoft-saved-apple/thumbnail.jpg</link>
+<guid isPermaLink="false">021-microsoft-saved-apple</guid>
+<pubDate>Fri, 04 Dec 2026 00:55:02 GMT</pubDate>
+<enclosure url="https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/021-microsoft-saved-apple.mp4" type="video/mp4" length="0"/>
+</item>
+
+<item>
 <title>Starbucks Was Sold for $3.8 Million</title>
 <description><![CDATA[In 1987 Starbucks had six stores and a $3.8 million price tag. A former employee raised the money and bought it. Would you have taken that deal?
 

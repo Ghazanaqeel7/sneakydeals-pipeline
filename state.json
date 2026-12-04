@@ -1610,9 +1610,13 @@
         {
           "t": "2026-12-02T17:33:10Z",
           "msg": "✅ LIVE on YouTube: \"Microsoft Paid $150 Million to Save Apple\" https://youtu.be/WvIait4o-xo"
+        },
+        {
+          "t": "2026-12-04T00:55:02Z",
+          "msg": "📱 Instagram + Facebook: \"Microsoft Paid $150 Million to Save Apple\" queued, Zapier posts it within ~15 min."
         }
       ],
-      "progress_count": 10,
+      "progress_count": 11,
       "decided_via": "dashboard",
       "decided_at": "2026-12-01T14:18:08Z",
       "run": "46365318880",
@@ -1623,7 +1627,10 @@
       "yt_queued_at": "2026-12-01T14:18:28Z",
       "yt_video_id": "WvIait4o-xo",
       "yt_live_at": "2026-12-02T17:33:10Z",
-      "thumb_queued_at": "2026-12-02T17:33:10Z"
+      "thumb_queued_at": "2026-12-02T17:33:10Z",
+      "ig_at": "2026-12-04T00:55:02Z",
+      "fb_at": "2026-12-04T00:55:02Z",
+      "reels_at": "2026-12-04T00:55:02Z"
     },
     "022-amazon-door-desks": {
       "status": "video_ready",
