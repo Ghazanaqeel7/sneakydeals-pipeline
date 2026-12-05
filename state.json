@@ -1770,7 +1770,9 @@
       "run": "47385527182",
       "video_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-023-monopoly-escape-maps/final.mp4",
       "preview_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-023-monopoly-escape-maps/preview.mp4",
-      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/023-monopoly-escape-maps.mp4"
+      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/023-monopoly-escape-maps.mp4",
+      "yt_scheduled_for": "2026-12-06T00:00:00Z",
+      "yt_queued_at": "2026-12-05T17:02:38Z"
     }
   },
   "ideas": [
