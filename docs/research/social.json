@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-04T06:12:00Z",
+ "updated": "2026-12-05T06:10:26Z",
  "source": "Composio (Instagram + Facebook Graph API), refreshed by Claude's production run once a day",
  "instagram": {
   "account": "sneakydealstv",
   "followers": 0,
   "posts": [
+   {
+    "id": "18201005662404850",
+    "job": "022-amazon-door-desks",
+    "t": "2026-12-05T02:11:31Z",
+    "url": "https://www.instagram.com/reel/DgjK96RoUHh/",
+    "views": 177,
+    "reach": 155,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
    {
     "id": "18357502771268767",
     "job": "021-microsoft-saved-apple",
@@ -214,14 +226,24 @@
  "facebook": {
   "page": "Sneaky Deals",
   "page_id": "1392110527326521",
-  "followers": 2,
+  "followers": 3,
   "posts": [
+   {
+    "id": "1392110527326521_122120463675537552",
+    "job": "022-amazon-door-desks",
+    "t": "2026-12-05T01:58:05Z",
+    "url": "https://www.facebook.com/reel/2239376203654491/",
+    "views": 210,
+    "reactions": 2,
+    "comments": 0,
+    "shares": 0
+   },
    {
     "id": "1392110527326521_122120113713537552",
     "job": "021-microsoft-saved-apple",
     "t": "2026-12-04T01:09:02Z",
     "url": "https://www.facebook.com/reel/1566189795343382/",
-    "views": 249,
+    "views": 253,
     "reactions": 0,
     "comments": 0,
     "shares": 0
