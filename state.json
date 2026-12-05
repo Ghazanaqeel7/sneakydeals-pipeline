@@ -1634,7 +1634,7 @@
       "fb_thumb_set": "2026-12-04T06:12:00Z"
     },
     "022-amazon-door-desks": {
-      "status": "video_approved",
+      "status": "published",
       "updated": "2026-12-04T11:18:51Z",
       "title": "Amazon's First Desks Were Doors From Home Depot",
       "vote_msg": "1796364733.417309",
@@ -1701,7 +1701,8 @@
       "thumb_queued_at": "2026-12-05T01:53:02Z",
       "ig_at": "2026-12-05T01:53:02Z",
       "fb_at": "2026-12-05T01:53:02Z",
-      "reels_at": "2026-12-05T01:53:02Z"
+      "reels_at": "2026-12-05T01:53:02Z",
+      "published_at": "2026-12-05T04:43:32Z"
     },
     "023-monopoly-escape-maps": {
       "status": "video_sent",
