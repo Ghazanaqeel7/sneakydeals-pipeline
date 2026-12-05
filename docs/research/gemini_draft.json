@@ -1,15 +1,20 @@
 {
-  "generated_at": "2026-12-03T05:29:22.604933+00:00",
+  "generated_at": "2026-12-05T14:39:08.907273+00:00",
   "format": "short",
-  "item_day": "Tue 1 Dec",
-  "topic": "Heinz turned its ketchup bottle upside down (squeeze bottle, 2002) - sourcing still needed",
-  "title": "Heinz Turned Its Bottle Upside Down. Sales Jumped.",
+  "item_day": "Fri 4 Dec",
+  "topic": "Nintendo began in 1889 selling handmade playing cards",
+  "title": "Nintendo Started by Selling Playing Cards",
   "unverified": true,
   "note": "Gemini first draft, NOT fact-checked. Claude must verify every claim with its own 2-source rule before using any of it in a real job file.",
-  "draft_script": "Heinz had a problem in the late nineties. Their glass ketchup bottle was iconic, but it was slow. People shook it, hit the bottom, and sometimes gave up and bought a competitor. Heinz didn't just redesign the bottle. They changed consumer physics. In 2002, they launched an upside-down squeeze bottle with a silicone valve. The cap sat flat on the counter. The ketchup was always pooled at the opening, ready to dispense instantly. No shaking required. But here is the business trick. By making the product easier to use, people used it faster. The easier it is to dispense, the faster the bottle empties. Faster emptying means households buy replacements sooner. Sales jumped millions of dollars in the first year alone. A packaging change disguised as convenience became a consumption accelerator. Check the sales figures before and after 2002 to confirm the exact revenue jump.",
+  "draft_script": "Nintendo didn't always make video games. In 1889, Fusajiro Yamauchi started the company in Kyoto. They made handmade playing cards called hanafuda. The cards were crafted from mulberry bark. They were durable and expensive. Yakuza gambling dens bought them in bulk. Yamauchi hired workers to keep up with demand. By the early 1900s, Nintendo was the largest playing card company in Japan. They later tried running taxi companies, TV networks, and love hotels. None of those ventures lasted. In the 1960s, they finally found success in toys before moving to electronic games.",
   "claims": [
-    "Heinz launched an upside-down squeeze bottle with a silicone valve in 2002",
-    "The cap sat flat on the counter keeping ketchup pooled at the opening",
-    "Sales jumped by millions of dollars in the first year after the redesign"
+    "Nintendo was founded in 1889",
+    "Fusajiro Yamauchi started the company in Kyoto",
+    "The original product was handmade hanafuda playing cards",
+    "The cards were crafted from mulberry bark",
+    "Yakuza gambling dens bought the cards in bulk",
+    "By the early 1900s, Nintendo was the largest playing card company in Japan",
+    "Nintendo operated taxi companies, TV networks, and love hotels",
+    "Nintendo moved into toys in the 1960s before electronic games"
   ]
 }
