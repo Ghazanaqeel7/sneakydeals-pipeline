@@ -1,20 +1,17 @@
 {
-  "generated_at": "2026-12-05T14:39:08.907273+00:00",
+  "generated_at": "2026-12-06T14:38:26.753872+00:00",
   "format": "short",
-  "item_day": "Fri 4 Dec",
-  "topic": "Nintendo began in 1889 selling handmade playing cards",
-  "title": "Nintendo Started by Selling Playing Cards",
+  "item_day": "Sat 5 Dec",
+  "topic": "Lego is among the world's largest tyre makers by number produced",
+  "title": "Lego Makes More Tires Than Most Tire Companies",
   "unverified": true,
   "note": "Gemini first draft, NOT fact-checked. Claude must verify every claim with its own 2-source rule before using any of it in a real job file.",
-  "draft_script": "Nintendo didn't always make video games. In 1889, Fusajiro Yamauchi started the company in Kyoto. They made handmade playing cards called hanafuda. The cards were crafted from mulberry bark. They were durable and expensive. Yakuza gambling dens bought them in bulk. Yamauchi hired workers to keep up with demand. By the early 1900s, Nintendo was the largest playing card company in Japan. They later tried running taxi companies, TV networks, and love hotels. None of those ventures lasted. In the 1960s, they finally found success in toys before moving to electronic games.",
+  "draft_script": "You probably think Michelin or Bridgestone is the biggest tyre manufacturer in the world. You would be wrong. It is a Danish toy company. Lego produces over three hundred million tiny rubber tyres every single year. That puts them ahead of major traditional tyre brands by sheer volume. They do not make tyres for cars. They make them for toy trucks, tractors, and police cars. The moulds require extreme precision because they fit miniature plastic rims. Next time you step on a Lego brick, remember you are stepping on a product from a manufacturing giant.",
   "claims": [
-    "Nintendo was founded in 1889",
-    "Fusajiro Yamauchi started the company in Kyoto",
-    "The original product was handmade hanafuda playing cards",
-    "The cards were crafted from mulberry bark",
-    "Yakuza gambling dens bought the cards in bulk",
-    "By the early 1900s, Nintendo was the largest playing card company in Japan",
-    "Nintendo operated taxi companies, TV networks, and love hotels",
-    "Nintendo moved into toys in the 1960s before electronic games"
+    "Lego is among the world's largest tyre makers by number produced",
+    "Lego produces over three hundred million tiny rubber tyres every single year",
+    "Lego volume puts them ahead of major traditional tyre brands",
+    "The tyres are made for toy trucks, tractors, and police cars",
+    "The tyre moulds require extreme precision for miniature plastic rims"
   ]
 }
