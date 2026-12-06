@@ -1791,11 +1791,20 @@
       "fb_thumb_set": "2026-12-06T11:15:00Z"
     },
     "024-nintendo-playing-cards": {
-      "status": "script_sent",
-      "updated": "2026-12-06T06:11:31Z",
+      "status": "script_approved",
+      "updated": "2026-12-06T19:47:59Z",
       "title": "Nintendo Started by Selling Playing Cards",
       "vote_msg": "1796537494.044409",
-      "vote_kind": "script"
+      "vote_kind": "script",
+      "progress": [
+        {
+          "t": "2026-12-06T19:47:59Z",
+          "msg": "✅ You approved the script on the dashboard. Claude starts the video in the next run."
+        }
+      ],
+      "progress_count": 1,
+      "decided_via": "dashboard",
+      "decided_at": "2026-12-06T19:47:59Z"
     }
   },
   "ideas": [
