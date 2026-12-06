@@ -1790,9 +1790,11 @@
       "published_at": "2026-12-06T04:17:19Z"
     },
     "024-nintendo-playing-cards": {
-      "status": "script_ready",
-      "updated": "2026-12-06T06:11:05Z",
-      "title": "Nintendo Started by Selling Playing Cards"
+      "status": "script_sent",
+      "updated": "2026-12-06T06:11:31Z",
+      "title": "Nintendo Started by Selling Playing Cards",
+      "vote_msg": "",
+      "vote_kind": ""
     }
   },
   "ideas": [
