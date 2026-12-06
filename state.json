@@ -1706,7 +1706,7 @@
       "fb_thumb_set": "2026-12-05T06:10:26Z"
     },
     "023-monopoly-escape-maps": {
-      "status": "video_approved",
+      "status": "published",
       "updated": "2026-12-05T17:02:06Z",
       "title": "Monopoly Boards Secretly Helped Prisoners Escape",
       "vote_msg": "1796431865.620569",
@@ -1786,7 +1786,8 @@
       "thumb_queued_at": "2026-12-06T01:45:28Z",
       "ig_at": "2026-12-06T01:45:28Z",
       "fb_at": "2026-12-06T01:45:28Z",
-      "reels_at": "2026-12-06T01:45:28Z"
+      "reels_at": "2026-12-06T01:45:28Z",
+      "published_at": "2026-12-06T04:17:19Z"
     }
   },
   "ideas": [
