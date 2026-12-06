@@ -6,6 +6,15 @@
 <description>One item per uploaded video: title = YouTube video ID, enclosure = its thumbnail. A Zap sets it (YouTube: Update Video Thumbnail) after YouTube has processed the Short.</description>
 <!--ITEMS-->
 <item>
+<title>6gjn8Jt3org</title>
+<description>023-monopoly-escape-maps</description>
+<link>https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/023-monopoly-escape-maps/thumbnail.jpg</link>
+<guid isPermaLink="false">thumb-023-monopoly-escape-maps</guid>
+<pubDate>Sun, 06 Dec 2026 01:45:28 GMT</pubDate>
+<enclosure url="https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/023-monopoly-escape-maps/thumbnail.jpg" type="image/jpeg" length="0"/>
+</item>
+
+<item>
 <title>sHD4vh6fdDA</title>
 <description>022-amazon-door-desks</description>
 <link>https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/022-amazon-door-desks/thumbnail.jpg</link>

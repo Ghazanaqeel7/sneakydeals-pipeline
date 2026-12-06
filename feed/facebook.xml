@@ -6,6 +6,17 @@
 <description>Approved videos for the Sneaky Deals Facebook Page. Zap "Sneaky Deals -> Facebook" (RSS by Zapier -> Facebook Pages Create Page Video) reads this feed. n8n adds one item per publish day, right after feed/youtube.xml.</description>
 <!--ITEMS-->
 <item>
+<title>Monopoly Boards Secretly Helped Prisoners Escape</title>
+<description><![CDATA[In World War Two, some Monopoly sets hid silk maps and real money for prisoners of war. Did you ever hear this one?
+
+#monopoly #history]]></description>
+<link>https://raw.githubusercontent.com/Ghazanaqeel7/sneakydeals-pipeline/main/jobs/023-monopoly-escape-maps/thumbnail.jpg</link>
+<guid isPermaLink="false">023-monopoly-escape-maps</guid>
+<pubDate>Sun, 06 Dec 2026 01:45:28 GMT</pubDate>
+<enclosure url="https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/023-monopoly-escape-maps.mp4" type="video/mp4" length="0"/>
+</item>
+
+<item>
 <title>Amazon's First Desks Were Doors From Home Depot</title>
 <description><![CDATA[In 1995 Jeff Bezos turned a door into a desk, and the idea became a symbol of Amazon's cost-saving culture. Would you work on one?
 

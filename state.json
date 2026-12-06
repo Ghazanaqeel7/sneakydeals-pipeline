@@ -1762,9 +1762,17 @@
         {
           "t": "2026-12-04T18:24:34Z",
           "msg": "⏳ Render 75% (1040/1385 frames). Baqi waqt: 1h 26m 6s"
+        },
+        {
+          "t": "2026-12-06T01:45:28Z",
+          "msg": "✅ LIVE on YouTube: \"Monopoly Boards Secretly Helped Prisoners Escape\" https://youtu.be/6gjn8Jt3org"
+        },
+        {
+          "t": "2026-12-06T01:45:28Z",
+          "msg": "📱 Instagram + Facebook: \"Monopoly Boards Secretly Helped Prisoners Escape\" queued, Zapier posts it within ~15 min."
         }
       ],
-      "progress_count": 12,
+      "progress_count": 14,
       "decided_via": "chat",
       "decided_at": "2026-12-05T17:02:06Z",
       "run": "47385527182",
@@ -1772,7 +1780,13 @@
       "preview_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-023-monopoly-escape-maps/preview.mp4",
       "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/023-monopoly-escape-maps.mp4",
       "yt_scheduled_for": "2026-12-06T00:00:00Z",
-      "yt_queued_at": "2026-12-05T17:02:38Z"
+      "yt_queued_at": "2026-12-05T17:02:38Z",
+      "yt_video_id": "6gjn8Jt3org",
+      "yt_live_at": "2026-12-06T01:45:28Z",
+      "thumb_queued_at": "2026-12-06T01:45:28Z",
+      "ig_at": "2026-12-06T01:45:28Z",
+      "fb_at": "2026-12-06T01:45:28Z",
+      "reels_at": "2026-12-06T01:45:28Z"
     }
   },
   "ideas": [
