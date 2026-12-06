@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:36:41Z",
+ "updated": "2026-12-06T08:21:19Z",
  "hooks": [
   {
    "title": "‘Everything Must Go': The Children's Place closing all stores after bankruptcy filing",
@@ -7,7 +7,7 @@
    "source": "NBC4 Washington",
    "region": "US",
    "date": "2026-12-04T17:30:48Z",
-   "score": 18,
+   "score": 16,
    "why": [
     "bankruptcy",
     "closing",
@@ -21,7 +21,7 @@
    "source": "The Independent",
    "region": "UK",
    "date": "2026-12-04T14:11:00Z",
-   "score": 17,
+   "score": 15,
    "why": [
     "bankruptcy",
     "stores",
@@ -30,12 +30,25 @@
    ]
   },
   {
+   "title": "The Children's Place stores to close after company's bankruptcy; gift cards, credit cards good through Dec. 12",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2RMUDlrdTU3OEFpRUtQYTU3MjNsb1ozVTlFZkJaWjFEN0Z2cmNXZ3VOUm92YXd4UzJpMW5ocW4zdE5vdUtLNUp3dEdaNDFEdzFwVVM0bWJBbFhOR25tTnRSS1RCQzVkQ3l0bFBxeXhvUGVRSlFxNG1vUU9HLXBzMktXQTNkSXhVUDJYRHFNMUlnM3RPYnFqb2FienNHUUpYdnMySzFUVy0ySVBwcDZRNUtuZy02cldSZzU4ajA5N3o0RUJxLVJJd2FiMXlZZnQ0U1lyUEd6ZFo3c1JGb1JzTU9QbHBOUQ?oc=5",
+   "source": "WGCU",
+   "region": "US",
+   "date": "2026-12-05T16:58:00Z",
+   "score": 14,
+   "why": [
+    "bankruptcy",
+    "stores",
+    "bank"
+   ]
+  },
+  {
    "title": "The Children's Place closing all stores after filing for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3d1MENTdEx2dlBReXI2aEh6dVlyNThfYVNqX0piVkFNQlo1OFI0TmdydDdWdXoweG5NTkZyTnhpanZJTmxsQkJVQU1mYVpwcUVaeGRkdGlMUGlTRkZsand3UjR5SFNCOF80QlBrcFhmWFNRbXNjbXUzRlJYLUI3ZWV6LXpnU19lTkpyedIBjAFBVV95cUxOd3d1MENTdEx2dlBReXI2aEh6dVlyNThfYVNqX0piVkFNQlo1OFI0TmdydDdWdXoweG5NTkZyTnhpanZJTmxsQkJVQU1mYVpwcUVaeGRkdGlMUGlTRkZsand3UjR5SFNCOF80QlBrcFhmWFNRbXNjbXUzRlJYLUI3ZWV6LXpnU19lTkpyeQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFh3Q05rZTZjc3FjR0RidGVXeVdKOC1tNUZYdzBnUGhBcktsUUhHY3I2aGdreVNVTGZxbThxMEs0Z2RoQURLYVZWWWdYR0w3c2J6bU9XVHZLVkJQaXhocGx2aXExRmNMWi03Sm1jQk1GR1hSZHJKZloxQUNWVzV3T2Y5b3VOZnfSAYwBQVVfeXFMTnd3dTBDU3RMdnZQUXlyNmhIenVZcjU4X2FTal9KYlZBTUJaNThSNE5ncnQ3VnV6MHhuTU5Gck54aWp2SU5sbEJCVUFNZmFacHFFWnhkZHRpTFBpU0ZGbGp3d1I0eUhTQjhfNEJQa3BYZlhTUW1zY211M0ZSWC1CN2Vlei16Z1NfZU5Kcnk?oc=5",
    "source": "6abc Philadelphia",
    "region": "US",
-   "date": "2026-12-04T11:57:34Z",
-   "score": 16,
+   "date": "2026-12-04T11:59:32Z",
+   "score": 14,
    "why": [
     "bankruptcy",
     "closing",
@@ -44,28 +57,87 @@
    ]
   },
   {
-   "title": "Cable One ‘at Bankruptcy’s Doorstep’ Over Blocked $480 Million Acquisition",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjVmTW1ZazhTaHpJNmFWaVM0VHZZdTczMWZUVFRxOUtsX1I1UEVyREY0RUF2b2NMZWRTdlVUNzBkTTVTZ3piWE9ZWlBBbUpvak85TGdHZ2NzVEFFMWppMGJmbFlpNUhsbm9iZFpMbmtjR2NtOTlqTG9EYVQzRTlDQmg5YVF0ZVpSZ0JXZG9lWEI5ZlhTbl85bmplN2prcF9JRF9XaGFjX1NZUmF5bDdBeG1HUlE?oc=5",
-   "source": "WSJ",
+   "title": "Popular Italian food brand accused of 'tomato fraud' in new lawsuit company says is meritless - ABC News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHM1d0ZhcGhtTTZmZ3pSdWhZZ1o4TDZXOHIyQk1DNmMyUU16ZmRMemY3ZHFieDRId3BJWWJWR3FRY3RkQTM0WW8yNDloVW9XREQ3dkx4dTczd05WMWxkRnRWWW5ZV3ZIaWZtZU5JN1RUajdDRjBZSnFCczVVQk9hYmV2OG5CYXNpdjdxc0M1aUtfR0tQWnFiNXE3RGFCSEFZ0gGmAUFVX3lxTE02c3dCN1BqNXRBdjlselNmdExVRm5KUy14emdacXU2dWdrOXdmOWd5T2dKRnpzMmtYaEtlRUkyNXE1cE1wZjgzNEFwbzNrcGZ5eXBkM2ZyTkJQTF9wenYxVl9MSE84OWxNNVBUQ1dfUUtoZWRhWVpSWm45ZWZWaWZmdlI3aVZpMGsyVVNSV3dkN0tGUldOaDdkNk5ZZmFIUUwxYnVqd2c?oc=5",
+   "source": "Breaking News, Latest News and Videos",
+   "region": "US",
+   "date": "2026-12-04T20:11:57Z",
+   "score": 13,
+   "why": [
+    "lawsuit",
+    "fraud",
+    "brand"
+   ]
+  },
+  {
+   "title": "UK beauty brand stocked in Tesco collapses into administration",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY0JrZjFPOG5sUG80MmdHMHVNQnVIS0QteUdrY2tuQXdhU2xJMVNmSUdfaWZncWI5YkE1UXRsTHVmbmVTS0Z4ZGxESkFZYkdqQVFWR0xsZWVpYjZQZVZyczFjZ1JCTm1vQl9SWFA0NFRFSXVCN244cERtOElBWlFEVUxnd1l1ckJmQlZNNnVJQUsxTlNjLVBXUlp3?oc=5",
+   "source": "Oxford Mail",
    "region": "UK",
-   "date": "2026-12-04T22:12:00Z",
-   "score": 15,
+   "date": "2026-12-05T11:20:00Z",
+   "score": 13,
+   "why": [
+    "collapse",
+    "brand"
+   ]
+  },
+  {
+   "title": "Nvidia CEO answered \"I don't know\" and \"I don't recall\" 260 times during congressional hearings",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYU5JZk9zTzBOUElJX1VjWmpOS2FfN3F6Nzh2REVlRW9jc0J2OVNja2FmVkVnaUlaSnF5YndfUE5pRElxc1FndGpWekJrWGN1cVplZ0hwdkZyVXJ4RG9BeEpKaXprYlJXbDZMalBubXpvTmNmSVoyWE5iMTJubURNZFM1cUZmZ1lFNVotWWZ0Vm1DSUhZTjBrTWpLbERLWFFKREZ4N3l6Yloxdm93dVJhV0lB0gGwAUFVX3lxTE1sVFVFMHlFZkwzME50ZTRteVNJNUdTMXZlUFNIdjAxTHBqZmlDeU1xQVBRZlFRTHpMNXo2UmJSR2xJSV9Rdk80WkFjZXFsazdIeUZQWUhFMUNpYXBHVWE5QnlJa2owNk9qRDVFdGtmcDlCZHlkclBGZHkxMkVDMkM5TFM2d2lTZlp6Ni11ZGdTQlctOHlBbk1wNDZDM1BnSi1UV2d4dTZRQUxzYVNtSnBP?oc=5",
+   "source": "Українські Національні Новини (УНН)",
+   "region": "US",
+   "date": "2026-12-05T17:54:10Z",
+   "score": 12,
+   "why": [
+    "recall",
+    "ceo"
+   ]
+  },
+  {
+   "title": "PlayerUnknown Productions Bankruptcy: What Went Wrong",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVk53US1URDFmbUpQUTFnRXRNYnZKODBDV1FZckc1VDllOHB2aVhaX0JpM3IzTzFHQlhSOUxPMWxpLWFQX3hISDFnQ1RzR0sxRk9tQ0Y5NXZpS2dkMVo3WmxpcUJLZFF4RnlDR1o4cFVOT3FsQV9ySVBCYThrRG9YVHJzT3c1cE1kMmxpbXY0Z2lFVEdtMGZCdEJhNi1YUnprX1E?oc=5",
+   "source": "Everything Edinburgh",
+   "region": "UK",
+   "date": "2026-12-06T02:46:55Z",
+   "score": 12,
    "why": [
     "bankruptcy",
-    "acquisition",
     "bank"
    ]
   },
   {
-   "title": "The Children’s Place Shutters All Stores as It Files for Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVlwU0hzUGo1RDdjT1dGaGFRMGF5am8zd1dfS3ZRam91dGltMC1YS2RJaS1Lc0hRZEcyQm1jX244N2tGbV9OQ0F1M0YwbC05bC02Ui0tM2xURWdHajdTdFM2UlNOWWdFd0tCaVFzZm1GLW9VWjR5QnhYeUdlb0g0WjF2QzZPWnZIRTNiVlVEcFJUNkM2U3Bua05vRVY3N1NXWnFoeGt0dE9GTkU?oc=5",
-   "source": "People.com",
+   "title": "Crypto collapse wipes out $200 billion in a day",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdkoxemxHUGIxUzV3ZC1zVXhURENIbG5OT3ZzYjVPTE1MOTN5NmRtRlRIWHZxSms5aTdvQnJYQXQ5SG1mSkFhTDUyVGExckpzZGV4VlFfNWRYUzlqQV9meDI3ZXg2RnlZcmtLWGE0S1VHZWRobzNMSXFIU05RS3gtSmt0Yw?oc=5",
+   "source": "Axios",
    "region": "UK",
-   "date": "2026-12-05T04:14:06Z",
-   "score": 14,
+   "date": "2026-12-05T19:09:40Z",
+   "score": 12,
+   "why": [
+    "collapse",
+    "billion"
+   ]
+  },
+  {
+   "title": "\"Brestskaye Piva\" Goes into Bankruptcy Again",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MQk45TnhUdVlDRGhQSFJURmlRa2RjaW5LSmR0RFBGN3h2Y3ZMbTVoWXVMbEVwRFlSQmFoNFNrUkNMemtNdVZJcUVDa9IBS0FVX3lxTE5MQk45TnhUdVlDRGhQSFJURmlRa2RjaW5LSmR0RFBGN3h2Y3ZMbTVoWXVMbEVwRFlSQmFoNFNrUkNMemtNdVZJcUVDaw?oc=5",
+   "source": "Наша Ніва",
+   "region": "UK",
+   "date": "2026-12-05T17:51:00Z",
+   "score": 12,
    "why": [
     "bankruptcy",
-    "stores",
+    "bank"
+   ]
+  },
+  {
+   "title": "CoreWeave downgraded to Neutral amid debt concerns, potential bankruptcy risks",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDhsQnVpZzdNTzhTbV9pTXNjWnlMS0M5dUtuTzZycjcxdE15UE1ad0xTRmp2V2ZiNTVRMlJGRTIzdmt2TGMtdy1rUlZWWmVaWXZNY3RwR293bF9lZ0tEeW1YNEFjU1diQXAxS3dOUjRCUEZuQV95YVNhMlBxQUh5aHVfWUU4OVNWZFpNb2NVWDlla0hFR3BhSDdCbmNRSzIycHNfN21KM3Q?oc=5",
+   "source": "Crypto Briefing",
+   "region": "UK",
+   "date": "2026-12-05T13:34:42Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
     "bank"
    ]
   },
@@ -75,7 +147,7 @@
    "source": "Inc.com",
    "region": "US",
    "date": "2026-12-04T12:11:42Z",
-   "score": 13,
+   "score": 11,
    "why": [
     "founder",
     "brand",
@@ -83,12 +155,50 @@
    ]
   },
   {
-   "title": "Mineral water brand recalls bottles over 'laceration hazard'",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcHNfSUtxSFh2dkFtNjZRVE43TXp6VjdMVFF4aEJjZlFJZDFGbjMtajhIRjlLU0FDb3ZxOEJvWEpBTWZwaUM3N0U0Z09GRlh3ekhWV1p6RTFoTHI3U3VaaDFrWHd4YXV0bUx3aHluNWdhVG8yZlQ2M1l5MGdOb3RmWDZPZ3lvdXJaX2FqbmlVSjUwOUZMSDVYeVZURmdvVVdaalpkNXhnb2dWazRJRV9jMklBRGdSOWhjczdNWXJNczBMczUyYWlETDRrLVpZV2ZjYjlldmp3?oc=5",
-   "source": "KVUE",
+   "title": "Kobe Bryant invested $6 million in a sports drink brand in 2014; Coca-Cola's acquisition later turned his",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQcGVxaFBlbXVPTGs5ZU9idDBvMTBBWXFpNUhkNTFnd2tCVm11cERrYkF3azBjMTFobnhHWFhOMkdXYWxrcTJPV1hQZDhJcW1mM1FicEdzZXkwWkczTkxUcUhuSnZ5MzFvZTZNVk1wZjJzWUFCd2JKaS1QLTR4cWRnZ0NaU2IxWWZzN0dlRDlYb2Zid3AtdHJrdTZRMVVtUS1nT05CMWcxNnRyVkFXOWlpWjlXRlBSaGt1bHVfbTlscmd3RmY3WU91eS1kWll6dm9HSW1yb3pwTUhXcmFseXZQQ1dsN3F4bmcyNmxlQ1ItZ1cwSjNMNDFzdlp0S2lfXzZNZ09Kdnc5LTlJalQ5MDMzckhhNUJsQjJRbFpJblVGRHA3cDZkbFE4cGFSSUIwQTlybU5EOVN5YkI1c0nSAcACQVVfeXFMUGIyTkdELVJpc1lIemZGVlVWWWZyQ1RUeW14eFFXTWh4ZTFxcFhMZGJFRkd4al9WdTZFQXhXdjFZc0FpZ19tRzJGZnY4dUc3RWtKU1EwVlZkcWpwOXN2V3k5SXBmSmNCeVA4T1ZaTE1Cejl2N2E1VU5tUlFMSU9DQ3dkcVpnb3ZmNUptdm9kRUxKQW5kb3RqNkZncFBHaEFqdGMxOVFKRFYzbzc1eDlKWTNlNmlsZHZMZDlXdURzLWZlcWZObGJ6SGdNX3A3X3hUQ3c2Rk5tUEVtTlJSR2hfX2VrWlE3VEMySVdoZzJRR3J0bDBnVGxBT3MwV0t2WjhKem0tOG5pWEpQWHByTDByZmJLTTZEVWV4TDBuVG9jTk4tVGhmTHpONUxUY3Brcy1CZnpBeklDMnQxVHBpa09iSnA?oc=5",
+   "source": "The Times of India",
    "region": "US",
-   "date": "2026-12-04T16:46:05Z",
-   "score": 12,
+   "date": "2026-12-05T17:28:00Z",
+   "score": 11,
+   "why": [
+    "acquisition",
+    "brand"
+   ]
+  },
+  {
+   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "source": "CNBC Business",
+   "region": "US",
+   "date": "2026-12-04T02:13:48Z",
+   "score": 10,
+   "why": [
+    "ceo",
+    "founder",
+    "startup"
+   ]
+  },
+  {
+   "title": "Walmart hikes outlook as CEO tells CNBC retailer aims to keep prices low despite soaring fuel costs",
+   "url": "https://www.cnbc.com/2026/11/19/walmart-wmt-q3-2026-earnings.html",
+   "source": "CNBC Business",
+   "region": "US",
+   "date": "2026-11-19T19:58:30Z",
+   "score": 10,
+   "why": [
+    "ceo",
+    "retailer",
+    "price"
+   ]
+  },
+  {
+   "title": "Mineral water brand recalls bottles over 'laceration hazard'",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWC0tSm1QQTQxU2dZSk1fc253WWt4MEJaRG13RjlzS3dET3ZkNGRDTUtuQjZZT0luMWU5R05VaU1KZFl5azlKX3N1TThFdzJwRV9UNE1INUgzVWt2MEZWQ2JVYUt4Vm53dVFRVU44X2VrSWJvcU1kUmlCZmhBajZkMTJTU2NUbjJfMkRhcUJkUHFMMjBaal8yT2tRbU5rQzVnOFJ0dm1RcGg2T0YtRHZXZ190RTNfRWpWdzRXemVnaXI2eF91Q2Z1eXhxUWFXRm5YRk01WUVBSQ?oc=5",
+   "source": "KING5.com",
+   "region": "US",
+   "date": "2026-12-04T15:26:00Z",
+   "score": 10,
    "why": [
     "recall",
     "brand"
@@ -100,10 +210,22 @@
    "source": "ClassAction.org",
    "region": "US",
    "date": "2026-12-04T19:24:35Z",
-   "score": 12,
+   "score": 10,
    "why": [
     "recall",
     "lawsuit"
+   ]
+  },
+  {
+   "title": "36Kr Exclusive: Ex-LV Executive Launches Premium Smart Wearable Accessories Brand, Secures Strategic Investment from Seayard Capital",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fUGJZaEE5LThWTUs2elhac1gwaFduT0V5dnpkcjAybjgtczVIOFRpVFdiT0hqYkxVa0owNXZBLU1tbnltU25hLXdQeFc0T180QmY0?oc=5",
+   "source": "36Kr",
+   "region": "US",
+   "date": "2026-12-06T01:21:06Z",
+   "score": 10,
+   "why": [
+    "brand",
+    "launch"
    ]
   },
   {
@@ -112,7 +234,7 @@
    "source": "Local 3 News",
    "region": "US",
    "date": "2026-12-05T01:38:00Z",
-   "score": 12,
+   "score": 10,
    "why": [
     "recall",
     "brand"
@@ -124,7 +246,7 @@
    "source": "Courier-Post",
    "region": "US",
    "date": "2026-12-04T21:08:00Z",
-   "score": 12,
+   "score": 10,
    "why": [
     "bankruptcy",
     "stores",
@@ -137,7 +259,19 @@
    "source": "GamesBeat",
    "region": "US",
    "date": "2026-12-04T18:48:19Z",
-   "score": 12,
+   "score": 10,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "OpenAI holds $130B in cash, easing bankruptcy concerns: Fortune",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2ZNYUlua05wT0k2UXo2MXJTS1BpdW5FdTZ6S1pKenFla1ZNcjNFVmxqOHBqaGRreE5PeThQX1ZsWWRkS01XODNQcldtOGcySFRZaW5kdlpyLWVwcnNzZXZETVZzWjhVRE4xYkozaVF3aEVSWEthZzNiWm05SUUwZTVkcVlzcXUySzN4TE5HR1lHZw?oc=5",
+   "source": "Crypto Briefing",
+   "region": "US",
+   "date": "2026-12-04T20:19:39Z",
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
@@ -148,35 +282,22 @@
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRkJFZTJULUVwZ2J1a21ubW9jQ1U3amdRUV9ScDcydktDUGc4ejBWcnRlajU4eWlxdUg3NDFYdmszWDNqZjRFdGtBZ09MYTUzR3pOcFR5NEVZbjFSUk1wSUlRU09DUWRaOVNPOENvMFBEZXU5d0ZCb2xmR1FnZjY5amx0NHFfalliaTZGaWJNRHpFdjI1MXVLeTh5Z0E4aU92UVRmWEVLaWVQbWRZMnE0U05RVnVtVTJraldsNnZkamo4S2NqUUZpbEJ2YzJfbE9ZWUlnRXI5Y2dkQ3hGX3FwNHptWF9QM3llNHlFRUVwbGlmQQ?oc=5",
    "source": "BNN Bloomberg",
    "region": "US",
-   "date": "2026-12-05T00:59:00Z",
-   "score": 12,
+   "date": "2026-12-05T02:16:00Z",
+   "score": 10,
    "why": [
     "recall",
     "ceo"
    ]
   },
   {
-   "title": "OpenAI holds $130B in cash, easing bankruptcy concerns: Fortune",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2ZNYUlua05wT0k2UXo2MXJTS1BpdW5FdTZ6S1pKenFla1ZNcjNFVmxqOHBqaGRreE5PeThQX1ZsWWRkS01XODNQcldtOGcySFRZaW5kdlpyLWVwcnNzZXZETVZzWjhVRE4xYkozaVF3aEVSWEthZzNiWm05SUUwZTVkcVlzcXUySzN4TE5HR1lHZw?oc=5",
-   "source": "Crypto Briefing",
-   "region": "US",
-   "date": "2026-12-04T20:19:39Z",
-   "score": 12,
+   "title": "Nucleo-cytoplasmic RNA and protein transport collapse under proteasomal inhibition",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMd1dTazF1dGgtMHNwZV9FelpXUUJjRjNEeWVTSjhQYjZETmN6TFRxaE5mVWJEelFkUE5lWmd6SVUweG4wVy00YmxBR0dUNkptUF9PWEZTZVFFWmNCQjNN?oc=5",
+   "source": "Nature",
+   "region": "UK",
+   "date": "2026-12-06T01:58:03Z",
+   "score": 10,
    "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Disney Springs’ former Wolfgang Puck restaurant operator files for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcTMydV9IWnVnNmJPeVhJa1Q2OWFFMlBSMHd3dE1YZTB6ZEh5dE9GUkZhRDJ3Zkk3R3FIWTloZEpfUnZKcHkybm9WdWFVdGYwaUljYWNnZ1BGcGVNZWZLMHM2Nk5zRGF4RTVBX0ZKSXpMYm0yRTZ5QlIxak41OFl0RHJTU2oyTExNZG9MN3dIc0VVMkdudUo2ZEYzTE1CU1UxQXQ2dFFvbVRsSGo2UkZfOWNvSnlvLURGeXRYN0lXRl9ZYzJacTZud3BnVFExcUMyODRzSVBuM1lEZEk?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "region": "US",
-   "date": "2026-12-04T13:43:51Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
+    "collapse"
    ]
   },
   {
@@ -185,127 +306,7 @@
    "source": "The Business of Fashion",
    "region": "UK",
    "date": "2026-12-05T03:16:14Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Five Great Reads: Wargaming an ocean’s collapse; a billionaire’s money tips; and a French Succession",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1QbVBiYVE4SWhCcXQ4Q2JYM0k3THBYZ0JyYkMwWUF1clNkOElGcllMWVVKTFRZN2tiQnQ2cGhnTzAwUmJxWUx2M1FXSG00NDJRR1g4QnNCdm91OHI2LV9tWFpDcDRkbHM1eGx3NmlfMGU4OEZleEZlWGtxV09lNUF1WEszTnV6ZG5xaVFIWjBZVkxabG03ZUdhVnFZMXdTZ3pKMjlEXzNfbjRZR1BwdHp1eWN6emxJUkRIUjJrblRYODVzU2tRc0NTREk4QQ?oc=5",
-   "source": "The Guardian",
-   "region": "UK",
-   "date": "2026-12-04T21:17:00Z",
-   "score": 12,
-   "why": [
-    "collapse",
-    "billion"
-   ]
-  },
-  {
-   "title": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmR6dmlwN0pBdXo1TWhNaERQdGxNeVcxOHFBaHhpOFAwR0tVNHNURWtsZ2ZTbGgtajhscnpOVnRUNHhZd1VCbWJybnVBb3F5MDRYTlluZFlUM2l4QXVhS08tWTZTWlRzUEIzZ0ZOU1NHaFN5bmMwX2Z3T0ZLN3pGNVIxekVZQk9HUXdhNzA1UnlaQ013SFJ1Nnk4aU45VXZiRUxNSjhXMkFBbjJZVDBxMEstRjI1RFpuelE?oc=5",
-   "source": "Game Developer",
-   "region": "UK",
-   "date": "2026-12-04T17:00:40Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "US Trustee's Bankruptcy Audits Fell After Budget Slashed",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQVRQWXdrTEFmamYxMEM2YzRkRnJkbzZoSU45YjNqLXdSNkFaM2l0bUxiUFVyZW5HVnJNRnpNZTdPTnFFRjA5V2lGMXRMVWtmLVBfVUUtM0x3dkM2bnExUVFWdFZhcnZiU3cwdU5aMG9UVmhOXzNlVUwzTHI1aFg0cEVkZFQzd3I5dFNlRUpJS1FoUVU3OGt1TzZxVkFVMGEwdWplOXFGbXhJbkhrVll3X19aQmdUZ0xkRTlNV3Y4YVl4SmfSAXJBVV95cUxPV3FVaXg1Wm4zb1YzZFpYQzVJY09mUkRmVEtFRUgyZEtJM24zdG1peDZyQnVicEpRRFE4enZWTlE5T210aXZ1bUlnbjhfZFhBRUtsNDRDRmVWVUx1cVRzbFo1aDk5OXpnYjJjZnZpNFN5ckE?oc=5",
-   "source": "Law360",
-   "region": "UK",
-   "date": "2026-12-05T00:22:49Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa2VMUlNPeFF6Nl83TXF3S0JsYVlyQ0lYdVY0Mk9UOGcxbzlYM0xLNWpZanJYZFJnNU9EcWRIb1lnbW9nb2RYN2dzR0tZY3F6VVlNYUF3MFJqVy1qUFI1TzB2X2RwRkw2UENiME9ZVkZjOUd5R0VTdWpDSldINHBsMUhOa0E0MVAwSThoYTBGdk5ZaFFyazRwMXUtTlRva2ktdk56UmdUTFJBSjRqQXQ0ZU8zU3EzNm41ckJaUVZQbnM3SUwtWGhTODB3?oc=5",
-   "source": "PC Gamer",
-   "region": "UK",
-   "date": "2026-12-04T22:13:26Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Smirks and Pangs wins Character.AI platform for $32M in bankruptcy auction",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGRHWWhQc2p2X1Jic1FESGJldHA4a0p2V3hITlB1RFYweHhnSTluQXRkS1MxUUlpSjNYTHVIVjhJaU9BYkJVNlFqTkhFV0wyQ1Q5LU1abnhQZ0piUzlJYlV2UWVPLVpBdVpkTlhjNFZnZ1QyNFJvWElzdUtzMUNrOEJZRlNSR3NVWFdtQUFDb1pFSkJIZHhacmRaaXUyb2o4dnplZFk0bm0yS2M?oc=5",
-   "source": "Dealroom",
-   "region": "UK",
-   "date": "2026-12-04T15:35:37Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "PlayerUnknown Productions has Officially Filed for Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QalhmQTItSFRhNWNHTTRaNnBRM0NWb1g4VHVHdkZjM0NNbUUyc3NSRUhfUDFPRUdNbjVwSmlhSUhaWjh6dWF1TDl4eDBJei0wWU9qZE9rX1A2T0tPaTl1UElSaHc1eDA?oc=5",
-   "source": "IMDb",
-   "region": "UK",
-   "date": "2026-12-05T00:42:33Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "PUBG Creator's Game Studio Files for Bankruptcy After Gen-AI Game Flops",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc3RtU0I4amU3YnE2bHItd1A5VG9MbmRIVmtDWmpBX1dmUXcwdUptQW51VmM4MkZxcjByYW1TTVdPMlZSNm1VMTJjQ2hJdzhZSHNRNFotZzFUUnVnWHptVWxQdHdjZWVlNGpjYTNhNjE4dzJ6RWhmQkJKYkpXVzV1X0p4X3pnNUFoZHRQTnZMRmF6bFpmTzhIdEpkZFVHUm1obGlvZGZuMzbSAa4BQVVfeXFMTmFDUFZvbzd4eDZaNVdySC1BRnBETFRPdV95R2RGRkt5UExXUUhFTUtSWHJjQmpQaTY3UmZQWFhudjJvWDFnWm12aWxkU1QxRjFiMGNrV19aTWdSV2hHUkppQm53ZnRTTzZWaFgySk1OeDJIVlJKb0JrbHp5NlhnbDkzbEFPV3NLVkZWUEc0TmNSaGE0aFU5blBhYU8zWjNxOE4zMlB1bmVBMW0wRm5n?oc=5",
-   "source": "TechPowerUp",
-   "region": "UK",
-   "date": "2026-12-04T17:56:41Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Texas Justices Say LLC Interest Not Exempt In Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXBxV3VvOHRpcVhJTEdwaFZQR3BXWEJjeHdrTzZBMG41dHpoQzYxZ29hOHBld1o4YVJyYWw4bnY3ZW16NkR1Z2tjWlNteFVNTG16dkQyZm9nWEdSdWhndE9zRTVGZFlGd200aU9TbDlZQUVrVE1yS3UzSW1LWVV2OGgxY1NXSUlPekJwaGlsa1lGSkJ4VTJwVTdnSjfSAVZBVV95cUxPUUVteUFTc2RkVVRkYTByU2U5ZkhUQ0ZVa2RmbUNCTzNXdU02Vk1GRWJGdmp3TXlJNUtFZHNReW85TjhONjdLbXRzMElQeEFtZG42QkJzdw?oc=5",
-   "source": "Law360",
-   "region": "UK",
-   "date": "2026-12-05T01:42:33Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT01PVXJya2VLdTNDU0pOWWNfWE9fYjhqNk4yVGpnMlAtTnl2YTk4VFZUYkJlek1ab3hkcjQ3MXlLdGZlRDNuazRRakVMWWVwUUhsT0JQTGEwZmhpWElmLWRHSFpfb0dJUTM0di1Wdi0yWV9La1p5dV91VmVIUkY2Mi1FZ1k?oc=5",
-   "source": "Eurogamer.net",
-   "region": "UK",
-   "date": "2026-12-04T15:48:30Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "PlayerUnknown Productions Filed for Bankruptcy This Summer",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVhjd2JLWjFNQWZXcEdxYndqLU4zS0xCZ3BPTWZ6emtQLXMyNjJ0bnIxMWFUdDNDUDd1VFZWdFhKVGs5UDl1bWE1c05fVUJUSjVmVEhwVnFwdkpVdEZfMjUxcFh5Y1Y3Sm9SRmNhU1dmYW9pRVpnNHd6cm1SeGF2V2ZqcU5qMWZQWXliaE9fSWkwUmZWbDE0MG1vTm9IRVRNemZCSm8zbjZMRThu?oc=5",
-   "source": "Instant Gaming News",
-   "region": "UK",
-   "date": "2026-12-04T15:38:08Z",
-   "score": 12,
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
