@@ -130,10 +130,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-11-16T07:27:29Z",
-          "msg": "📈 Sneaky Deals: 7 subs (+0 pichle scan se)"
-        },
-        {
           "t": "2026-11-23T08:23:58Z",
           "msg": "🔎 Research update tayyar (dashboard → Research)"
         },
@@ -188,9 +184,13 @@
         {
           "t": "2026-12-07T09:10:57Z",
           "msg": "🔥 Top Short: \"Middle Seat Loophole\" — 2.6M views, 45.7x apne channel se zyada"
+        },
+        {
+          "t": "2026-12-07T09:10:59Z",
+          "msg": "🎬 Top lambi video: \"The North Korean Operatives Hiding Inside U.S. Companies | WSJ Documen\" — 10.5M views, 113.1x"
         }
       ],
-      "progress_count": 32
+      "progress_count": 33
     },
     "003-pudding-guy-free-flights": {
       "status": "published",
