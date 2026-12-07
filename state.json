@@ -130,10 +130,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-11-23T08:24:00Z",
-          "msg": "🎬 Top lambi video: \"The North Korean Operatives Hiding Inside U.S. Companies | WSJ Documen\" — 10.4M views, 113.0x"
-        },
-        {
           "t": "2026-11-23T08:24:02Z",
           "msg": "🏷 Garam words: ceo, family, nvidia, jensen, exposed, empire, viral, trick"
         },
@@ -188,9 +184,13 @@
         {
           "t": "2026-12-07T09:11:02Z",
           "msg": "👀 Peakzmotivation: \"He Accidentally Solved The Hardest Math Equation In History🤯\" 12.6x chali"
+        },
+        {
+          "t": "2026-12-07T09:11:04Z",
+          "msg": "📈 Barh rahe topics (7 din): sears (+3), burger king (+1), apple (+1), nintendo (+1)"
         }
       ],
-      "progress_count": 35
+      "progress_count": 36
     },
     "003-pudding-guy-free-flights": {
       "status": "published",
