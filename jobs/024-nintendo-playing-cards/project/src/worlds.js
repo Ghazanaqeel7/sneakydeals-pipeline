@@ -78,7 +78,7 @@ export function buildWorld() {
   const hana = hideSign(wallSign('HANAFUDA CARDS', 2.2, 0.46, A, 2.75, -1.2, {bg: '#ffd84a'}));
   const y1889 = hideSign(wallSign('KYOTO 1889', 1.9, 0.5, A, 2.75, -1.2, {bg: '#f4ead4'}));
   const hookT = hideSign(wallSign('STARTED WITH CARDS', 2.6, 0.5, A, 2.8, -1.2, {bg: '#ffd84a'}));
-  const yrs = hideSign(wallSign('92 YEARS', 1.5, 0.5, A - 1.0, 2.75, -1.2, {bg: '#f4ead4'}));
+  const yrs = hideSign(wallSign('92 YEARS', 1.5, 0.5, A + 2.6, 2.6, -1.2, {bg: '#f4ead4'}));
   const hit = hideSign(wallSign('BIGGEST HIT', 1.9, 0.5, A + 0.9, 2.3, -1.0, {bg: '#ffd84a'}));
   const follow = hideSign(wallSign('FOLLOW', 2.1, 0.95, A, 2.85, -1.1, {bg: '#e0533d', fg: '#ffffff', sub: 'MORE SNEAKY DEALS'}));
   const kart = new THREE.Group(); kart.add(box(0.3, 0.1, 0.3, '#2b2b2e', {y: 0.05}), cyl(0.07, 0.07, 0.08, '#c8363a', {y: 0.12})); add(kart, A + 0.9, 1.5, -0.4);
@@ -142,7 +142,7 @@ export function buildWorld() {
 
   // ===== F: ARCADE (s09, s10, s11) =====
   const F = LOC.arcade;
-  W.add(room(F, {w: 18, h: 6, d: 11, wall: '#3b3a6a', floor: '#2d2c48', seed: 81}));
+  W.add(room(F, {w: 18, h: 6, d: 11, wall: '#5b59a3', floor: '#46446f', seed: 81}));
   lamps(F);
   for (const x of [-5, 5]) { const l = new THREE.Mesh(new THREE.BoxGeometry(0.2, 5, 0.1), new THREE.MeshBasicMaterial({color: x < 0 ? '#ff5fa2' : '#4fe0ff'})); l.position.set(F + x, 2.5, -5.3); W.add(l); }
   add(gameTable('#5a3a26', 3.2, 1.3), F, 0.05, -0.4);
@@ -150,7 +150,7 @@ export function buildWorld() {
   const cabs = [cabinet('DONKEY KONG', '#c8363a'), cabinet('ARCADE', '#2f6db3'), cabinet('ARCADE', '#3f8a4a')]; add(cabs[0], F, 0.05, -3.4); add(cabs[1], F - 3.1, 0.05, -3.6); add(cabs[2], F + 3.1, 0.05, -3.6);
   const barrelsKong = []; for (let i = 0; i < 3; i++) { const b = cyl(0.05, 0.05, 0.07, '#d9a441', {seg: 10, thick: 0.006}); b.rotation.z = Math.PI / 2; cabs[0].add(b); barrelsKong.push(b); }
   W.add(P.at(P.rug(6, 3, '#6b3a8a', '#4fe0ff'), F, 0.05, 0.4));
-  const gamers = [person({palette: 'student', hat: 'cap', seed: 81}, F - 1.7, -1.4), person({palette: 'pink', seed: 82}, F + 1.7, -1.5), person({palette: 'teal', seed: 83}, F - 0.2, -2.1), person({palette: 'mustard', hat: 'cap', seed: 84}, F + 3.1, -2.0), person({palette: 'navy', glasses: true, seed: 85}, F - 3.1, -2.1)];
+  const gamers = [person({palette: 'student', hat: 'cap', seed: 81}, F - 1.0, -1.1), person({palette: 'pink', seed: 82}, F + 1.0, -1.1), person({palette: 'teal', seed: 83}, F, -1.9), person({palette: 'mustard', hat: 'cap', seed: 84}, F + 3.1, -2.0), person({palette: 'navy', glasses: true, seed: 85}, F - 3.1, -2.1)];
   const y1980 = hideSign(wallSign('1980', 1.2, 0.5, F - 1.6, 2.9, -0.3, {bg: '#f4ead4'}));
   const gw = hideSign(wallSign('GAME & WATCH', 2.3, 0.5, F + 0.3, 2.9, -0.3, {bg: '#ffd84a'}));
   const pocket = hideSign(wallSign('POCKET GAMES', 2.2, 0.46, F + 0.3, 2.4, -0.3, {bg: '#bfe3f0'}));

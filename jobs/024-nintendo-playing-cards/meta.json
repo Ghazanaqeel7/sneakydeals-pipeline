@@ -17,7 +17,13 @@
     "NINTENDO WAS",
     "A CARD SHOP?!"
   ],
-  "thumb": {},
+  "thumb": {
+    "frame": 60,
+    "box": "NINTENDO",
+    "line1": "STARTED WITH",
+    "line2": "PLAYING CARDS?!",
+    "box_color": "#c8363a"
+  },
   "instagram": {
     "caption": "Nintendo started out selling playing cards 🃏\n\nIn 1889 it made hanafuda cards in Kyoto. It tried a taxi firm and instant rice too. Then Donkey Kong arrived in 1981.\n\nWhich Nintendo game started it for you? 👇\nFollow for a new sneaky deal every day.\n\n⚠️ Dramatised illustration, real facts.",
     "hashtags": [
