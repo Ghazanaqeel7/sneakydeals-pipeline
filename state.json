@@ -1804,9 +1804,13 @@
         {
           "t": "2026-12-07T06:09:38Z",
           "msg": "🎙 Voice ban rahi hai… (~3 min baqi, phir scenes ~45 min, phir render ~40 min)"
+        },
+        {
+          "t": "2026-12-09T13:14:23Z",
+          "msg": "🛠 Build dobara shuru: voice aur scenes pehle se bane hain, ab check frames bana raha hoon (~20 min baqi, phir render ~40 min)"
         }
       ],
-      "progress_count": 2,
+      "progress_count": 3,
       "decided_via": "dashboard",
       "decided_at": "2026-12-06T19:47:59Z"
     }
