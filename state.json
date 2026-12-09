@@ -1791,8 +1791,8 @@
       "fb_thumb_set": "2026-12-06T11:15:00Z"
     },
     "024-nintendo-playing-cards": {
-      "status": "building",
-      "updated": "2026-12-07T06:09:36Z",
+      "status": "render_queued",
+      "updated": "2026-12-09T13:16:49Z",
       "title": "Nintendo Started by Selling Playing Cards",
       "vote_msg": "1796537494.044409",
       "vote_kind": "script",
