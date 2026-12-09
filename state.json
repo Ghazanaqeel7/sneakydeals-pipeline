@@ -1808,9 +1808,14 @@
         {
           "t": "2026-12-09T13:14:23Z",
           "msg": "🛠 Build dobara shuru: voice aur scenes pehle se bane hain, ab check frames bana raha hoon (~20 min baqi, phir render ~40 min)"
+        },
+        {
+          "t": "2026-12-09T13:16:47Z",
+          "msg": "✅ Check frames theek: arcade scene roshan kiya, Disney shot closer, 92 YEARS sign hataya. Thumbnail tayyar. Render queue kar raha hoon (render ~40 min)",
+          "image": "jobs/024-nintendo-playing-cards/review/round1.jpg"
         }
       ],
-      "progress_count": 3,
+      "progress_count": 4,
       "decided_via": "dashboard",
       "decided_at": "2026-12-06T19:47:59Z"
     }
