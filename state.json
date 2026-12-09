@@ -1791,8 +1791,8 @@
       "fb_thumb_set": "2026-12-06T11:15:00Z"
     },
     "024-nintendo-playing-cards": {
-      "status": "rendering",
-      "updated": "2026-12-09T13:17:49Z",
+      "status": "video_ready",
+      "updated": "2026-12-09T14:59:18Z",
       "title": "Nintendo Started by Selling Playing Cards",
       "vote_msg": "1796537494.044409",
       "vote_kind": "script",
@@ -1834,7 +1834,10 @@
       "progress_count": 8,
       "decided_via": "dashboard",
       "decided_at": "2026-12-06T19:47:59Z",
-      "run": "48310537654"
+      "run": "48310537654",
+      "video_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-024-nintendo-playing-cards/final.mp4",
+      "preview_url": "https://github.com/Ghazanaqeel7/sneakydeals-pipeline/releases/download/job-024-nintendo-playing-cards/preview.mp4",
+      "video_url_direct": "https://ghazanaqeel7.github.io/sneakydeals-pipeline/media/024-nintendo-playing-cards.mp4"
     }
   },
   "ideas": [
