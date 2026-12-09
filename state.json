@@ -1791,11 +1791,11 @@
       "fb_thumb_set": "2026-12-06T11:15:00Z"
     },
     "024-nintendo-playing-cards": {
-      "status": "video_ready",
-      "updated": "2026-12-09T14:59:18Z",
+      "status": "video_sent",
+      "updated": "2026-12-09T22:55:28Z",
       "title": "Nintendo Started by Selling Playing Cards",
-      "vote_msg": "1796537494.044409",
-      "vote_kind": "script",
+      "vote_msg": "",
+      "vote_kind": "",
       "progress": [
         {
           "t": "2026-12-06T19:47:59Z",
