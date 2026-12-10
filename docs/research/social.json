@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-05T06:10:26Z",
+ "updated": "2026-12-10T06:10:12Z",
  "source": "Composio (Instagram + Facebook Graph API), refreshed by Claude's production run once a day",
  "instagram": {
   "account": "sneakydealstv",
   "followers": 0,
   "posts": [
+   {
+    "id": "18390717382233730",
+    "job": "023-monopoly-escape-maps",
+    "t": "2026-12-06T01:58:39Z",
+    "url": "https://www.instagram.com/reel/DgluSitsPtp/",
+    "views": 155,
+    "reach": 130,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
    {
     "id": "18201005662404850",
     "job": "022-amazon-door-desks",
@@ -70,8 +82,8 @@
     "job": "017-pringles-baur-can",
     "t": "2026-11-28T05:12:22Z",
     "url": "https://www.instagram.com/reel/DgReGD2B5rd/",
-    "views": 189,
-    "reach": 161,
+    "views": 190,
+    "reach": 162,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -82,8 +94,8 @@
     "job": "016-dominos-30-minutes",
     "t": "2026-11-25T05:51:02Z",
     "url": "https://www.instagram.com/reel/DgJ0IpZPCSd/",
-    "views": 1491,
-    "reach": 1150,
+    "views": 1492,
+    "reach": 1151,
     "likes": 22,
     "comments": 0,
     "shares": 0,
@@ -229,11 +241,21 @@
   "followers": 3,
   "posts": [
    {
+    "id": "1392110527326521_122120772705537552",
+    "job": "023-monopoly-escape-maps",
+    "t": "2026-12-06T01:56:16Z",
+    "url": "https://www.facebook.com/reel/2338383560288503/",
+    "views": 211,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "1392110527326521_122120463675537552",
     "job": "022-amazon-door-desks",
     "t": "2026-12-05T01:58:05Z",
     "url": "https://www.facebook.com/reel/2239376203654491/",
-    "views": 210,
+    "views": 224,
     "reactions": 2,
     "comments": 0,
     "shares": 0
@@ -243,7 +265,7 @@
     "job": "021-microsoft-saved-apple",
     "t": "2026-12-04T01:09:02Z",
     "url": "https://www.facebook.com/reel/1566189795343382/",
-    "views": 253,
+    "views": 255,
     "reactions": 0,
     "comments": 0,
     "shares": 0
@@ -253,7 +275,7 @@
     "job": "020-starbucks-sold",
     "t": "2026-12-02T17:50:26Z",
     "url": "https://www.facebook.com/reel/1175389465242642/",
-    "views": 223,
+    "views": 224,
     "reactions": 0,
     "comments": 0,
     "shares": 0
@@ -303,7 +325,7 @@
     "job": "014-nike-swoosh-35-dollars",
     "t": "2026-11-24T01:11:55Z",
     "url": "https://www.facebook.com/reel/1108796105531891/",
-    "views": 227,
+    "views": 228,
     "reactions": 0,
     "comments": 0,
     "shares": 1
