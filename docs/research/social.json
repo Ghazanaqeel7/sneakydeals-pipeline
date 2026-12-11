@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:10:12Z",
+ "updated": "2026-12-11T06:09:26Z",
  "source": "Composio (Instagram + Facebook Graph API), refreshed by Claude's production run once a day",
  "instagram": {
   "account": "sneakydealstv",
@@ -305,7 +305,7 @@
     "job": "017-pringles-baur-can",
     "t": "2026-11-28T05:06:42Z",
     "url": "https://www.facebook.com/reel/2076128563046463/",
-    "views": 288,
+    "views": 289,
     "reactions": 2,
     "comments": 0,
     "shares": 0
