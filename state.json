@@ -130,10 +130,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-11-30T09:13:02Z",
-          "msg": "🔎 Research update tayyar (dashboard → Research)"
-        },
-        {
           "t": "2026-11-30T09:13:04Z",
           "msg": "🔥 Top Short: \"Peter Skipped the Hives in This Honey Business Story\" — 1.7M views, 13.5x apne channel se zyada"
         },
@@ -188,9 +184,13 @@
         {
           "t": "2026-12-14T15:00:30Z",
           "msg": "🎬 Top lambi video: \"The North Korean Operatives Hiding Inside U.S. Companies | WSJ Documen\" — 10.5M views, 113.4x"
+        },
+        {
+          "t": "2026-12-14T15:00:31Z",
+          "msg": "🏷 Garam words: genius, money, trick, marketing, easy, math, tricks, built"
         }
       ],
-      "progress_count": 39
+      "progress_count": 40
     },
     "003-pudding-guy-free-flights": {
       "status": "published",
