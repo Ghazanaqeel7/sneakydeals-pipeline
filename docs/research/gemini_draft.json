@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-14T23:12:14.850241+00:00",
+  "generated_at": "2026-12-16T01:28:12.162916+00:00",
   "format": "short",
   "item_day": "Mon 14 Dec",
   "topic": "Lego makes billions of tiny tyres, more than most tyre makers by number (verify count and wording)",
   "title": "Lego Makes More Tires Than Most Tire Companies",
   "unverified": true,
   "note": "Gemini first draft, NOT fact-checked. Claude must verify every claim with its own 2-source rule before using any of it in a real job file.",
-  "draft_script": "Lego makes more tires than Michelin, Bridgestone, and Goodyear. By volume, the toy brick company is the largest tire manufacturer in the world. Lego produces over three hundred million tiny rubber and plastic tires every single year. These are mostly small wheels for toy cars, trucks, and aircraft included in their standard sets. Traditional tire giants focus on heavy vehicles, trucks, and passenger cars. Lego focuses on vehicles that fit in the palm of your hand. When you tally up the total count produced annually, the toy maker surpasses massive industrial manufacturers. It is a strange quirk of global manufacturing. A plastic toy company quietly out-produces the entire automotive supply chain.",
+  "draft_script": "Lego makes more tires than Bridgestone, Michelin, and Goodyear. By volume, the toy company is the largest tire manufacturer in the world. Lego produces around three hundred million tiny rubber and plastic tires every single year. These wheels appear in standard city sets, technic vehicles, and racing themes. A huge percentage of Lego sets include at least one wheeled vehicle. The company reached this scale simply by adding cars and trucks to almost every product line. Even miniature tires require precise manufacturing molds and rubber compounds. Lego manufactures these components at specialized factories in Denmark and other global facilities. While traditional tire makers focus on heavy vehicles, Lego dominates the micro scale. That makes a plastic brick company the unexpected giant of the global tire industry.",
   "claims": [
-    "Lego makes more tires than Michelin, Bridgestone, and Goodyear",
-    "Lego is the largest tire manufacturer in the world by volume",
-    "Lego produces over three hundred million tiny tires every year",
-    "These tires are mostly for small toy cars and trucks in standard sets"
+    "Lego produces around three hundred million tires per year",
+    "Lego produces more tires than Bridgestone, Michelin, and Goodyear by volume",
+    "Lego is the largest tire manufacturer in the world by number of units",
+    "A huge percentage of Lego sets include wheeled vehicles",
+    "Lego manufactures tires at specialized factories in Denmark and other global facilities"
   ]
 }
