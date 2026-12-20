@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:49:07Z",
+ "updated": "2026-12-20T05:46:12Z",
  "hooks": [
   {
    "title": "A Maryland Hat Retailer Faces Bankruptcy After Nearly 50 Years as Tariffs and Other Costs Mount",
@@ -7,7 +7,7 @@
    "source": "Inc.com",
    "region": "US",
    "date": "2026-12-18T15:00:18Z",
-   "score": 17,
+   "score": 15,
    "why": [
     "bankruptcy",
     "retailer",
@@ -16,17 +16,28 @@
    ]
   },
   {
-   "title": "Sushi Zushi Closes Its Last Two Restaurants After 25 Years as Bankruptcy Case Ends",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0pjeXMzQ0lxWXRkTm5xNDAtTEdSYUV4b3Vkbm5fUlRRbUYwT1J5WUV2X0lXemMxbXhsX3lzZF9QdUZ6Q1NCUUozM2M5emQ3SkVLazRGbXZHVXdDMl9xazNZYXdFQ1RoVkRydmhXRHc2aV92YjFHVGgwWjdGTWc2cDNrUXVXdXNqN0NTNmk0WjlORDBZWlE?oc=5",
-   "source": "Law Commentary",
+   "title": "NIOIIKIT recalls 4,471 Amazon rocking chairs after 27 collapses",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSVk2Yjc5bTRCNjRfdG9LRlJwVEVIT0F1SkRobjI1ZFVSYW1vRDNTYkhzSlotUXZ0SnVqQ1dqVFkzLURzaVpxS3dSVGFoTXEySV9BRlhVSTRHUUdRSXBhV1JRVEp1akZKYXh6QjZkUTdaSkJwcmFYci1YZHdoeUlxZXBEZGxVd3NJNmw4?oc=5",
+   "source": "MLQ.ai",
    "region": "US",
-   "date": "2026-12-18T03:37:00Z",
-   "score": 16,
+   "date": "2026-12-20T01:55:06Z",
+   "score": 14,
    "why": [
-    "bankruptcy",
-    "closes",
-    "bank",
-    "loses"
+    "collapse",
+    "recall"
+   ]
+  },
+  {
+   "title": "Popular Italian food brand accused of 'tomato fraud' in new lawsuit company says is meritless - ABC News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHM1d0ZhcGhtTTZmZ3pSdWhZZ1o4TDZXOHIyQk1DNmMyUU16ZmRMemY3ZHFieDRId3BJWWJWR3FRY3RkQTM0WW8yNDloVW9XREQ3dkx4dTczd05WMWxkRnRWWW5ZV3ZIaWZtZU5JN1RUajdDRjBZSnFCczVVQk9hYmV2OG5CYXNpdjdxc0M1aUtfR0tQWnFiNXE3RGFCSEFZ0gGmAUFVX3lxTE02c3dCN1BqNXRBdjlselNmdExVRm5KUy14emdacXU2dWdrOXdmOWd5T2dKRnpzMmtYaEtlRUkyNXE1cE1wZjgzNEFwbzNrcGZ5eXBkM2ZyTkJQTF9wenYxVl9MSE84OWxNNVBUQ1dfUUtoZWRhWVpSWm45ZWZWaWZmdlI3aVZpMGsyVVNSV3dkN0tGUldOaDdkNk5ZZmFIUUwxYnVqd2c?oc=5",
+   "source": "Breaking News, Latest News and Videos",
+   "region": "US",
+   "date": "2026-12-18T17:16:21Z",
+   "score": 13,
+   "why": [
+    "lawsuit",
+    "fraud",
+    "brand"
    ]
   },
   {
@@ -35,23 +46,10 @@
    "source": "New York Post",
    "region": "US",
    "date": "2026-12-18T21:09:00Z",
-   "score": 15,
+   "score": 13,
    "why": [
     "bankruptcy",
     "ceo",
-    "bank"
-   ]
-  },
-  {
-   "title": "Humana subsidiary acquires substantially all assets of Cano Health after company's bankruptcy exit",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3dLcmhpbXNPVHJ2eDRnLTFXLXBkdDZPaGJLbE9Gb09VaDVCbUwzbHNyVEJ6V0tpcEptZHo5b3NuQndoTGhWckcxU1hjaExoVnNIVFhPTXI2aUdLY2tvaWw0NXA4RlFUNExOWFh4am15NFZUWDJBdkl5aEJLSmwwb080dDVfbXdHZHladWJKOGxfcmRfcDhac3NpbWNGc0c3?oc=5",
-   "source": "The Business Journals",
-   "region": "US",
-   "date": "2026-12-18T17:55:00Z",
-   "score": 15,
-   "why": [
-    "bankruptcy",
-    "acquire",
     "bank"
    ]
   },
@@ -61,10 +59,22 @@
    "source": "kbbreview",
    "region": "UK",
    "date": "2026-12-18T10:45:52Z",
-   "score": 15,
+   "score": 13,
    "why": [
     "bankruptcy",
     "retailer",
+    "bank"
+   ]
+  },
+  {
+   "title": "Integrated Debt Certificates for Rehabilitation and Bankruptcy Cost 5,000 Won",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlNEWGNaMGZ0V0F0X3BOcWhnaHU0TFpBalB0YVVpNlZoMGtvekQ5RVBHLXh1eDFlUVAtcnpvUnVvWllzX1ZjbldGTzdWU29sU1JobVI3R19YQWUzaXdYWmJvYkdYZ2ozblZZcXg4QWJFLVVtamthQ3hfYUF2RXVURFRGOFpJSVJaSHE4T3BR?oc=5",
+   "source": "조선일보",
+   "region": "US",
+   "date": "2026-12-20T03:03:54Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
     "bank"
    ]
   },
@@ -74,7 +84,7 @@
    "source": "Hendersonville Lightning",
    "region": "US",
    "date": "2026-12-18T17:47:06Z",
-   "score": 14,
+   "score": 12,
    "why": [
     "bankruptcy",
     "bank",
@@ -82,29 +92,111 @@
    ]
   },
   {
-   "title": "CD&R-backed Cornerstone files for bankruptcy; eyes $4.5 billion debt cut",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa0lHbTIycFppdmxfY0VHZGcwbFl4N1JYeUtKbXduaW9oWHVkYXpaN2RvWGZocW1DZk5aZWZRUUU0d051M2xILUl6U1dWeG91eXFHLVpDNFdPRnJLdTNUeU1pTG9WeGx5RGV1NHhiU05rWU00N1F4NUlZeDdNXzUyZThwVEM2WFRKbjdYLUdKMkdYZlcxMFdmN0h1czN0Ukx5U3JidUpESllnS2lGV21NOGNUT21OUHFlYXN3eTFqYVJ1R0lYRDNINXNiWUFaNU5fNnQ0OUtLcw?oc=5",
-   "source": "TradingView",
-   "region": "UK",
-   "date": "2026-12-18T23:30:28Z",
-   "score": 14,
+   "title": "Collapses, Injuries Force Recall Of Chairs Sold On Amazon",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWk9EYUstY04zR09IZ1N4amp6T3o3aS1XbGMxTWNtcXM2TDMyX3g0RzRHY3MzZHktdk9pUllIZVJ0MWVOeHAxQk1QcTFfLUdLbkNRWjN1TkZXUUFMT2NYMk1yLWtVTmxMRkpoTEVCVTNhWVF2QlQ5R0hILTR3N3AwdHZ1eURybUJPU1dPWHRCN0M?oc=5",
+   "source": "DailyVoice.com",
+   "region": "US",
+   "date": "2026-12-18T11:00:00Z",
+   "score": 12,
    "why": [
-    "bankruptcy",
-    "bank",
-    "billion"
+    "collapse",
+    "recall"
    ]
   },
   {
-   "title": "Tracking Mayweather's route from billionaire to bankruptcy target",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3FpbjI0SHR1c3lFNlh3RUs4cmRGdWcwMjJscXBjcHRWNTNkblFvdVZ0ZHNtd1pZQzV1VzR5TTE5eUVOTkZWVDZNZ1Q0TG5FYkViQmtOSkw4d1JMTGI5ZVlzUEFSSU1aZ3d6X0R3U251RWZ2enFGLUlrMDJJcTlYTlZwdjgzTmlmTDBOOFVrTHpoU094Rkh5bnlrVlp1ekwy?oc=5",
-   "source": "ESPN",
+   "title": "Muorah | Enforcement appeal after bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVXFydkRwU0s1Yi1LMUhHWXFmMEozUnNPQWFXakp6Sjd4bF9qN2lBem9iTEF2SUppazlJZVpscWhub2tXSEtjR0VhZXZKTnBZLW9VUDdKRVJVU2ZVeWdSX2lYQUxyMXBnUEtudG5IeFFCZVpwNEN1WXpaMklKZGRsaVRTZw?oc=5",
+   "source": "Planning Geek",
    "region": "UK",
-   "date": "2026-12-18T12:00:00Z",
-   "score": 14,
+   "date": "2026-12-19T22:54:45Z",
+   "score": 12,
    "why": [
     "bankruptcy",
-    "bank",
-    "billion"
+    "bank"
+   ]
+  },
+  {
+   "title": "Financial planning firm rebrands as it moves to new offices",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDJHZFlpbG5QcmtJQXVzSzE2aDhDS0wwcUtmZk5jOE1EQVdiSGZLaVZXV1BwWW1YdTRnVW1BZ291RkZISnp0NWdmVGxsZXhRSmM2bWZud3U5bWUwNVNZd2RmLU5YbUpOelNISDJ4aUJQTHhRMi0weEYxRUJmcjRqTEYwc0NuVDBPX0NORTktR19pZ3pjM0ZNTkstNlE2RElEdlVxcVlMRlF6V28?oc=5",
+   "source": "The Worcester News",
+   "region": "UK",
+   "date": "2026-12-20T05:00:00Z",
+   "score": 12,
+   "why": [
+    "brand",
+    "rebrand"
+   ]
+  },
+  {
+   "title": "An Exchange Has Filed for Bankruptcy. How Do You Protect Your Claim?",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnVZNjFVSDZhNzBsOXJWS29YTTJLRjR6Y1FWYk9Bdk9aTDZSUzA3RlVSLS1tclhxOXhINU8yY21sc05ROXJzYXBsU1lKcXRKdlZmQTg1c0E5b0xkYWtyUGtOVG9WYUJVcHI0bWZkU0VieC12ZWVCd21NS3pkd0NFZlBnTXJtWWpVckdPd2stY1lMMHdSNVh6Ukk3VDVnbGxHRGNZRG5GYnBkWjZNOG9NYy1mZw?oc=5",
+   "source": "Bitcoin News",
+   "region": "UK",
+   "date": "2026-12-20T02:30:00Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "Heartbreak as British furniture retailer closing down after 128 years",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0hzVkJXUHphQ01EWHFXNFJOb3R1d2xuUHFNSWU5SWl5Z3JrNTBFUDJ6Snl1dk1pVnRmQS1FNnBMTmdXd2hlMDVNcjJ0dmY3eUVHRnVIbHRLMk1lM1hEOGEtWi1LcFc3UGg1MjRiYl9GeGZBaldpRnY4VmlvT3RzaVl6dklMSzhLbFBpUjRR0gGTAUFVX3lxTFB3X0NTMzFINS1GV0FmeEM4eEkteXNyN3BBTnZzZElSSU1HVlBuY2VQaDFLMVNJeE1pSnZtUTdWQ1VUZS1hVzNkRGR0WEo0eDRzT1ZpaEZqMUpGX1kwdzJoRFp3NUhnQlhsYmIxd1dJcjN3cmFSN18ta0ZuMzRzV2tXTzJHalZjOUs0bndfRndEb2d0cw?oc=5",
+   "source": "Daily Express",
+   "region": "UK",
+   "date": "2026-12-19T09:11:00Z",
+   "score": 12,
+   "why": [
+    "closing",
+    "retailer"
+   ]
+  },
+  {
+   "title": "Chef Dan Jacobs addresses DanDan, EsterEv bankruptcy filings in Substack post",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXRQNDBYakpLYVdwNmxMRmRGbF81em5vZ19reW9rN3NSSFJ5cnUzQUNYdEFxX3dubF9hV1l0OExjRk9WYVVOak5HR2RhWmMzNVIwemxWNnEtcFZSbGE5eFNEVEx1OG5jaFhucmlBbkF5YjdKX3hsaHJRa0kySHY0dU40V0dQM1h3UWYxbTRaZnBkZnhEaUhudUVWQkhGMEsxblczRC1VNjR0QnkxOVNJLXZpU2ZNelk?oc=5",
+   "source": "Milwaukee Record",
+   "region": "UK",
+   "date": "2026-12-19T17:30:31Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "Nick Cannon, Anthony Joshua & the Moral Bankruptcy of Optional Fatherhood",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RZUE1cEUweGd4MC0yODRrMUtpTUFjNkVsUHVMOXFaZ3BGdklDcUxrSkxOcUlpZWFWdkdJekZGc2xuazVYaW1qV0hMeS1adXAya1pBRHB2RDdMNGxzVFJ1NWpUVVZEa0VoYV9MVVhxdGRubFhuRnc?oc=5",
+   "source": "Black Girl Watching",
+   "region": "UK",
+   "date": "2026-12-19T23:24:14Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "ABC’s collapse forces a rethink of bank rescues in East Africa",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY25sYzJMN3REUzViMjhXUHNtbGlFNElqM0JOQloxVEo1RjgtYlY4R1JDZnBkZGVNR2M5b0F2ZmFObjFqQlVDamN1Q3BET1ppLWk1dHh2cHMyQ0tNb0xKLTZFVVV0MU5ubHphY2RUbzN6ZFhPZlBrQXVmYXlwbWFPeWQxV1BPVTlzcmJjZTlHU2k5TDdSQUxCSzM4djBYbDhUUnZDVVFSSDZrUEJZdzRLMkNhUVBacGN1TndIOA?oc=5",
+   "source": "The EastAfrican",
+   "region": "UK",
+   "date": "2026-12-20T04:00:00Z",
+   "score": 12,
+   "why": [
+    "collapse",
+    "bank"
+   ]
+  },
+  {
+   "title": "Brown Sugar Babe's Founder Started With $300. Now Her Fragrance Brand Makes $21 Million",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeTNOckljYXFSZXRQZVZjYk8yWDM0OEF4UVhXNC01UmdydTU3QnYzS2xzSjJuTFVfVnVzejNMd1AxZXBwRjEza1NRUUJpYnR6YU5TZ3pIcWwzSDVwMUZjaEVLMmFTczJZbTQtdWVkUFc4S2o2dDBCZ1lZcllNYUJHeWR2RnF6NVMwYUZLSlQ5Sm5RSDlMTXR3NENUdnozNGRtVS1BWGRmdEJUVXlzaUhRNjU5cTV2a21BOGI5UUt4S1hPT0ZlU19F?oc=5",
+   "source": "Inc.com",
+   "region": "US",
+   "date": "2026-12-19T15:16:12Z",
+   "score": 11,
+   "why": [
+    "founder",
+    "brand"
    ]
   },
   {
@@ -113,22 +205,10 @@
    "source": "Daily Express",
    "region": "UK",
    "date": "2026-12-18T14:13:00Z",
-   "score": 13,
+   "score": 11,
    "why": [
     "collapse",
     "brand"
-   ]
-  },
-  {
-   "title": "Poundland rescued from collapse as new owner secures retailer’s future, offering hope for Boston store",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX2ItazFPcU1obHVRQmV1M1VOMmRMX2pNV3AxVXRqUExUakI1U0s4T0s4N1NkblJLVnQxcUJCWV9mNElhQVRUcFhVcGZhUlFJc3Q3bU02MkM2ZlVvRUU2QjA0a3VTZlhENFMzMzR5SGNRX3NZTHJkdlc0eVptbEZHMGx6cnpDN29CUVVNczRqTHZhQTdKdXJpX0pxWTRwd1g5RVk4aUphTGQ2U1J5SG5iR2piSW1Ycml1TEZnbzluMUNiREI2Sk43X0xEOFFsZDhrVHRj?oc=5",
-   "source": "Boston VIBE",
-   "region": "UK",
-   "date": "2026-12-18T12:26:16Z",
-   "score": 13,
-   "why": [
-    "collapse",
-    "retailer"
    ]
   },
   {
@@ -137,7 +217,7 @@
    "source": "Milwaukee Journal Sentinel",
    "region": "US",
    "date": "2026-12-18T23:32:00Z",
-   "score": 12,
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
@@ -149,7 +229,7 @@
    "source": "Urban Milwaukee",
    "region": "US",
    "date": "2026-12-18T21:15:00Z",
-   "score": 12,
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
@@ -161,31 +241,31 @@
    "source": "Phys.org",
    "region": "US",
    "date": "2026-12-18T20:00:01Z",
-   "score": 12,
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
    ]
   },
   {
-   "title": "Stonemaker files for bankruptcy in wake of silicosis suits",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWI4UEx1eEJOV09PdXFiTnpITlRYQ3c3REJocl9wa1R4a2lpWl9LbGZJODlvaFc0SzA5cnVjaVcyUGtfbk5pNDNDUzJRbE5OV3VNUkpMQS1ja0lkSjBJNUZuM2RhYl9RMWdUTXRVNVpTMnFjVXhVZU12bkhaaWo5NkRqRUNDbW95QzBRNDB3N0dpbTVId0ZWSw?oc=5",
-   "source": "Business Insurance",
+   "title": "Milwaukee restaurants DanDan, EsterEv file for bankruptcy protection, plan to remain open - BizTimes",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbTI3Q3hjY2poendEb191dVlPQ1dtY0ZCamxEdHFkSlBPVVhDNmg1Mzd2ZENCcVRaQmVmQzdxUXU2M0M3bTQxMl8tbHJCR042VEY5M1NWZ015VjRzR1RwRVpZZDFNNno2eXFJRW5ReVZoWWZfU2J2eE1Qb3pCOUwyTnJIQ0dhajd4ZVRZQ0dONUZaNUhCQlJsZXphdnhUd25vU01ISlVLYWlPTVhsM0E?oc=5",
+   "source": "Milwaukee Business News",
    "region": "US",
-   "date": "2026-12-18T19:46:52Z",
-   "score": 12,
+   "date": "2026-12-18T18:57:18Z",
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
    ]
   },
   {
-   "title": "Brightspeed files for bankruptcy as Outer Banks fiber expansion continues, Pamlico Sound cable awaits funding",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbWVSZzBod1I5em5qTVlBRnZYMHdOX2hOaVphY09tYXprQ2F0MTFrdTd1dzQyWk5LamxVT21zQWxoeWUwZGVrcDBBVThqNHExb2x2N2gxUElUOVIwTlEtUzFPVzZxa0NacVl6ZDNDajQtOUgwOU80MXNWTzhTdlZBR0lCZmRTMVJzY1MtdGlOVmx4U294OU1kUHUwODN0M19IOUdkaXFkVEIxdTh5Rnl6N1RZeENMQklEY3UyS1drdHZfaTlfV2xoS0JPSTVyaFRFY0MtQTMteTBmcF9FaS1OSjYza29UTVJDSEE?oc=5",
-   "source": "Island Free Press",
+   "title": "Caesarstone files for bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUtVMzQ5eTM1R0ZvWGoxNEJCS3o4VUNHdThGWkdOTVpweXdIVlRUMjZwMGgyZ0F1ZlVaRjVRNllnRy1vOG1ISWEzX0xONUYyZDRPTUs5eTNjR2ZDekdOQXo5ZzV6Zzc3V3NsQmdVT243ZU9TWkxfNnhSMkltcmlhS2pLZWpoTU9JNHFaVDgtLVh4NUVGWGs0dQ?oc=5",
+   "source": "Yahoo Finance",
    "region": "US",
-   "date": "2026-12-18T19:47:53Z",
-   "score": 12,
+   "date": "2026-12-18T22:00:00Z",
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
@@ -197,123 +277,34 @@
    "source": "Whatnow",
    "region": "US",
    "date": "2026-12-18T15:14:04Z",
-   "score": 12,
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
    ]
   },
   {
-   "title": "Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVBCdFRCZ0xLbTl3ajMzaGxkcG5lbjFrZFAwYldjblp6QXppb0E2WkFEODlGMzRnZ3I2S0lLTWpiSkNrSXhlZ216QTNmalA3blZvMmNUblB5LVVFMzIyMW1oVEE2LU1ORy1FZ1N1bGtiUWJtRHhlRVF6TGc0M0hBZ2tnMkpfZ29qZkRPMW5qTUFqT3k4OWdSd012YmpKU25z?oc=5",
-   "source": "Reuters",
+   "title": "Stonemaker files for bankruptcy in wake of silicosis suits",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWI4UEx1eEJOV09PdXFiTnpITlRYQ3c3REJocl9wa1R4a2lpWl9LbGZJODlvaFc0SzA5cnVjaVcyUGtfbk5pNDNDUzJRbE5OV3VNUkpMQS1ja0lkSjBJNUZuM2RhYl9RMWdUTXRVNVpTMnFjVXhVZU12bkhaaWo5NkRqRUNDbW95QzBRNDB3N0dpbTVId0ZWSw?oc=5",
+   "source": "Business Insurance",
    "region": "US",
-   "date": "2026-12-17T18:28:57Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank",
-    "billion"
-   ]
-  },
-  {
-   "title": "Optimum raised some cable bills by $20 before bankruptcy. Could customers face more hikes?",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdG1hWDdEcUxBU0N1ekJtZGRoY2tRODE4ZEx1NUlMUlFqSDR5dDBGRTFNY3ZWTC1mcUpaZjl2YWlFT0loWFQwenZyQXpVUV8zeHNkQTdXVFloWXYzWWw0REN0VE9vWGZBaFFqUDBSMVFpV0pmVy1vWlhLSlZURHJCNDREMmF3VUhNT1hYOUtBbFNIc0hHbkRkRlFVRWlnaUlEOHdqQXNMQlcycUVxYzJJaFNDLWhtd3ktYXhfZ3VwTk9BNHNsWEE?oc=5",
-   "source": "New York Post",
-   "region": "US",
-   "date": "2026-12-18T20:27:00Z",
-   "score": 12,
+   "date": "2026-12-18T19:46:52Z",
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
    ]
   },
   {
-   "title": "Optimum, subsidiaries agree to restructure $25B in debt under bankruptcy plan",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXF2a1JBaUJ3cU1rYUFHUkhmTlRWaUk2WUtjbk9ZRWVUS09pdE1kRlVrRjAta1JWRVcza1REbGZnSDdMNmxkcDFRUEZXVDUzYnl5dFMybjB3T2ZQTFdpdzRJemExOHNLYzJEell6cmQ3dElxNWU3d2VQVThQcDVnbE5TUEw4LUdzdlpvVmZVVDM5Qko2VjJTaHNuSHZRdDl6RTdTQXZyY1YyVUlpOXZqNnVGMTE?oc=5",
-   "source": "Westfair Communications",
+   "title": "7 Well-Known California Businesses Filed for Bankruptcy in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVE2aTl1RWFTY0ZtNWNseEs0ZEJHVmxOeTY1SlpKbTlXbkFUbThJYndONFppMEllRzFnZVcwdjViWlR0TlpOSnJ2UXRob1NDV0phMzd1X3VQT2tMRWVEbmVjamVsQkdpYlloYzlfcTZHYWxTTzMwdGRWck9sTG91dkRqY2ExN0NuamgwTy1BUGNPdkJSWGt5Y3M1QjdnNkc4Z0E?oc=5",
+   "source": "Whatnow",
    "region": "US",
-   "date": "2026-12-18T16:07:18Z",
-   "score": 12,
+   "date": "2026-12-18T13:18:23Z",
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
-   ]
-  },
-  {
-   "title": "Optimum Files for Bankruptcy and Customers Face Questions About Their Service",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkUyS2lncTVkcXFJcUZIV25zRXlIYjIwZkRud3dLZHlZWENGMU9zbzFfRV9yMHRfTk5ZRFpiYk5yeHhWQjN1T2Y4Si1NOHc2LWRxam1YNWJ6d3RWc1lVTUxJc1Z1aWd2Tmd5RGxMLTZoNS1RZEJXUVZ6bE4wV3BmbHZaNGU4YVhpMGhBTHhUOGtEY3AzZ0t5STFPTXBFSE5xckFTSE11OUItNXEwT3ZB?oc=5",
-   "source": "Wide Open Country",
-   "region": "US",
-   "date": "2026-12-18T16:27:58Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Optimum files for Chapter 11 bankruptcy as it seeks to cut billions in debt",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmRKQ0NQUGRlRXZ3a3plSTRIdDF0aFFpaHQ4SHlVbTRDMUtlT0lMSWJtdlh6ZVRtakQ5N2llZ1d4VWJkZnlVN3YyT3BBTC01cnRCYk01VDlhNTh0RWxMSUFtTmRiUEZGMGpmeDhBaXdQYm9Cc1VaV0NGdlJpYW0yRTltSEg4MVdlSC1uRUhhVS04RnhEYThaazNmQdIBrwFBVV95cUxOclFHa3JRMndmUDJ3aXdiUmtHa1I5dy1TRW5EZ0hjVFpQQlVoc0RQM1pvRGtLZUsyQ0N3dVVtbE1IMF9sS3RiTndGdUpMVnp5Y2tfTmhNekJQeVZ1cmxxOVBubTdleTFLdEdMU1FtdkZaV0VNVEhCN2lta25RcFV2bEJ6c0ZRSGpQTGo1RGhzbHFpM0lzQlBXN3Z3blVpR1hrbzJhblotQ1RmX1hVNVo4?oc=5",
-   "source": "KALB | News Channel 5",
-   "region": "US",
-   "date": "2026-12-17T15:12:00Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank",
-    "billion"
-   ]
-  },
-  {
-   "title": "Optimum files for bankruptcy — here’s what it means for cable customers and billionaire owner Patrick Drahi",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdk43c1pSakYydVdrZmxlVlRYOTFIekEzOEFiRHVCOEJGN0ZUMG5SdWtmcmZsLWNWX3NDT1lXY25ud2JRTzJ6UnV2aE1fc2VnYVc2THNFNTUwdm1lWDNQWFR0dVFPYkdQQWpaRHpzMVlBTF96UUxuNzBiMFc2TVRoT05zWF81aENxQkh1czN1ZUFkTXRGVGVMaVMySzJ6ODBHSDRwYWZBTlhueHJWZnQtQ2t1QjB0R0RTUjNWQjhobmJDU2h5RzZfWDVKY2c?oc=5",
-   "source": "New York Post",
-   "region": "US",
-   "date": "2026-12-17T17:02:00Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank",
-    "billion"
-   ]
-  },
-  {
-   "title": "Drahi’s Optimum files for Chapter 11 bankruptcy protection (OPTU)",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXlkMXRzRkhEYXFkS2xSdUdBVHhTVmNqQjROS2VNc2pQa1R4azVMYWFScktjVjRtbEZMeld2Q28xbXNNWXVjMURQQ2Y5dUNIVWpoQTRfOE1NYXZsaHAxSDdFN3VFcDdHM0lPeG1RT1ZrSDJjTnMzdmFaQTM3bkdCQnhuMFpzbkktT3JFc0NnOHVNTDM0LVVsODZmSQ?oc=5",
-   "source": "Seeking Alpha",
-   "region": "US",
-   "date": "2026-12-18T10:57:09Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Drahi’s Optimum Communications Files for Bankruptcy to Cut Debt by $18 Billion",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWZ4MVc2QTEwbEExaUJSOEV3UGMwQ0c3dm1VWEdnOXMwZzZMMFdsTXIyRU1sOXdlWGNWWVJ5MmI3RG9wTVZvSjhwemVJRjhRVFJyaXB5d1hxckFYRXJBSmdHWjU4YWI0Z3dfVjZZWDBtWUNyYnJ5SEdnOFNrRnFCaUhZRFZnSS1LWWliVjIyTTJ2RDhKMzVNUk91WHNVdkU?oc=5",
-   "source": "WSJ",
-   "region": "US",
-   "date": "2026-12-17T11:58:07Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank",
-    "billion"
-   ]
-  },
-  {
-   "title": "Billionaire Drahi’s Optimum Communications Files for Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVE1XNWtlbXlGU3VpQVBRWFEzVmlkMVBFcTBjNm9maWlDTVpRVzBxZEFjalRQZ3BiT05XdmV3SGVuM29rSDNXS2JxQ1dZNlhvOTVPUURNMWVONzJXWU1XaGdYWlhuRHZla29fZXV6MW1RSEZ4RDlfLUR4TWRUWjVsMHU4emk2emlKVDRoSGgyVWU3UDdvOXF0SVYtVTR5SGhCMGlGRVhmMlNIYkZzUHJDSndOWFo?oc=5",
-   "source": "Bloomberg",
-   "region": "US",
-   "date": "2026-12-17T20:46:10Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank",
-    "billion"
    ]
   }
  ],
