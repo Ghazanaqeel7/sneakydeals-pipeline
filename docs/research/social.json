@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:09:56Z",
+ "updated": "2026-12-20T06:09:57Z",
  "source": "Composio (Instagram + Facebook Graph API), refreshed by Claude's production run once a day",
  "instagram": {
   "account": "sneakydealstv",
@@ -107,7 +107,7 @@
     "t": "2026-11-24T01:08:46Z",
     "url": "https://www.instagram.com/reel/DgGvCQUs2Mk/",
     "views": 142,
-    "reach": 117,
+    "reach": 118,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -306,7 +306,7 @@
     "t": "2026-11-28T05:06:42Z",
     "url": "https://www.facebook.com/reel/2076128563046463/",
     "views": 289,
-    "reactions": 2,
+    "reactions": 0,
     "comments": 0,
     "shares": 0
    },
