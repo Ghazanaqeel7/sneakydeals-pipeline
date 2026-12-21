@@ -1,10 +1,10 @@
 {
-  "week": "2026-12-14",
-  "made": "2026-12-14T11:30:00+05:00",
-  "note": "Shorts only (long-form paused). BUFFER IS BLOCKED: 015/019/021 still say video_approved and 024 awaits approval, so new scripts cannot start until the owner clears them (see owner_todos 'stuck-buffer'). All titles are drafts; fact-check each with 2 sources.",
+  "week": "2026-12-21",
+  "made": "2026-12-21T11:30:00+05:00",
+  "note": "Shorts only (long-form paused). Same 7 unscripted stories carried over from the 14 Dec week (none were scripted: buffer 4/4 is blocked by 015/019/021 stuck at video_approved and 024 awaiting approval, see owner_todos). All titles are drafts; fact-check each with 2 sources.",
   "items": [
     {
-      "day": "Mon 14 Dec",
+      "day": "Mon 21 Dec",
       "format": "short",
       "topic": "Lego makes billions of tiny tyres, more than most tyre makers by number (verify count and wording)",
       "angle": "Surprising fact about a famous brand",
@@ -13,7 +13,7 @@
       "status": "planned"
     },
     {
-      "day": "Tue 15 Dec",
+      "day": "Tue 22 Dec",
       "format": "short",
       "topic": "Coca-Cola's secret formula and vault: separate the 'only two people know' myth from the verified version",
       "angle": "Secret on a famous brand",
@@ -22,7 +22,7 @@
       "status": "planned"
     },
     {
-      "day": "Wed 16 Dec",
+      "day": "Wed 23 Dec",
       "format": "short",
       "topic": "WD-40 name means 'Water Displacement, 40th attempt' (verify with company history)",
       "angle": "Famous product, odd origin",
@@ -31,7 +31,7 @@
       "status": "planned"
     },
     {
-      "day": "Thu 17 Dec",
+      "day": "Thu 24 Dec",
       "format": "short",
       "topic": "Pizza Hut delivered a pizza to the International Space Station in 2001 (verify cost and details)",
       "angle": "Famous brand does the impossible",
@@ -40,7 +40,7 @@
       "status": "planned"
     },
     {
-      "day": "Fri 18 Dec",
+      "day": "Fri 25 Dec",
       "format": "short",
       "topic": "3M Post-it: a weak glue failed, then a church-choir bookmark made it a product (verify Silver/Fry details)",
       "angle": "Failure turned into a famous product",
@@ -49,7 +49,7 @@
       "status": "planned"
     },
     {
-      "day": "Sat 19 Dec",
+      "day": "Sat 26 Dec",
       "format": "short",
       "topic": "Heinz upside-down bottle (2002): only if two sources confirm the sales effect, else swap",
       "angle": "Hidden trick on a famous brand",
@@ -58,7 +58,7 @@
       "status": "planned"
     },
     {
-      "day": "Sun 20 Dec",
+      "day": "Sun 27 Dec",
       "format": "short",
       "topic": "Cracker Jack prize in every box (verify history and numbers)",
       "angle": "Famous snack, odd promise",

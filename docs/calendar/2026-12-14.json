@@ -1,0 +1,70 @@
+{
+  "week": "2026-12-14",
+  "made": "2026-12-14T11:30:00+05:00",
+  "note": "Shorts only (long-form paused). BUFFER IS BLOCKED: 015/019/021 still say video_approved and 024 awaits approval, so new scripts cannot start until the owner clears them (see owner_todos 'stuck-buffer'). All titles are drafts; fact-check each with 2 sources.",
+  "items": [
+    {
+      "day": "Mon 14 Dec",
+      "format": "short",
+      "topic": "Lego makes billions of tiny tyres, more than most tyre makers by number (verify count and wording)",
+      "angle": "Surprising fact about a famous brand",
+      "title": "Lego Makes More Tires Than Most Tire Companies",
+      "why": "Carried over from last week; famous brand + twist.",
+      "status": "planned"
+    },
+    {
+      "day": "Tue 15 Dec",
+      "format": "short",
+      "topic": "Coca-Cola's secret formula and vault: separate the 'only two people know' myth from the verified version",
+      "angle": "Secret on a famous brand",
+      "title": "Coca-Cola Keeps Its Recipe in a Vault",
+      "why": "Carried over; famous brand + secret hook, top pattern.",
+      "status": "planned"
+    },
+    {
+      "day": "Wed 16 Dec",
+      "format": "short",
+      "topic": "WD-40 name means 'Water Displacement, 40th attempt' (verify with company history)",
+      "angle": "Famous product, odd origin",
+      "title": "WD-40 Took 40 Tries to Get Right",
+      "why": "Famous brand + hidden origin (needs 2 sources).",
+      "status": "planned"
+    },
+    {
+      "day": "Thu 17 Dec",
+      "format": "short",
+      "topic": "Pizza Hut delivered a pizza to the International Space Station in 2001 (verify cost and details)",
+      "angle": "Famous brand does the impossible",
+      "title": "Pizza Hut Delivered a Pizza to Space",
+      "why": "Famous brand + 'impossible' twist (needs 2 sources).",
+      "status": "planned"
+    },
+    {
+      "day": "Fri 18 Dec",
+      "format": "short",
+      "topic": "3M Post-it: a weak glue failed, then a church-choir bookmark made it a product (verify Silver/Fry details)",
+      "angle": "Failure turned into a famous product",
+      "title": "3M's Failed Glue Became Post-it Notes",
+      "why": "Hidden-origin story; strong like rate on 'ordinary rule broken' stories.",
+      "status": "planned"
+    },
+    {
+      "day": "Sat 19 Dec",
+      "format": "short",
+      "topic": "Heinz upside-down bottle (2002): only if two sources confirm the sales effect, else swap",
+      "angle": "Hidden trick on a famous brand",
+      "title": "Heinz Turned Its Bottle Upside Down",
+      "why": "Carried over; failed sourcing on 3 Dec, retry or swap.",
+      "status": "planned"
+    },
+    {
+      "day": "Sun 20 Dec",
+      "format": "short",
+      "topic": "Cracker Jack prize in every box (verify history and numbers)",
+      "angle": "Famous snack, odd promise",
+      "title": "Cracker Jack Hid a Free Toy in Every Box",
+      "why": "Brand + giveaway hook (Hoover/Coke giveaways did well, 1.0-1.4K).",
+      "status": "planned"
+    }
+  ]
+}

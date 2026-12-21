@@ -6,7 +6,7 @@ Monday from the research bot's data (`docs/research/`) and our own videos' numbe
 Confidence labels: **[proven]** = our own videos show it · **[signal]** = the niche shows it (research bot) ·
 **[start]** = starting assumption, not tested yet.
 
-_Last updated: 14 Dec 2026 (early signal from 20 videos; long-form paused by the owner)._
+_Last updated: 21 Dec 2026 (early signal from 20 videos; no new uploads since 6 Dec; long-form paused by the owner)._
 
 ## Topics
 - [signal] "Ordinary person beats a big company with a loophole" stories break out hardest (Pudding Guy ~100x, Worst Trade Ever ~1,900x on small channels).
@@ -26,6 +26,7 @@ _Pasted by the owner via the dashboard Inbox. Claude follows these from now on a
 - [signal 30 Nov] Famous brand + weird/secret twist holds the top (Monopoly 1.7K, Pringles 1.5K, Red Bull 1.4K, Disney 1.4K); every Short since 2-a-day starts ~1.1-1.5K. Pace ~1.2-2.6K/day vs 222K needed (~90x gap). Change most likely to close it: one more famous brand per week with a closing follow-ask line, since subs are only 16.
 - [signal 4 Dec] Early signal: both 2 Dec uploads are far below normal on YouTube after 1+ day (Starbucks 12, Microsoft 111 views vs our usual 1.1-1.5K). Cause unknown (n=2), so no rule yet.
 - [signal 14 Dec] The 2, 5 and 6 Dec uploads got 14-179 views (except Amazon 1.2K) versus the usual 1.1-1.5K, and nothing was published after 6 Dec because 3 approved jobs are stuck. Check delivery (thumbnail, slot) before blaming topics; n=3.
+- [signal 21 Dec] No upload for 15 days, so no new evidence; the channel's lever is clearing the stuck buffer (015/019/021/024), not changing topics.
 
 ## Titles
 - [start] Brand + shocking action, no year, ≤ 60 characters (e.g. "Pepsi's Ad Showed a Fighter Jet. He Sent $700,000.").
