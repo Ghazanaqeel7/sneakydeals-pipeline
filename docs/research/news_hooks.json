@@ -1,17 +1,66 @@
 {
- "updated": "2026-12-20T05:46:12Z",
+ "updated": "2026-12-21T06:36:31Z",
  "hooks": [
   {
-   "title": "A Maryland Hat Retailer Faces Bankruptcy After Nearly 50 Years as Tariffs and Other Costs Mount",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRllWQVhTUDN6RmR3bFB0RVU0QnZ6MXVpaGRaZ2FmSHVvOTRXUkRSNWg0VUJwdnVnMHlnYmFodHFZcjBMMWxnM0FPdGlSZU9mYVFSRGE3TTFId3BXdHI1NlNWSC1Ydjk0SFBPTlJ2S1BVVDh0SWtvZEM1MG40R3J0Mm9RTXRMQ2MwV3c2Z0hKdjU5Z0x4Y3JQV1Q3d0YySW5RRHgxVkhIYzdPLVpuQl9QeTN6WFY3cmhlcGlZakMyY3g2cHNCRkJYSlExcjNPNVBLMFpZ?oc=5",
-   "source": "Inc.com",
+   "title": "Vietnam's Pomina Faces Creditor Bankruptcy Petition: Over VND 618 Billion in Debt, Negative Equity of Nearly VND 1,100 Billion",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lTW84Y3ppcHpKVlllTHFEZl9iRWtrMkJkRDFzZ2VmZlZvQ3N3YWNRNnowSEpsbGdiUTlUdzVoVVEwQlVJcmpXWEJhRW9pcGtwWWtoRjd6WWJJdHZyck5OSlBVRm4yX05yNXNCU0NxUzJKU3NwM3c?oc=5",
+   "source": "BigGo Finance",
    "region": "US",
-   "date": "2026-12-18T15:00:18Z",
-   "score": 15,
+   "date": "2026-12-21T01:55:00Z",
+   "score": 14,
    "why": [
     "bankruptcy",
-    "retailer",
-    "tariff",
+    "bank",
+    "billion"
+   ]
+  },
+  {
+   "title": "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVG1MUzlIV0loYmtUbkZzcy05TFB6ckhTejhTQ29ZdzNUVjBjY2p1RGtXejBmTmhZMEFUTTY5REl5dHl3TGZaM0M0TVV6MXdxOER6T2RwVWVoUGtMTTZDWnJCR2x1Q1FVRE1oelVWWXNpUW1OSHl4Z19INXBFS19XOHp1TEJBaHlPWnBjQzRVcjF3NE1mc3RkU3lPRG5La1FXRW0tZVJlUWtlOU5Eb1BUenVOc2tQazJkVGNIcFRyOVR5b2JOeUVSbllZMW1MZWEtUXRFWUtuSQ?oc=5",
+   "source": "Forbes",
+   "region": "UK",
+   "date": "2026-12-20T12:45:14Z",
+   "score": 14,
+   "why": [
+    "collapse",
+    "price",
+    "bank"
+   ]
+  },
+  {
+   "title": "$17.3-billion HR company offers 'layoffs as a service', gets slammed; CEO responds",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU2g3T3RoQlVtZHdtLWZYNU1yaDJKNzgtNW4ybXhaeTJlUXltNTNtRloxX0c5M1FvZDM0VTBkRm1QcUVDLUVnVGM2aXZCQ2JtWGJNczVMSjBFaU42bVdWd0tUOERSaGQxSFplcGRmWDBwcHhCTFJnZ0FrLWJEWGJmZ3o4T2hlNlN5b05IV1h1WFZBWkFjMWdiV2szN1dHWUFYVl9vSWRfc1YwbWN3Y3VTcEZaaEF4dUltTVFIdnRSZ0JycmhWUkZwQXJPbER2WmZxam43cHN30gHbAUFVX3lxTE1iU09hV0tlQk1zbW1VWkFyM0FYM1g0c2FEMk1tU2pJR3pPblI2OGxTSGY3U1RUUDBPZFI1Rm9ubU9FYUVmeEtJQm1KU2J0MmFOT0FmS0hCZUxsSUUteGFjU1paWVF5MmV4SW9sX2M3MU9fdjBUTUphcVBtWEN0VG9GWjhDZWtHdHB0WFVNY0xwYkQ4eWlDVXQ4RVZYREhaVGxBbkR5c1J5aUpVdTNobDJPanRBS0VlTHJXVmhkal9VYk9LRXZLR2tZNVhCdTBhR0ttVjNKRWlha2Rmaw?oc=5",
+   "source": "Moneycontrol.com",
+   "region": "US",
+   "date": "2026-12-20T09:03:58Z",
+   "score": 13,
+   "why": [
+    "layoffs",
+    "ceo",
+    "billion"
+   ]
+  },
+  {
+   "title": "Retailers switch to alternative delivery options after Bpost's collapse",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWTZUbjdUblBNR0loN0NaLUwyNzFvRFJSbmk5OWNYcDFGTXFlVzhPTUFuY1JnLXhIYnVOZUFUQ3Ntb2l4NWhJN3l2REpDMEEyWWh4cENYMTVMWUdIcTUyOTBmWG9kRFNySXlNd1ZGUTM5b3dZMzBtTW91cTU5NF8yUm9CMFhLREVzLUlNTmdrcnkzem5mZEMyMWs0SE1jcjJvajhrV3lMcmNWb28z?oc=5",
+   "source": "The Brussels Times",
+   "region": "UK",
+   "date": "2026-12-20T13:40:53Z",
+   "score": 13,
+   "why": [
+    "collapse",
+    "retailer"
+   ]
+  },
+  {
+   "title": "Auburn-based Knee Deep Brewing Company files for Chapter 11 bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzg2MkloeWd4Y2hEU09QVTF0a3JUeGRycWMxN2l6YmItZGxTU1dDYTNJR3VFVFZldWloT2R2TEdvMGtucFZjWEQ0SFZSNEpfUE9lRDAwVmdFR1BaUE5CUmpRZXdseXBBZGp1NHlXZTBMSEZxQVFUaHhBaXdpalMySWtHN2s4dHI2QXN5cTlTbGk4QQ?oc=5",
+   "source": "The Business Journals",
+   "region": "US",
+   "date": "2026-12-21T02:24:00Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
     "bank"
    ]
   },
@@ -21,48 +70,117 @@
    "source": "MLQ.ai",
    "region": "US",
    "date": "2026-12-20T01:55:06Z",
-   "score": 14,
+   "score": 12,
    "why": [
     "collapse",
     "recall"
    ]
   },
   {
-   "title": "Popular Italian food brand accused of 'tomato fraud' in new lawsuit company says is meritless - ABC News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHM1d0ZhcGhtTTZmZ3pSdWhZZ1o4TDZXOHIyQk1DNmMyUU16ZmRMemY3ZHFieDRId3BJWWJWR3FRY3RkQTM0WW8yNDloVW9XREQ3dkx4dTczd05WMWxkRnRWWW5ZV3ZIaWZtZU5JN1RUajdDRjBZSnFCczVVQk9hYmV2OG5CYXNpdjdxc0M1aUtfR0tQWnFiNXE3RGFCSEFZ0gGmAUFVX3lxTE02c3dCN1BqNXRBdjlselNmdExVRm5KUy14emdacXU2dWdrOXdmOWd5T2dKRnpzMmtYaEtlRUkyNXE1cE1wZjgzNEFwbzNrcGZ5eXBkM2ZyTkJQTF9wenYxVl9MSE84OWxNNVBUQ1dfUUtoZWRhWVpSWm45ZWZWaWZmdlI3aVZpMGsyVVNSV3dkN0tGUldOaDdkNk5ZZmFIUUwxYnVqd2c?oc=5",
-   "source": "Breaking News, Latest News and Videos",
+   "title": "Major Cannery Faces Bankruptcy as Industrial Shutdowns Mount",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbjN1bVFjNV93UzZXX1NxNEIwS2FfSElaSDJaZl82VldwMEMzZDNReVoxV09qX213Z0RmUzk5bmF3Y2NOREJKbXFmcDc2MjF6UXYwQTNJVjNTOGJuTVU3dVcyNHhpRXJmUFFST3JoRXdfMFk5Z2FUQzI0WGNJYVY1WG5wX1NXNy1ocndFbTJR?oc=5",
+   "source": "Hungary Today",
    "region": "US",
-   "date": "2026-12-18T17:16:21Z",
-   "score": 13,
-   "why": [
-    "lawsuit",
-    "fraud",
-    "brand"
-   ]
-  },
-  {
-   "title": "Optimum’s former CEO stands to collect $15M for steering cable giant through bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYTB3OU12WUNhT1BqSTdFTDRKa2g2SEVpN0J2bDdWV1NDMGNpbXY0dWtZNlFNRWt3RXRwM2VGcmVXNG93eFB2QURMSk5tWGw1UVN4azJEQnVBRjh1SWZoODduN01KUVpva01PNjNSNktpSEdjYTBSVEl6RUZ3STJJMmdjZEhOWDBXcVhIZGxVNW44V3Blb3dNVDJyQnYzSFUyRDZ2Z2VEbWE0OTRRQ0gzUkI0UjNhdXJ1RFBjT1NHb0IySjg?oc=5",
-   "source": "New York Post",
-   "region": "US",
-   "date": "2026-12-18T21:09:00Z",
-   "score": 13,
+   "date": "2026-12-20T09:29:41Z",
+   "score": 12,
    "why": [
     "bankruptcy",
-    "ceo",
     "bank"
    ]
   },
   {
-   "title": "Caesarstone UK reassures retailers after US bankruptcy filing",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1otbFgySlR4Y3p6WDBzMWQxdGZKSENxRDBqU1FxMzhOd2JVZUlMek1vc3dYaFRkOWJpeVpWbmpqYVNFcG9mY2M1MG5QSnVTRERuanoxbGoyTzgyaVZUVmtOT2dUeTdBTlNLdGtnYlkzVl9hMmNWSGNQZWdRS3lHSk9UWVdzUzdsRE8xVTQ2bzBGTzNBaFRhNA?oc=5",
-   "source": "kbbreview",
-   "region": "UK",
-   "date": "2026-12-18T10:45:52Z",
-   "score": 13,
+   "title": "Floyd Mayweather Faces CSI Sports Bid To Lift Bankruptcy Stay",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlptUzVjZ3REN1duQVhyTG5qdUZiWWVLdFNob1ZULXpqNTJOalFTUXphLXlTTlk2TUhOODhJamxnbzlXbW01cmZtTElvNXc0TEw4SGNMZnE4RmZGY1FmWmx1ZWpld1VXX1ZNQ0pvY1Nwc1JTd1NJY0VwbDVpNEVMX2JHVmxrbHgxa0Uw?oc=5",
+   "source": "AllHipHop",
+   "region": "US",
+   "date": "2026-12-20T14:00:57Z",
+   "score": 12,
    "why": [
     "bankruptcy",
-    "retailer",
+    "bank"
+   ]
+  },
+  {
+   "title": "Floyd Mayweather Says He Bet $1 Million Against Jake Paul as Creditors Push for His Bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzRwemdMVEFEdGFmQndYWUtNZlNWYTlPUjdxRkJ1cHdfRkdIdlowaHBXaW5Qby13OU5PbUl1aFl5WFZNUUdOQWk4c3ZaYVkzYlNrNXZfRV9QNzdfSTg0LUdjSTVObmV4QWhwcEJxMVAwRnRLbU82bUMxZWtVUVFtdk5TMlJaUGpsSm5lWU5OZw?oc=5",
+   "source": "Complex",
+   "region": "UK",
+   "date": "2026-12-21T03:00:00Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "\"I have zero quits\": Dan Jacobs speaks candidly about bankruptcy & moving forward",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpZVByZ3Z4TVI5eW1SMTk3UnJRcjhxZTJ3U2xDSGFjbHVmVGxveld1aHNsOGdDR3NpWGoyZ0dwTE41U1JfOWNpc05TMGRzdFotQnNmNUc3MDg3UkVKbjNpbVExYWUtZnJqNV9Fb2VsY1lPS250RUxkWGo5TUV2QQ?oc=5",
+   "source": "OnMilwaukee",
+   "region": "UK",
+   "date": "2026-12-20T20:02:00Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "An Exchange Has Filed for Bankruptcy. How Do You Protect Your Claim?",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlYTJJZG1YZmlJbGlLbGlNV3B5SFRQT0N2VDVhdEU3ZWJQUnhrYWRsYjhnQmhsWlRERE4zbE1sanFscWxCRVFlNHVNY1F0Z016bm5sb29R?oc=5",
+   "source": "Cryptonews.net",
+   "region": "UK",
+   "date": "2026-12-20T20:49:45Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "Ford's CEO Still Isn't Satisfied With Brand Quality",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZdUJjSGg0azZFVFo5MnprT0tDN1BONkVqM2s2VXZ6aDV6TlowOE1RaFZrNmgyRllqS0F5YVlHSkxrZXM0Q0VaOE1FRWp2QjRnZ21pdnhCVzdMY2xOTXRiSThCOFdBaEU0TEVPeEd6ZmpaV0J0MENiQnpUbVBkeXM?oc=5",
+   "source": "Motor1.com",
+   "region": "US",
+   "date": "2026-12-20T09:56:12Z",
+   "score": 11,
+   "why": [
+    "ceo",
+    "brand"
+   ]
+  },
+  {
+   "title": "Sunspel Targets U.S. Growth as CEO Raul Verdicchi Sees Market Becoming British Brand’s Biggest",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1RZWlp6VXNBa05Rd3hpUjdkTVBxR3JfRjJReWtlQWpLVC1yQVZialF5YnNIUC1tZ1Z4a1F3QWFRN0lEUmlGU2VnUm5vLTJKYUVGZ0VBVGM4STQ2STZDcldGbVhQMVRJTnZhZnJEQVMxU2VCTk9NUHdwNGo3ZlJTa2VLWW40bFF4SkhRR2FuTWM0WnpaUWJsSmJBaE0?oc=5",
+   "source": "WWD",
+   "region": "UK",
+   "date": "2026-12-21T05:03:53Z",
+   "score": 11,
+   "why": [
+    "ceo",
+    "brand"
+   ]
+  },
+  {
+   "title": "Behind the brand: Lucy Macnamara, founder of Aspiga",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmhCZW1oMnBRVlNZMFBzY1lHS21mSFhsNVA5VGRjbXliR19vdS1adFdHZXlqZllsM0gwaTZ3ay1zY3pURWlETnRBQXJiWk4zNmtWdGd2eUlfMnlrRDZ6LXZRMUdqV2gtdHJPQXZDM1RyQWE0eFdDMC01d2xyTmJXdlNENU54cmxaZGd2MEdsUkdSeV9BYmlVZGV6VWw4alNia1llUlFadw?oc=5",
+   "source": "Luxury Lifestyle Magazine",
+   "region": "UK",
+   "date": "2026-12-20T11:00:00Z",
+   "score": 11,
+   "why": [
+    "founder",
+    "brand"
+   ]
+  },
+  {
+   "title": "Texarkana Car-Mart stays open as bankrupt chain heads to January sale hearing",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwRlI1dnVZN3NjMExuSk1iTlhjNER3U1JxeFJHdDhNaXEzTzlCVThESHowV2ZlMzJWeHRhRVQwTEZnOHBhSF9lWkxZUmtZWUlxcDdHTTh2UGdheXN2eHV0TXF0SGZBcG84aFhxVkxiTzFBSC1lTnNNQm9hMk9KNDg?oc=5",
+   "source": "Texarkana Today",
+   "region": "US",
+   "date": "2026-12-20T22:42:17Z",
+   "score": 10,
+   "why": [
+    "chain",
     "bank"
    ]
   },
@@ -72,239 +190,115 @@
    "source": "조선일보",
    "region": "US",
    "date": "2026-12-20T03:03:54Z",
-   "score": 12,
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
    ]
   },
   {
-   "title": "Optimum bankruptcy agreement sheds $17 billion in debt, leaves 'business as usual for local customers'",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcV9HV0EycmdOdWlvMTJYWGZaSWZYN0I1dWFncEYyQXhIQXBYcDBFUGFZTkNRN25pcTFfVXR5a3doYkNUSEtJZU5EYk84RTZYMjYxYklCbXl1UHBmMXhnT21yZUluQXlpTmhSQWNITGpTY2hyYkxUWlZKNXdfclJBMUM4UUJZTWtsQzQxVFpJZS00N1lWbUpXNGtXTEtyNTktOEREUDdma2V3ZXpNMk94am1HVzd5QXdIaXhCRnd6WmZtc0tVVXg5ajdkZm92X3pvYzJkZUJnaW9JUkZvemJKY05IY2tIbE5TM0E?oc=5",
-   "source": "Hendersonville Lightning",
+   "title": "Nongshim Launches Health Functional Food Brand 'Lifill' ... \"Targets China's KRW 40 Trillion Market\"",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uTk16NVVLSVF6VFJSbnBwZzdLVmZJcVVEMzR0eWY2aEJGVXlVRkRyUEc2ZFc5eXBpQkFkSjJRdmFLdzJZR0RVdFgtUUNLOG1ZdnU3Y2E2WmxaX0FkdEVCOVg1ZW0?oc=5",
+   "source": "아시아경제",
    "region": "US",
-   "date": "2026-12-18T17:47:06Z",
-   "score": 12,
+   "date": "2026-12-21T01:16:29Z",
+   "score": 10,
    "why": [
-    "bankruptcy",
-    "bank",
-    "billion"
+    "brand",
+    "launch"
    ]
   },
   {
-   "title": "Collapses, Injuries Force Recall Of Chairs Sold On Amazon",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWk9EYUstY04zR09IZ1N4amp6T3o3aS1XbGMxTWNtcXM2TDMyX3g0RzRHY3MzZHktdk9pUllIZVJ0MWVOeHAxQk1QcTFfLUdLbkNRWjN1TkZXUUFMT2NYMk1yLWtVTmxMRkpoTEVCVTNhWVF2QlQ5R0hILTR3N3AwdHZ1eURybUJPU1dPWHRCN0M?oc=5",
-   "source": "DailyVoice.com",
+   "title": "NGBet launches in Lagos as lifestyle betting brand",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80V3MtV3VoRWVZeWlDby1BVmZHaG1VNFNUaDhtWnBFTmk4bHo1MGQwT0pVdjU4c2JBclUzUmNyU2p6M0NnbVkyLUE1NkJWWnh5emF2aTYwWGM5NksxOHN0emdlLWFjS3IwWC1qLVJTSkhLOUpOTzVQTg?oc=5",
+   "source": "The Sun Nigeria",
    "region": "US",
-   "date": "2026-12-18T11:00:00Z",
-   "score": 12,
+   "date": "2026-12-21T01:30:00Z",
+   "score": 10,
    "why": [
-    "collapse",
-    "recall"
+    "brand",
+    "launch"
    ]
   },
   {
-   "title": "Muorah | Enforcement appeal after bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVXFydkRwU0s1Yi1LMUhHWXFmMEozUnNPQWFXakp6Sjd4bF9qN2lBem9iTEF2SUppazlJZVpscWhub2tXSEtjR0VhZXZKTnBZLW9VUDdKRVJVU2ZVeWdSX2lYQUxyMXBnUEtudG5IeFFCZVpwNEN1WXpaMklKZGRsaVRTZw?oc=5",
-   "source": "Planning Geek",
-   "region": "UK",
-   "date": "2026-12-19T22:54:45Z",
-   "score": 12,
+   "title": "Pomina Steel has been ordered to initiate bankruptcy proceedings.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xc0tMb1poLThDT1JfN21JMHlHTDFpWWozU2h6RUJVS1hrVnlMQnFrVUhhX0RwYWU3T19HeEtBU3lEWlIwVGxfeDdSaUZ3bE1hSEwwZ0tveFVGVzZEWEtYVU16M2RYSHEyN0E1ZFJGdmVJSDVkN3c?oc=5",
+   "source": "Vietnam.vn",
+   "region": "US",
+   "date": "2026-12-20T03:32:01Z",
+   "score": 10,
    "why": [
     "bankruptcy",
     "bank"
    ]
   },
   {
-   "title": "Financial planning firm rebrands as it moves to new offices",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDJHZFlpbG5QcmtJQXVzSzE2aDhDS0wwcUtmZk5jOE1EQVdiSGZLaVZXV1BwWW1YdTRnVW1BZ291RkZISnp0NWdmVGxsZXhRSmM2bWZud3U5bWUwNVNZd2RmLU5YbUpOelNISDJ4aUJQTHhRMi0weEYxRUJmcjRqTEYwc0NuVDBPX0NORTktR19pZ3pjM0ZNTkstNlE2RElEdlVxcVlMRlF6V28?oc=5",
-   "source": "The Worcester News",
-   "region": "UK",
-   "date": "2026-12-20T05:00:00Z",
-   "score": 12,
+   "title": "Steel company worth over 10 trillion VND ordered to initiate bankruptcy proceedings.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVZPMzgzNWotc2NZbC1NQmhtWU9VbjVPVTNPaEZObXFqVm5qWF83WGNYcDItNDA4NFY5T1dVOHFDRFp5MFAxX0hmWmpfbGpQOFlvWjUzV21yTjJXUFk1Q3FYaFVaMTBmbVRhaE5BZ3Z3a3ZTeWZMY19zNm1DOFdWcmh0bFpzMTcyRWc?oc=5",
+   "source": "Vietnam.vn",
+   "region": "US",
+   "date": "2026-12-19T08:30:05Z",
+   "score": 10,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "What does Pomina Steel say when creditors demand bankruptcy?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qRUpyRE1oVGpIYUpsckU2TklDMTQxdFdfZXpKRkJWcUhzX3ZEWlZiWjZZVFlLRzB0T1o0YUxuTzBaaGk3dHZ2M29nVkdXdVg5X1VfWi1pNVFDX1ZUSHlnRFM4Wk9Sa1BiUWVmdmp1Q056c1BESWliMXdKWWdQYmM?oc=5",
+   "source": "Vietnam.vn",
+   "region": "US",
+   "date": "2026-12-19T08:41:02Z",
+   "score": 10,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "MIRC Electronics rebrands as Onida Electronics Limited",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2NNUU5ISUpMVE1kRDVrTk9fMFNEcElkU3pqOHZ2SDctY2NjU3BoY0dLanlJbklxTFI0RHFLOTY0cmdINHgxcml6MVlWSGFtUVdISnhSa2E2NnJJZFJ0Sl9UdlB2Rlh2engwQUYxTE9DN3dhdGtYemlNYVJVQWRXNU1SVlBKSEM2UTlQNjVQcndFY2pCWkRLOG5KTUdGS2FsVVg4TGRsN0g4Z3ozWDAtUg?oc=5",
+   "source": "scanx.trade",
+   "region": "US",
+   "date": "2026-12-19T13:56:54Z",
+   "score": 10,
    "why": [
     "brand",
     "rebrand"
    ]
   },
   {
-   "title": "An Exchange Has Filed for Bankruptcy. How Do You Protect Your Claim?",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnVZNjFVSDZhNzBsOXJWS29YTTJLRjR6Y1FWYk9Bdk9aTDZSUzA3RlVSLS1tclhxOXhINU8yY21sc05ROXJzYXBsU1lKcXRKdlZmQTg1c0E5b0xkYWtyUGtOVG9WYUJVcHI0bWZkU0VieC12ZWVCd21NS3pkd0NFZlBnTXJtWWpVckdPd2stY1lMMHdSNVh6Ukk3VDVnbGxHRGNZRG5GYnBkWjZNOG9NYy1mZw?oc=5",
-   "source": "Bitcoin News",
+   "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5",
+   "source": "Financial Times",
    "region": "UK",
-   "date": "2026-12-20T02:30:00Z",
-   "score": 12,
+   "date": "2026-12-21T05:00:42Z",
+   "score": 10,
    "why": [
-    "bankruptcy",
-    "bank"
+    "collapse"
    ]
   },
   {
-   "title": "Heartbreak as British furniture retailer closing down after 128 years",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0hzVkJXUHphQ01EWHFXNFJOb3R1d2xuUHFNSWU5SWl5Z3JrNTBFUDJ6Snl1dk1pVnRmQS1FNnBMTmdXd2hlMDVNcjJ0dmY3eUVHRnVIbHRLMk1lM1hEOGEtWi1LcFc3UGg1MjRiYl9GeGZBaldpRnY4VmlvT3RzaVl6dklMSzhLbFBpUjRR0gGTAUFVX3lxTFB3X0NTMzFINS1GV0FmeEM4eEkteXNyN3BBTnZzZElSSU1HVlBuY2VQaDFLMVNJeE1pSnZtUTdWQ1VUZS1hVzNkRGR0WEo0eDRzT1ZpaEZqMUpGX1kwdzJoRFp3NUhnQlhsYmIxd1dJcjN3cmFSN18ta0ZuMzRzV2tXTzJHalZjOUs0bndfRndEb2d0cw?oc=5",
-   "source": "Daily Express",
+   "title": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5",
+   "source": "Reuters",
    "region": "UK",
-   "date": "2026-12-19T09:11:00Z",
-   "score": 12,
+   "date": "2026-12-21T05:57:48Z",
+   "score": 10,
    "why": [
-    "closing",
-    "retailer"
+    "collapse"
    ]
   },
   {
-   "title": "Chef Dan Jacobs addresses DanDan, EsterEv bankruptcy filings in Substack post",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXRQNDBYakpLYVdwNmxMRmRGbF81em5vZ19reW9rN3NSSFJ5cnUzQUNYdEFxX3dubF9hV1l0OExjRk9WYVVOak5HR2RhWmMzNVIwemxWNnEtcFZSbGE5eFNEVEx1OG5jaFhucmlBbkF5YjdKX3hsaHJRa0kySHY0dU40V0dQM1h3UWYxbTRaZnBkZnhEaUhudUVWQkhGMEsxblczRC1VNjR0QnkxOVNJLXZpU2ZNelk?oc=5",
-   "source": "Milwaukee Record",
+   "title": "Atkinson, Robinson spark late collapse as England win Wanderers Test",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zSTNnWHpIdkRqaWRoZzZVRlJqeUZlc0t5d2dhVm5VR3NDcTlyNDlicVk1RjFwOGRxT0RB?oc=5",
+   "source": "Howl.link",
    "region": "UK",
-   "date": "2026-12-19T17:30:31Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Nick Cannon, Anthony Joshua & the Moral Bankruptcy of Optional Fatherhood",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RZUE1cEUweGd4MC0yODRrMUtpTUFjNkVsUHVMOXFaZ3BGdklDcUxrSkxOcUlpZWFWdkdJekZGc2xuazVYaW1qV0hMeS1adXAya1pBRHB2RDdMNGxzVFJ1NWpUVVZEa0VoYV9MVVhxdGRubFhuRnc?oc=5",
-   "source": "Black Girl Watching",
-   "region": "UK",
-   "date": "2026-12-19T23:24:14Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "ABC’s collapse forces a rethink of bank rescues in East Africa",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY25sYzJMN3REUzViMjhXUHNtbGlFNElqM0JOQloxVEo1RjgtYlY4R1JDZnBkZGVNR2M5b0F2ZmFObjFqQlVDamN1Q3BET1ppLWk1dHh2cHMyQ0tNb0xKLTZFVVV0MU5ubHphY2RUbzN6ZFhPZlBrQXVmYXlwbWFPeWQxV1BPVTlzcmJjZTlHU2k5TDdSQUxCSzM4djBYbDhUUnZDVVFSSDZrUEJZdzRLMkNhUVBacGN1TndIOA?oc=5",
-   "source": "The EastAfrican",
-   "region": "UK",
-   "date": "2026-12-20T04:00:00Z",
-   "score": 12,
-   "why": [
-    "collapse",
-    "bank"
-   ]
-  },
-  {
-   "title": "Brown Sugar Babe's Founder Started With $300. Now Her Fragrance Brand Makes $21 Million",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeTNOckljYXFSZXRQZVZjYk8yWDM0OEF4UVhXNC01UmdydTU3QnYzS2xzSjJuTFVfVnVzejNMd1AxZXBwRjEza1NRUUJpYnR6YU5TZ3pIcWwzSDVwMUZjaEVLMmFTczJZbTQtdWVkUFc4S2o2dDBCZ1lZcllNYUJHeWR2RnF6NVMwYUZLSlQ5Sm5RSDlMTXR3NENUdnozNGRtVS1BWGRmdEJUVXlzaUhRNjU5cTV2a21BOGI5UUt4S1hPT0ZlU19F?oc=5",
-   "source": "Inc.com",
-   "region": "US",
-   "date": "2026-12-19T15:16:12Z",
-   "score": 11,
-   "why": [
-    "founder",
-    "brand"
-   ]
-  },
-  {
-   "title": "British fashion brand stocked in Next collapses into administration - started 2018",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdEhzSDBjYjd4OUc1c1Z6cm9YcndlTWNZaUVWMHUwMnBZUEFpZTd0aVRhQ1A1c0lBQWw0cnJJOUduZzBWeDBvekJ6dzRUUDFQRHFDbXA4aVl2ejFoaW9SRnRtaTJrZ2FZWVFHdExXMThKUDhuODhPTEg1TUZrcHhzUXViT2VTLVVadG1Gc3hzRkhPcmFPSlHSAZsBQVVfeXFMTV9leGIyMnA3eTVJaWNvWnR2RnBqWEh6RUJhV2pOUkRJQzkyTGY5ampJS0x4WFk0dkpETkc5UWtrMzNZNWYtNXVqRVNVejdHNm9TdDVCZ0d5N09ON1VWQy1lLVBJQUhvT3RhcjJLRkU5M1pQTmpMd0lyUUZPR3BPNFF1X2tfZW9fUzJJNUlYWTZaUlNCVE1rSXZ1Wms?oc=5",
-   "source": "Daily Express",
-   "region": "UK",
-   "date": "2026-12-18T14:13:00Z",
-   "score": 11,
-   "why": [
-    "collapse",
-    "brand"
-   ]
-  },
-  {
-   "title": "Company behind DanDan, EsterEv files for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlF4NTRyejljMERvSnA1dDFqWXZCVEZjM3JTYUZ5ek81SVp5NXZWRHVTLUgtcVM1UnZaT3IwUzl6MGdaTE13T1A2WWFOUkNDcVgzV013bW8wZWQxMXVjNEd6amVhZ0J5NGRDMFl3a1cycUV6WGlja0xqSVFfeXNTWEE3Rmp5eG9yZGMwQktLZWliVk9YWHg0dTFuX08wNUU5MFd6MkVRYTRVSDE1cVNEdHJyOG9hVW5BYzBfbw?oc=5",
-   "source": "Milwaukee Journal Sentinel",
-   "region": "US",
-   "date": "2026-12-18T23:32:00Z",
+   "date": "2026-12-21T04:34:34Z",
    "score": 10,
    "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Acclaimed Restaurants DanDan, EsterEv File for Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45Q2R3Q1c0OFZndUFZanR6azFudld0azJ5dnRqUWtCdVdLdy0wMmpvNHllQURrdHFZTkNMREpHV0pzUjVhLThuUlRBdGFSR0RJeGVZQlVSZW5MS3d0QVkyTkdYODQ1QWdmRDRtd2VEcEVxLW5UajJkTzdELVE2Zw?oc=5",
-   "source": "Urban Milwaukee",
-   "region": "US",
-   "date": "2026-12-18T21:15:00Z",
-   "score": 10,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Greater R&D spending by companies more likely to prompt auditors to issue bankruptcy warnings, study finds",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4waW9fQkgyc05Gc0tEYXQxX0xZc2IyN3JvLXo3WVpNa0hTdEI3Vi1mTFNrS2RtUzcwdi1ZU0pwZW5LS2R6ZHFsMU9mRThYMmZmaW9reFl1eXEyMkRfQnRFdk1TYnFwU194TERlcEtEOHh5b0NYSXFFNEo3Zjl4LVU?oc=5",
-   "source": "Phys.org",
-   "region": "US",
-   "date": "2026-12-18T20:00:01Z",
-   "score": 10,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Milwaukee restaurants DanDan, EsterEv file for bankruptcy protection, plan to remain open - BizTimes",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbTI3Q3hjY2poendEb191dVlPQ1dtY0ZCamxEdHFkSlBPVVhDNmg1Mzd2ZENCcVRaQmVmQzdxUXU2M0M3bTQxMl8tbHJCR042VEY5M1NWZ015VjRzR1RwRVpZZDFNNno2eXFJRW5ReVZoWWZfU2J2eE1Qb3pCOUwyTnJIQ0dhajd4ZVRZQ0dONUZaNUhCQlJsZXphdnhUd25vU01ISlVLYWlPTVhsM0E?oc=5",
-   "source": "Milwaukee Business News",
-   "region": "US",
-   "date": "2026-12-18T18:57:18Z",
-   "score": 10,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Caesarstone files for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUtVMzQ5eTM1R0ZvWGoxNEJCS3o4VUNHdThGWkdOTVpweXdIVlRUMjZwMGgyZ0F1ZlVaRjVRNllnRy1vOG1ISWEzX0xONUYyZDRPTUs5eTNjR2ZDekdOQXo5ZzV6Zzc3V3NsQmdVT243ZU9TWkxfNnhSMkltcmlhS2pLZWpoTU9JNHFaVDgtLVh4NUVGWGs0dQ?oc=5",
-   "source": "Yahoo Finance",
-   "region": "US",
-   "date": "2026-12-18T22:00:00Z",
-   "score": 10,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "A 13-Year-Old North Carolina Construction Company Files for Chapter 7 Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3ZoSVRadlJZeVZfcjFEeWV0Q0x1SXlkMnFLQllZU1hmVy0xMXNUdnFSYWJxeXQxM2ZvWVBYQ0ZONmozVU9YWUVkbFkyd1J1MW9OWnBfbmZkYmpUS2J6VkxPOTY3Wms4VWdBVDZha29Ya1ZpN05XcGxQSi1Ba3dmTmF6U0N5dUE2VHBSa19WYTBVMl9zaTZwMFRVVHpqdnlnTGh1ZWl0blFoR0k4RC1KU0FEZ2FuYUth?oc=5",
-   "source": "Whatnow",
-   "region": "US",
-   "date": "2026-12-18T15:14:04Z",
-   "score": 10,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Stonemaker files for bankruptcy in wake of silicosis suits",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWI4UEx1eEJOV09PdXFiTnpITlRYQ3c3REJocl9wa1R4a2lpWl9LbGZJODlvaFc0SzA5cnVjaVcyUGtfbk5pNDNDUzJRbE5OV3VNUkpMQS1ja0lkSjBJNUZuM2RhYl9RMWdUTXRVNVpTMnFjVXhVZU12bkhaaWo5NkRqRUNDbW95QzBRNDB3N0dpbTVId0ZWSw?oc=5",
-   "source": "Business Insurance",
-   "region": "US",
-   "date": "2026-12-18T19:46:52Z",
-   "score": 10,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "7 Well-Known California Businesses Filed for Bankruptcy in 2026",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVE2aTl1RWFTY0ZtNWNseEs0ZEJHVmxOeTY1SlpKbTlXbkFUbThJYndONFppMEllRzFnZVcwdjViWlR0TlpOSnJ2UXRob1NDV0phMzd1X3VQT2tMRWVEbmVjamVsQkdpYlloYzlfcTZHYWxTTzMwdGRWck9sTG91dkRqY2ExN0NuamgwTy1BUGNPdkJSWGt5Y3M1QjdnNkc4Z0E?oc=5",
-   "source": "Whatnow",
-   "region": "US",
-   "date": "2026-12-18T13:18:23Z",
-   "score": 10,
-   "why": [
-    "bankruptcy",
-    "bank"
+    "collapse"
    ]
   }
  ],
