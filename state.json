@@ -130,10 +130,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-12-07T09:10:57Z",
-          "msg": "🔥 Top Short: \"Middle Seat Loophole\" — 2.6M views, 45.7x apne channel se zyada"
-        },
-        {
           "t": "2026-12-07T09:10:59Z",
           "msg": "🎬 Top lambi video: \"The North Korean Operatives Hiding Inside U.S. Companies | WSJ Documen\" — 10.5M views, 113.1x"
         },
@@ -188,9 +184,13 @@
         {
           "t": "2026-12-21T06:36:40Z",
           "msg": "🏷 Garam words: genius, marketing, trick, built, tricks, money, billions, empire"
+        },
+        {
+          "t": "2026-12-21T06:36:42Z",
+          "msg": "👀 Peakzmotivation: \"They Found The Plane That Changed Aviation Safety Forever Af\" 6.0x chali"
         }
       ],
-      "progress_count": 46
+      "progress_count": 47
     },
     "003-pudding-guy-free-flights": {
       "status": "published",
