@@ -1,47 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-21",
-   "words": {
-    "documentary": 23,
-    "rise": 18,
-    "fall": 17,
-    "full": 14,
-    "worst": 7,
-    "ceo": 5,
-    "family": 4,
-    "billions": 4,
-    "money": 4,
-    "entire": 3,
-    "america's": 3,
-    "complete": 3,
-    "everyone": 2,
-    "but": 2,
-    "products": 2,
-    "marketing": 2,
-    "invented": 2,
-    "coca-cola": 2,
-    "greatest": 2,
-    "empire": 2,
-    "viral": 2,
-    "built": 2,
-    "work": 2,
-    "deal": 2,
-    "animal": 2
-   },
-   "brands": {
-    "popeyes": 1,
-    "coca-cola": 3,
-    "pepsi": 1,
-    "mars": 1,
-    "sears": 1,
-    "nokia": 1,
-    "heinz": 1,
-    "wendy": 1,
-    "nike": 1
-   }
-  },
-  {
    "date": "2026-11-22",
    "words": {
     "documentary": 17,
@@ -1186,6 +1145,46 @@
     "wendy": 1,
     "nike": 1
    }
+  },
+  {
+   "date": "2026-12-22",
+   "words": {
+    "documentary": 19,
+    "rise": 16,
+    "fall": 15,
+    "full": 11,
+    "worst": 6,
+    "built": 4,
+    "family": 3,
+    "genius": 3,
+    "marketing": 3,
+    "money": 3,
+    "trick": 3,
+    "inside": 3,
+    "hid": 3,
+    "entire": 3,
+    "movie": 2,
+    "month": 2,
+    "billionaire": 2,
+    "broke": 2,
+    "stunt": 2,
+    "billions": 2,
+    "nobody": 2,
+    "empire": 2,
+    "north": 2,
+    "black": 2,
+    "explained": 2
+   },
+   "brands": {
+    "costco": 1,
+    "pepsi": 1,
+    "apple": 1,
+    "sears": 1,
+    "heinz": 1,
+    "coca-cola": 1,
+    "wendy": 1,
+    "nike": 1
+   }
   }
  ],
  "rising": {
@@ -1193,44 +1192,20 @@
    "rising": [
     {
      "name": "billions",
-     "now": 22,
-     "before": 0,
-     "change": 22
+     "now": 21,
+     "before": 3,
+     "change": 18
     },
     {
      "name": "documentary",
-     "now": 132,
-     "before": 116,
-     "change": 16
-    },
-    {
-     "name": "genius",
-     "now": 35,
-     "before": 23,
-     "change": 12
-    },
-    {
-     "name": "russell",
-     "now": 15,
-     "before": 3,
-     "change": 12
+     "now": 130,
+     "before": 119,
+     "change": 11
     },
     {
      "name": "tricks",
-     "now": 16,
-     "before": 4,
-     "change": 12
-    },
-    {
-     "name": "full",
-     "now": 71,
-     "before": 61,
-     "change": 10
-    },
-    {
-     "name": "peter",
-     "now": 8,
-     "before": 0,
+     "now": 14,
+     "before": 6,
      "change": 8
     },
     {
@@ -1240,9 +1215,33 @@
      "change": 7
     },
     {
-     "name": "money",
-     "now": 27,
-     "before": 21,
+     "name": "hid",
+     "now": 21,
+     "before": 15,
+     "change": 6
+    },
+    {
+     "name": "broke",
+     "now": 8,
+     "before": 2,
+     "change": 6
+    },
+    {
+     "name": "full",
+     "now": 69,
+     "before": 63,
+     "change": 6
+    },
+    {
+     "name": "russell",
+     "now": 12,
+     "before": 6,
+     "change": 6
+    },
+    {
+     "name": "happened",
+     "now": 9,
+     "before": 3,
      "change": 6
     },
     {
@@ -1252,16 +1251,16 @@
      "change": 6
     },
     {
-     "name": "hid",
-     "now": 21,
-     "before": 15,
-     "change": 6
-    },
-    {
-     "name": "happened",
+     "name": "america's",
      "now": 9,
      "before": 3,
      "change": 6
+    },
+    {
+     "name": "marketing",
+     "now": 23,
+     "before": 19,
+     "change": 4
     }
    ],
    "falling": [
@@ -1272,120 +1271,120 @@
      "change": -15
     },
     {
-     "name": "deal",
-     "now": 0,
-     "before": 10,
-     "change": -10
-    },
-    {
      "name": "nothing",
      "now": 0,
-     "before": 10,
-     "change": -10
+     "before": 8,
+     "change": -8
     },
     {
-     "name": "rise",
-     "now": 103,
-     "before": 112,
-     "change": -9
+     "name": "deal",
+     "now": 0,
+     "before": 8,
+     "change": -8
     },
     {
-     "name": "fall",
-     "now": 96,
-     "before": 105,
-     "change": -9
+     "name": "trading",
+     "now": 0,
+     "before": 6,
+     "change": -6
+    },
+    {
+     "name": "hidden",
+     "now": 0,
+     "before": 6,
+     "change": -6
+    },
+    {
+     "name": "ceo",
+     "now": 19,
+     "before": 24,
+     "change": -5
+    },
+    {
+     "name": "black",
+     "now": 2,
+     "before": 7,
+     "change": -5
     },
     {
      "name": "loophole",
      "now": 3,
-     "before": 10,
-     "change": -7
-    },
-    {
-     "name": "black",
-     "now": 0,
      "before": 7,
-     "change": -7
-    },
-    {
-     "name": "family",
-     "now": 6,
-     "before": 13,
-     "change": -7
+     "change": -4
     }
    ],
    "steady": [
     {
      "name": "documentary",
-     "now": 132,
-     "before": 116,
-     "change": 16
+     "now": 130,
+     "before": 119,
+     "change": 11
     },
     {
      "name": "rise",
-     "now": 103,
-     "before": 112,
-     "change": -9
+     "now": 106,
+     "before": 108,
+     "change": -2
     },
     {
      "name": "fall",
-     "now": 96,
-     "before": 105,
-     "change": -9
+     "now": 99,
+     "before": 101,
+     "change": -2
     },
     {
      "name": "full",
-     "now": 71,
-     "before": 61,
-     "change": 10
+     "now": 69,
+     "before": 63,
+     "change": 6
     },
     {
      "name": "worst",
-     "now": 48,
-     "before": 52,
+     "now": 47,
+     "before": 51,
      "change": -4
     },
     {
      "name": "genius",
-     "now": 35,
-     "before": 23,
-     "change": 12
+     "now": 31,
+     "before": 28,
+     "change": 3
     },
     {
      "name": "money",
      "now": 27,
-     "before": 21,
-     "change": 6
+     "before": 24,
+     "change": 3
     },
     {
      "name": "trick",
-     "now": 26,
+     "now": 25,
      "before": 25,
-     "change": 1
+     "change": 0
     },
     {
      "name": "marketing",
      "now": 23,
-     "before": 20,
-     "change": 3
-    },
-    {
-     "name": "ceo",
-     "now": 23,
-     "before": 23,
-     "change": 0
+     "before": 19,
+     "change": 4
     },
     {
      "name": "billions",
-     "now": 22,
-     "before": 0,
-     "change": 22
+     "now": 21,
+     "before": 3,
+     "change": 18
     },
     {
      "name": "hid",
      "now": 21,
      "before": 15,
      "change": 6
+    },
+    {
+     "name": "entire",
+     "now": 21,
+     "before": 22,
+     "change": -1
     }
    ]
   },
@@ -1394,14 +1393,8 @@
     {
      "name": "costco",
      "now": 7,
-     "before": 0,
-     "change": 7
-    },
-    {
-     "name": "netflix",
-     "now": 5,
      "before": 1,
-     "change": 4
+     "change": 6
     },
     {
      "name": "louis vuitton",
@@ -1410,21 +1403,33 @@
      "change": 3
     },
     {
+     "name": "netflix",
+     "now": 4,
+     "before": 2,
+     "change": 2
+    },
+    {
      "name": "sears",
      "now": 7,
      "before": 5,
      "change": 2
     },
     {
-     "name": "samsung",
+     "name": "burger king",
      "now": 2,
-     "before": 0,
-     "change": 2
+     "before": 1,
+     "change": 1
     },
     {
      "name": "apple",
      "now": 6,
      "before": 5,
+     "change": 1
+    },
+    {
+     "name": "pepsi",
+     "now": 1,
+     "before": 0,
      "change": 1
     }
    ],
@@ -1434,14 +1439,20 @@
      "now": 7,
      "before": 12,
      "change": -5
+    },
+    {
+     "name": "nokia",
+     "now": 6,
+     "before": 7,
+     "change": -1
     }
    ],
    "steady": [
     {
      "name": "costco",
      "now": 7,
-     "before": 0,
-     "change": 7
+     "before": 1,
+     "change": 6
     },
     {
      "name": "sears",
@@ -1450,7 +1461,7 @@
      "change": 2
     },
     {
-     "name": "nike",
+     "name": "heinz",
      "now": 7,
      "before": 7,
      "change": 0
@@ -1462,13 +1473,7 @@
      "change": 0
     },
     {
-     "name": "heinz",
-     "now": 7,
-     "before": 7,
-     "change": 0
-    },
-    {
-     "name": "nokia",
+     "name": "nike",
      "now": 7,
      "before": 7,
      "change": 0
@@ -1486,10 +1491,16 @@
      "change": 1
     },
     {
+     "name": "nokia",
+     "now": 6,
+     "before": 7,
+     "change": -1
+    },
+    {
      "name": "netflix",
-     "now": 5,
-     "before": 1,
-     "change": 4
+     "now": 4,
+     "before": 2,
+     "change": 2
     },
     {
      "name": "louis vuitton",
@@ -1498,46 +1509,40 @@
      "change": 3
     },
     {
-     "name": "samsung",
-     "now": 2,
-     "before": 0,
-     "change": 2
-    },
-    {
      "name": "burger king",
      "now": 2,
-     "before": 2,
-     "change": 0
+     "before": 1,
+     "change": 1
     }
    ]
   }
  },
  "patterns": {
   "shorts": {
-   "count": 28,
-   "question": 0.04,
-   "why_how": 0.04,
-   "number": 0.32,
-   "money": 0.36,
-   "caps_word": 0.43,
-   "emoji": 0.43,
-   "brand": 0.11,
+   "count": 21,
+   "question": 0.05,
+   "why_how": 0.05,
+   "number": 0.29,
+   "money": 0.38,
+   "caps_word": 0.38,
+   "emoji": 0.33,
+   "brand": 0.14,
    "median_seconds": 76,
    "median_words": 9
   },
   "long": {
    "count": 60,
-   "question": 0.13,
-   "why_how": 0.07,
+   "question": 0.15,
+   "why_how": 0.05,
    "number": 0.23,
    "money": 0.1,
    "caps_word": 0.25,
-   "emoji": 0.02,
-   "brand": 0.1,
-   "median_seconds": 1899,
+   "emoji": 0.0,
+   "brand": 0.08,
+   "median_seconds": 1837,
    "median_words": 10
   }
  },
  "days_of_memory": 30,
- "updated": "2026-12-21T06:36:17Z"
+ "updated": "2026-12-22T07:08:58Z"
 }
