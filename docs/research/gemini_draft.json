@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T11:52:40.767020+00:00",
+  "generated_at": "2026-12-27T11:58:56.984032+00:00",
   "format": "short",
   "item_day": "Mon 21 Dec",
   "topic": "Lego makes billions of tiny tyres, more than most tyre makers by number (verify count and wording)",
   "title": "Lego Makes More Tires Than Most Tire Companies",
   "unverified": true,
   "note": "Gemini first draft, NOT fact-checked. Claude must verify every claim with its own 2-source rule before using any of it in a real job file.",
-  "draft_script": "Lego makes more tires than Bridgestone, Michelin, or Goodyear. Each year, the toy company manufactures around three hundred million tiny rubber and plastic tires. That is almost a million wheels every single day. Founded in Denmark, Lego introduced its first wheel element in nineteen sixty-two. Since then, the tiny tire count has exploded past every traditional automotive manufacturer on the planet. Most car brands measure production in the low millions. Lego outputs hundreds of millions of miniature wheels annually to fuel endless sets. Check the claims before publishing this video.",
+  "draft_script": "Lego makes more tires than any actual tire company on earth. Around three hundred million tiny rubber wheels every single year. For comparison, Bridgestone makes about two hundred million large vehicle tires annually. Lego achieved this title back in 2011, officially entering the Guinness World Records for tire production volume. The company uses specialized manufacturing plants in Denmark, Hungary, and Mexico just to keep up with the scale. Every single vehicle set, from classic city cars to technical sports cars, relies on this massive output. The toys measure just a few centimeters across, but the production numbers dwarf industrial giants. It is a strange manufacturing reality hidden inside colorful plastic boxes.",
   "claims": [
-    "Lego manufactures around 300 million tires each year",
-    "Lego produces nearly 1 million wheels per day",
-    "Lego introduced its first wheel element in 1962",
-    "Lego produces more tires by number than traditional tire makers like Bridgestone, Michelin, or Goodyear"
+    "Lego manufactures around 300 million tiny rubber wheels or tires annually",
+    "Bridgestone produces approximately 200 million large vehicle tires annually",
+    "Lego entered the Guinness World Records for highest annual tire production volume in 2011",
+    "Lego utilizes manufacturing plants in Denmark, Hungary, and Mexico for production"
   ]
 }
