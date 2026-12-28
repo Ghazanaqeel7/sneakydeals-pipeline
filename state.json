@@ -1121,10 +1121,6 @@
     "weekly-review": {
       "progress": [
         {
-          "t": "2026-11-23T06:10:12Z",
-          "msg": "🥇 Best: McDonald's Monopoly 1.7K aur Disney swamp 1.4K — bade brand + rigged/secret hook."
-        },
-        {
           "t": "2026-11-23T06:10:14Z",
           "msg": "📉 Kamzor: chhote naam (Pudding 389, Piggly Wiggly 719). Long video ko 3 din mein 1 view."
         },
@@ -1179,9 +1175,13 @@
         {
           "t": "2026-12-28T06:09:30Z",
           "msg": "🚧 Buffer 4/4 full hai: 015 IKEA, 019 Red Bull, 021 Microsoft 'video_approved' mein atke hain aur 024 Nintendo approval ka intezar kar raha hai — isliye naya script nahi ban raha"
+        },
+        {
+          "t": "2026-12-28T06:09:32Z",
+          "msg": "🙏 Aap: 019/021 (live hain) aur 015 ko published/dropped karwayen, 024 approve ya drop karein — phir 7 stories ek saath script ho jayengi"
         }
       ],
-      "progress_count": 16
+      "progress_count": 17
     },
     "015-ikea-flat-pack": {
       "status": "video_approved",
