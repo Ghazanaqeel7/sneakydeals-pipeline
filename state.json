@@ -130,10 +130,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-12-14T15:00:26Z",
-          "msg": "🔎 Research update tayyar (dashboard → Research)"
-        },
-        {
           "t": "2026-12-14T15:00:28Z",
           "msg": "🔥 Top Short: \"This is actually genius 💚DIY EASY Christmas Gift Box Idea #diy #christ\" — 39.2M views, 39.6x apne channel se zyada"
         },
@@ -188,9 +184,13 @@
         {
           "t": "2026-12-28T07:34:25Z",
           "msg": "🎬 Top lambi video: \"The North Korean Operatives Hiding Inside U.S. Companies | WSJ Documen\" — 10.5M views, 113.4x"
+        },
+        {
+          "t": "2026-12-28T07:34:27Z",
+          "msg": "🏷 Garam words: marketing, money, billions, trick, stunt, best, nobody, glitch"
         }
       ],
-      "progress_count": 51
+      "progress_count": 52
     },
     "003-pudding-guy-free-flights": {
       "status": "published",
