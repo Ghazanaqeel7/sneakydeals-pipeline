@@ -1121,10 +1121,6 @@
     "weekly-review": {
       "progress": [
         {
-          "t": "2026-11-23T06:10:05Z",
-          "msg": "📊 Hafta: 12 Shorts, ~8.8K views total, 14 subs. Pace ~1-2K/din, goal ~222K/din."
-        },
-        {
           "t": "2026-11-23T06:10:12Z",
           "msg": "🥇 Best: McDonald's Monopoly 1.7K aur Disney swamp 1.4K — bade brand + rigged/secret hook."
         },
@@ -1179,9 +1175,13 @@
         {
           "t": "2026-12-28T06:09:28Z",
           "msg": "📊 Hafta: 0 naye uploads, +7 views, 18 subs (6 Dec ke baad koi upload nahi)"
+        },
+        {
+          "t": "2026-12-28T06:09:30Z",
+          "msg": "🚧 Buffer 4/4 full hai: 015 IKEA, 019 Red Bull, 021 Microsoft 'video_approved' mein atke hain aur 024 Nintendo approval ka intezar kar raha hai — isliye naya script nahi ban raha"
         }
       ],
-      "progress_count": 15
+      "progress_count": 16
     },
     "015-ikea-flat-pack": {
       "status": "video_approved",
