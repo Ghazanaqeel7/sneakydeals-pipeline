@@ -130,10 +130,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-12-14T15:00:30Z",
-          "msg": "🎬 Top lambi video: \"The North Korean Operatives Hiding Inside U.S. Companies | WSJ Documen\" — 10.5M views, 113.4x"
-        },
-        {
           "t": "2026-12-14T15:00:31Z",
           "msg": "🏷 Garam words: genius, money, trick, marketing, easy, math, tricks, built"
         },
@@ -188,9 +184,13 @@
         {
           "t": "2026-12-28T07:34:28Z",
           "msg": "👀 Peakzmotivation: \"Why Did The Coach Do That To His Student😡😳\" 4.9x chali"
+        },
+        {
+          "t": "2026-12-28T07:34:30Z",
+          "msg": "📈 Barh rahe topics (7 din): pepsi (+6), coca-cola (+5), nike (+4), starbucks (+2), apple (+1)"
         }
       ],
-      "progress_count": 53
+      "progress_count": 54
     },
     "003-pudding-guy-free-flights": {
       "status": "published",
