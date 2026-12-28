@@ -1,70 +1,235 @@
 {
- "updated": "2026-12-27T06:43:32Z",
+ "updated": "2026-12-28T07:34:17Z",
  "hooks": [
   {
-   "title": "North Carolina wine bar group Foxcroft files for bankruptcy after closing two locations",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOGJSS2VpazlTZFFSdk95WnVia2tfSjFXby1RM3FFLVVzUUxjUWlBX2hoRVE5Y2VRakNsa2o4anpVRUZzcGw0QnV6cVlHMUtYRkpDX20yRDdLWThBU3cxbUV4MEl6c1puaTlndkVubDFMX29TMm5PbjY5N3p4OE5ucV9tTlg4bjdBNWZUMzN0dmVqWERIdkctcXlEZllibVo3ZkxEZlV1VFJVTG1IUW9obklPX1ItLWVfRmNDWWFPdEY1a2N2WjhPaEFUNDhZcm5MZ0prWXl0aElGOFlIS0ZwYlFNd3VEampHUGc?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
+   "title": "Northampton’s MOMS Powersports closes after bankruptcy judge orders liquidation",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW9heWdzaFJKRlBoLW02Vm5TeVptNVZRaUcxTGZTNnhoN0E3Q3daR0Zza1A0aGd6WDBBdVVMTTR5XzlKdEVidUVFalZCN0ZIN09BTW02YnhVOHdsNkZ1V0toWEp6SFRsRVdiSHEwWkxTWUJxLUNoWVdfX2RvX18tbjd2ZFJWQzRCS0hHUzRRWGhNcTJONkt4Y0hBeE1leUFzaEZCRUEyMnVUb05hYVlOSDZiYw?oc=5",
+   "source": "Daily Hampshire Gazette",
    "region": "US",
-   "date": "2026-12-26T15:51:15Z",
-   "score": 16,
+   "date": "2026-12-27T16:57:00Z",
+   "score": 18,
    "why": [
     "bankruptcy",
-    "closing",
+    "closes",
+    "bank",
+    "loses"
+   ]
+  },
+  {
+   "title": "Troubled Aussie retailer shuts nine stores",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObjZ0Nlhzd3JvTTJZcHpDLUZITDJ0NVFCRDROaERmSjFBamsyNmlveDFMTHFhOUt3NFZkdkJMLVZVNFowS29Nd2lFakVza3hIcmtmVTR4NGZsRFhGZUJSQ20yc1JoT0d4ODF3eTdKS2gxX2c0blRXMDFBay1oRFJ3dVdGYzhoSEtnbV8wSA?oc=5",
+   "source": "Yahoo Finance Australia",
+   "region": "UK",
+   "date": "2026-12-27T22:29:36Z",
+   "score": 14,
+   "why": [
+    "shuts",
+    "stores",
+    "retailer"
+   ]
+  },
+  {
+   "title": "Diamond Bankruptcy Trustee Clawing Back Allegedly Preferential Payments",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmRwZURIWWMzMHRqNlc3U0E2OGk0ZzV6V0VpMkYzWmlQLTRpS1dMSHNIZHY2Mm1yU21RQXlUeEY0NThtNXI3bEJGOFV2M0lxTWc2THNGeXhITC1pRHZtUXZBR1A4UXMyQUZSUk40OHEtUjVWLUlDaDA5Um8ydGk5UnlhWkhjYlJEYU5hQ2dHd3hCMGpKMlZEN3hsdDQxcENnZEp6WjdQQWdFcmJFRXhORlMtbw?oc=5",
+   "source": "ICv2",
+   "region": "US",
+   "date": "2026-12-27T18:58:04Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
     "bank"
    ]
   },
   {
-   "title": "Nagoya Textile Maker KB Tsuzuki Files for Bankruptcy in Japan with ¥3.9 Billion in Debt, Bowing to Price Competition from Imported Yarn",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQZWFUWVg0aW9hVlJJYUxOaVR1ZFNWdFdlcXZ3cFBKRXZ1dmtlakd0OXdndkVoX200R014SlFsNk4tMlpBQU5jNFVIdmtKd0FUY1dOME1ENWdpQWdIVDVvQjF6dmFKOW9iT19nRjlJT2pZTnB5dUE?oc=5",
-   "source": "BigGo Finance",
+   "title": "Power Struggle: New Pleasants Power leadership fights with former management in bankruptcy filings",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaVE5Z2F2VmJRM1cyMDlOLVJ6OVE0TDVHVHJKYzRZdTJuY1VuajZhYUhfNHZoOEtWeXF6LWxjeHN3SURVWUo5UktKUVY3WUk4TW84Y1ltX29OMDBWNG9oMVlMUWJwbnhhcVJWamZZcGFQNkg5RkxUWHh6Uy0yTm10Y1R1QlRONDNSUDQzRWZScUVOTmpFajFrNkhvQ2NSby1IdG9kb1p2Vk15bkJITHplSnQ5XzhBQVJTNElObnlCM1YwOTB2Nlg4?oc=5",
+   "source": "WV News",
    "region": "US",
-   "date": "2026-12-25T08:05:00Z",
-   "score": 14,
+   "date": "2026-12-27T17:21:19Z",
+   "score": 12,
    "why": [
     "bankruptcy",
-    "price",
-    "bank",
+    "bank"
+   ]
+  },
+  {
+   "title": "South Korea's Nolboo Withdraws Appeal in Rehabilitation Case, Faces Bankruptcy and Liquidation Risk",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sU1pfN2J5MXM1bXBKT19kZjhfTUJSa1RHaGhkQWlOcTREYWtKbUR4ekdEVE44UW5CNTZqemhNTzhjZE9OT21wTEVlQVRGRkFKeE9VQ0hSY0E3Vnc4cFJxamZXR1JXWE15blVOajVDV2Z4Q3ZUTGc?oc=5",
+   "source": "BigGo Finance",
+   "region": "US",
+   "date": "2026-12-27T10:25:00Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZzlVTXhCOTI2YlBzdmd5VzBOX0Y4aFNyX2VwYlI4TDVDXzNnSkdWQnVRdVBCYS1UeENIU2dqLXNRRlNCc0I3LW9BakxyM3VNekJPY3VqS1JlaW00cFlRcU9zcTVjcTN4ZndHaUVkY0lRMXZVUTdxSFRFTExRelZEYVZILXh1TUNrUTVCcmdXTHh3TndDdUZiTGZFYVE0VWNBSXJuWXFXd1h1LV9GWnZkeUo2cE90RWpJMlBKZzBHc3ZJZ0EzMVdBYW1VZk5la0VYUWdYeVZRRWYtblhUamw4elNWcmxnS0IxN2hhOExDamZLVVMwLUdMSEZqTzdkVHFTb292aGhaNVJmRWpDN20xVGd1RW1ub21QckhUUA?oc=5",
+   "source": "TradingView",
+   "region": "US",
+   "date": "2026-12-27T10:26:02Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "Former snooker world champion Stephen Hendry facing bankruptcy threat",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMERjS1YwS1htN2V3cW0zX3JQV19RaThiWnA2VmlpVWlKbkhiemI5bUhocDd5X2tBYmlQWFFfdmJ4YnptS3NFMjZxVUhCUEk2eVp4OG85dHdzN09vdWNwWTRsUFpvY1BBT1JiMGZ2ZzBFSFFDOTBvRTZOLTlka3oxX1dfR3Uyc3E4UFJXX19aUQ?oc=5",
+   "source": "The New York Times",
+   "region": "UK",
+   "date": "2026-12-27T16:36:47Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "BBC's Stephen Hendry risks bankruptcy after HMRC take action 'as last resort'",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVjhDcW53VmV3Nng1ZE9jSkRPWTl0RngwTXJhd0RyWUpuNndDdzJERnBDU1dXWWxKY0NnUkdsYks5czFvMmY2MU8wNC1hQ3g2T2k1dFItcFpJMXpkTDNBUzFGWHZlY1FJbTZMVjN6ZzdqeWZlQ19tV0VVTlFxVnk0akU0cXlLeFYxNUtTVEFB0gGTAUFVX3lxTE1xdUtVRGRHSzNHc2V3RzJvUkVTTDk0LVliVGF5LU1HZnd2TzdZVHdLMUctY0QyTjMyZi1TYXNkR3U4Y3NjcDg3SGRUYkRYYW9ldVlRTG9aZklZMWk3UE5LS1VBRXMtZ2ZNU0JpMEctN2NXaW1nSXhETDNNMlU4NkNlOFJITlZBbjRFeTFyZlBYcm90OA?oc=5",
+   "source": "Daily Express",
+   "region": "UK",
+   "date": "2026-12-27T14:55:00Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "AI start-ups face collapse in funding crunch, British billionaire warns",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLS1kaV91Mkw3WWJtR3ZPbk9rdmNqTUZmU0FoWUZJMlBfWmo0QlhiMVdGREZFOEw3NmR5TVR2QmZnQm1DcjVPWmJpdGpGYl9HVnVuU2RiRzR5eFhVSlBENzdIT28tYTY3aXdVVzVoN1E5dEF2ZVdkUGFDZnJxU0FsYTYyUGhia1RyZkxwdWhoTGlETlBrX1hmZlZqUERXbU5GNEUtbVA2Yw?oc=5",
+   "source": "The Telegraph",
+   "region": "UK",
+   "date": "2026-12-27T17:32:00Z",
+   "score": 12,
+   "why": [
+    "collapse",
     "billion"
    ]
   },
   {
-   "title": "Florida Pizza Chain Files for Bankruptcy. Owner Blames a Culprit That’s ‘Killing’ the Industry",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOakhrV09zTTRCOGFOcXBnT2NHTVpmNTVoY2M1VG5xdUxEZGlBYno4Q0huODlWdnBWcmhiMGozVnloMzM3TnFVTksyVEE2OXA5ZDJYaW9VQ0NNQ1ZQcHVSSlBaOEFKRV9pWHZoRW83Z18tc0luNEc0alZRTGdhMHFWWGlua1VpbUNVZHk2Wnd6T1FjWWRzSWpqQ2VqcEh4LXJUS3hjSUlPd1preXNZd0c1ZHlBU2VkSWk3aTVHZTNFWXNVcHNnUU1hTFllMDU?oc=5",
-   "source": "Inc.com",
-   "region": "US",
-   "date": "2026-12-26T00:22:33Z",
-   "score": 13,
+   "title": "Stephen Hendry facing bankruptcy amid HMRC legal action over unpaid tax debts",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeTlobmZxdzhjSHI5RW5KclpYeDc5QXZNMjlmTEU4SjVReTlYZFJSWU1NcGlqaGR0SHNHM09pMWlyWlhTWGhqWTBYdDN5RFpjZ3AwbkJsSWdGVkx0d2hYNVZlRVhacThaYnJaVzdyRzhXT2p4UGEtbjBmZGRHU0RWOWswX3VObTdWTktEb29OdGVuek1zUE5iOWkxRzbSAaIBQVVfeXFMTzVBUld3MjhDLUhmTENlenFxcjRjcjJJU0NRM0k4bUMwelR6U0xobU03MERWVWhCbmUzT3hiMzJqbm43YmEwTUQxZHVkVlg2SFM4ejh2NEZFTDEyQ2JYRzJ1UWRJVHZ0RWlDUHlfWE9qUFc1ejZySjdZbVhpX09xVGExR1FkNVBLcGRfSjV2RlBCR2ItbFcyNWNZRXA4a2IyS19n?oc=5",
+   "source": "Daily Record",
+   "region": "UK",
+   "date": "2026-12-27T18:09:00Z",
+   "score": 12,
    "why": [
     "bankruptcy",
-    "chain",
     "bank"
    ]
   },
   {
-   "title": "‘Killing small restaurants’: Florida pizza chain blames lenders as it files for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzU4TWgzZE1yTEwzbzNsakctWktDQU1zYk5jTXAxMzRabnRmdVZwWExoSTBweWZyc2M4dEt2SnFfSHBvbVp6dW56Y284R2xVUTd1YnRxZzdXZUIwTjBxS1otV2hkQmFfWVlRTWthNGRBUUZIWlhsNWNpOXU2YzU0NVpsVlZDLVJOdjNTWmltTE92ekNvNmkwYklIRWc4XzVQSFprVU01OVZmNU95YTBPUDZMSQ?oc=5",
-   "source": "The American Bazaar",
-   "region": "US",
-   "date": "2026-12-25T19:07:51Z",
-   "score": 13,
+   "title": "‘I’m a Snooker World Champion Who Earned Millions - Now I’m Facing Bankruptcy’",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RQkszRjV3am1tVkhkdF9sOUN0QkRIMDNNWUpDY3hWc3lOeFpHQlZNOFIxSnNzWlZqQ213T3lXekh3SDN5WDBoN0N6Tm5xXzRfTDZ0aEdPSjduc3NycGRUTTJyRklEMmo3SjZHRlMwMjBMRTU0cnhYdg?oc=5",
+   "source": "GiveMeSport",
+   "region": "UK",
+   "date": "2026-12-27T14:54:17Z",
+   "score": 12,
    "why": [
     "bankruptcy",
-    "chain",
     "bank"
    ]
   },
   {
-   "title": "California poke chain Sweetfin files for bankruptcy, aims to keep all 13 restaurants open",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWlNlcEpKRUZrLTVEVzVNLThyaEF3Xzl5dXRZNGpHcGFvSG1kdGF0b0x5d19jall0RmdzQnkyXzFaaC1nblJfZFluZjFESmNQd0VWMVZKZ0o3bEFsY0FFejhXYmlqQ1REX01ka0pkMkctX2ZCQ3lHMnFOTTV5dzRLMXpvdm9Ja1FVMGEwQnNjQUQzUzhVdVFKQWhiLWJsM1N1cXVGcGNtYmxoZVRQN1JzUEkyOXpYRktJQWd6X0FTRU1ENV9JZzhIc1dYQjRfMmJwUEg5VWhuY21wWUItWVg2ZW5uTWUwcjAzR244?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "region": "US",
-   "date": "2026-12-25T14:04:28Z",
-   "score": 13,
+   "title": "Snooker star Stephen Hendry faces bankruptcy as taxman chases him over unpaid debts",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWVkyUm1VZWxEbFZnRTg3TU1lT1plT3NVUll1QktXWjRLWGZ2eFpGdDdrUk04bV9ZQlFyVXgxY0FvaEN3Q3FNckVVV3ZXUDhhWnhhOTZkSWZYODF6SXoyNWhfd0JTcEZEeFZMcE4tQWsycFFiOE1jOWMzaTBoQ19lYkNJR1ZYOUNoZnllWG5nZTZwZ3ZrT0hCNjJCamtzcW1FVVRseUttWnk1bTJtMjRCV1RFUC0tVjh5SXgtbzBjbVFOSms1eUR5UHhtTHVlNnBib3UxZnZKRFFfSXJ2?oc=5",
+   "source": "Daily Mail",
+   "region": "UK",
+   "date": "2026-12-28T02:48:24Z",
+   "score": 12,
    "why": [
     "bankruptcy",
-    "chain",
     "bank"
+   ]
+  },
+  {
+   "title": "Couple face bankruptcy and homelessness over £3m council demolition order",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObzIybElfVHlXU2hSOVpOd2ZQWXp4V0dyOHZveTJ3R0VRX05vZm9sbkw4QmdOcVZtaG85U2NHTFVrWUJHR21ZQ0tkQ2hYM3pIY1YtNm9nOFZjdGRaaVR3X095Smcxb05KVGJnNmtzMGxVVnVDYzEwNE5MZ3dDRTVaMnZVRlZ0YnJ0M3A1YXczeUthMU5HR3ZOcVlR?oc=5",
+   "source": "Oxford Mail",
+   "region": "UK",
+   "date": "2026-12-27T12:30:00Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "Former HK actor Liu Wai Hung opens up about past bankruptcy | The Straits Times - newspaper",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQblBxemVNa3VMb3JOUm1PclAtVkpiQnVHaTFtSFR1c3hxZGpkNjg5LUZaVDJ0dm1uSUc1Z24ta2FKN0VfdVJJaEd0amZJS09FeDZoMmwtVjJ0WlNRMXpxeVVpc1RwZWpwVjAyVkpUWDZxQlZfdkJjc3drMXpCU1RBX29MbUhhemFNZEF1MkdrMjZZelpIc2V2Z1JpQ0V5RG9GbEZjX2FoV2N5WFlLUDdwSDB0cE9paERXZ0Vr?oc=5",
+   "source": "Magzter",
+   "region": "UK",
+   "date": "2026-12-27T21:32:29Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "Stephen Hendry Faces Bankruptcy Over Unpaid Tax Debts",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTENwc1dnX082N25tdWJTUW1zUjBXU2hha2JQTlpDNHd2YTRvbWlGTS02eGhFSk9tUVI3cXhod1EyTjVtal9SdHdXYTFZQksyMV9qMDRDWExJd0hVRXBlOGFpaE9NdHJEcEZwYllCV1Z3bzd4RnhGMjI4ZWY5WWNSVFBRaUdzSG94UmNPZElkek4yeHNvNjRYVkRmQ2J6R0owcUdMQUpXQlF3cjJvRXRSRllZSTNXSm9T?oc=5",
+   "source": "KarloBag.eu",
+   "region": "UK",
+   "date": "2026-12-28T07:26:32Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "1819 News seeks bankruptcy protection less than three weeks after $7M defamation verdict",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1M4ZE1wMkJ3ODdHZ1B3SUdOZnM1TVFEWGhhZUhOWG1YRXR4cjBrUzl0UG5NUk9YSDE2VHhJSmxZaENmMl9DU0ZSQjc0bGdFUWFWUUNTNERKSzQxQU5qMVhEMjZ3cWVlZ3dDQTAzVDRwbHF1ZzkxRHBMZ0xtQTJySmkyUVR5dllRRGdaZ3Q3TUZZX0tvVFlhcXFLVFZFZw?oc=5",
+   "source": "The Business Journals",
+   "region": "UK",
+   "date": "2026-12-27T21:17:00Z",
+   "score": 12,
+   "why": [
+    "bankruptcy",
+    "bank"
+   ]
+  },
+  {
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "region": "UK",
+   "date": "2026-12-27T16:09:39Z",
+   "score": 11,
+   "why": [
+    "closes",
+    "loses"
+   ]
+  },
+  {
+   "title": "Ford's CEO Still Isn't Satisfied With Brand Quality",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZdUJjSGg0azZFVFo5MnprT0tDN1BONkVqM2s2VXZ6aDV6TlowOE1RaFZrNmgyRllqS0F5YVlHSkxrZXM0Q0VaOE1FRWp2QjRnZ21pdnhCVzdMY2xOTXRiSThCOFdBaEU0TEVPeEd6ZmpaV0J0MENiQnpUbVBkeXM?oc=5",
+   "source": "Motor1.com",
+   "region": "US",
+   "date": "2026-12-27T22:41:44Z",
+   "score": 11,
+   "why": [
+    "ceo",
+    "brand"
+   ]
+  },
+  {
+   "title": "Sierra CEO Bret Taylor: AI Is Killing Software's Moats, and Brand Trust Becomes the Moat",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XMDBTRHpYcUdPSU1QLUV3VnlST18yRjRVN29pTmNlWnpxdG5ESWRuSWs0VUc1NjZpYW1aMmhFN2xyMFBIcC0ydV8yMy1GV0V5UkFkT1hOWTJyTEU?oc=5",
+   "source": "BigGo Finance",
+   "region": "US",
+   "date": "2026-12-27T15:08:00Z",
+   "score": 11,
+   "why": [
+    "ceo",
+    "brand"
    ]
   },
   {
@@ -73,35 +238,34 @@
    "source": "AOL.co.uk",
    "region": "US",
    "date": "2026-12-26T15:02:15Z",
-   "score": 13,
+   "score": 11,
    "why": [
     "collapse",
     "brand"
    ]
   },
   {
-   "title": "Costco and Nordstrom supplier files for Chapter 11 bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTlrY29wMEpNUXMtN1Nlejl6MTJ2empMVkRhWmluZmo3R3p1ZWwtdHV6TURrVWRWOHhYTHhpRERyZER5SFpZbFpoM2dRSjJOY1VJVTIyc3JXX1NjeUhhNUtaTm52YlZTaGhvOVh5OFY0dFFoaGR4WXUtOFJMeDFrTEtESXM4TldTRmZneVhfdzRsNVlSVmxWaUpPSDRhdHNvSDNaS3FyOA?oc=5",
-   "source": "TheStreet",
-   "region": "US",
-   "date": "2026-12-26T13:33:00Z",
-   "score": 12,
+   "title": "UK fashion in 2026: Acquisitions, administrations and the brands plotting a comeback",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR1g0Q0tyaFBGTTRhQVdFcHJhTzI2eFYyVHFpUkw2d3lCMzVPX1lreXM3Yk1Nd2hTUjRSSUN3QndXOGgwczdzRUpzaVNKSmZCd2RvTjdUVmtIekViZW81am9LUW5EaHBHWU5TQ2tMSWVyNmRGaDhIYm01RUMzTWVra3Z3OUwxUGJEMUhaRHNFdlBjclJlbUR4dkZMV2FINWdvLWxlSUZPVGJkMVdVU2M5UDBxeGdZb2N0ck5nbnpsemtLa3BfQU9DcnktcUJMSE5o?oc=5",
+   "source": "FashionUnited UK",
+   "region": "UK",
+   "date": "2026-12-28T06:16:15Z",
+   "score": 11,
    "why": [
-    "bankruptcy",
-    "bank"
+    "acquisition",
+    "brand"
    ]
   },
   {
-   "title": "Russell Brand's business on brink of collapse despite £3m profit",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOUtrMnVOUEdkS3FseXBSa2Iza2hVSmZtQWhic1pOWG12R3FEdk50UE0wV0JjZW9LanpDcXAwOGlycHAxcTNPODVBSy1PY0hoWl9hMTJoMVNVLW43VjNieDZudXBMSTg2UmZZbkxnUlpldVFkdFhnWlpfeTI4YTJwZlA3ZHZxRE45dUh4QTdRMFVkYl9yVDUwR9IBngFBVV95cUxPTDFMZkpqWF9FdTRlSE00YmlNcU5IY004amVRQTZQVzlqUzBNZDFXMExtTUdsQnZudmF0UTVCcy1zb1dlNjRrUG9JWGktRHB1MnpkcS1RSHJTZ0pYbng3R0x0ZjNUa2gxUF94QzBtbGZiUjcxZWhRV2k1TjlaQTk0cXFTQVVvVzEyeU5UQ0NpZHJPVTdIZWRaRFhlbFpRZw?oc=5",
-   "source": "Daily Express",
+   "title": "Costco and Nordstrom supplier files for Chapter 11 bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnFQS3FoUEtITUdJQ1ZWT055M1pOSWkyYkd5MGZSMUlzejhQV2lWc1JFamR2SzlDc1c3R2lrbWtKT19fYWxBOHROWC1tMTBfamtjdXltVGJ6NHp6UXpnSmZaSEFwaHhqY0MyNG5oY01rSHpDTUZ1NF8yRHd4T25VMjJsc3VJWElBbzYyampBQ09TZGJTZEdDM1pCNDN5dVBoa1MwY2V5VQ?oc=5",
+   "source": "Yahoo Finance",
    "region": "US",
-   "date": "2026-12-25T11:06:00Z",
-   "score": 12,
+   "date": "2026-12-26T16:33:00Z",
+   "score": 10,
    "why": [
-    "collapse",
-    "brand",
-    "profit"
+    "bankruptcy",
+    "bank"
    ]
   },
   {
@@ -110,114 +274,18 @@
    "source": "BeritaJejaring.co.id",
    "region": "US",
    "date": "2026-12-26T14:11:43Z",
-   "score": 12,
+   "score": 10,
    "why": [
     "recall",
     "retailer"
    ]
   },
   {
-   "title": "Scots snooker legend Stephen Hendry facing bankruptcy battle as HMRC bid to claw back unpaid debts",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43Zl9xSG9fY3dKQU1DMWFrMHduNHZCSVZGYTZ1UkVnMW8xX216Z0hRZVRyWmtLQkxVa0ItdFF2SXlnU1pLWkdNRk9rbi1xdUh4OG1uX0RkamdIbktqYzZLV2EzcjRiOXFkUnZRUk9qWEYzaXF6TXhVbGRiYw?oc=5",
-   "source": "The Sun",
+   "title": "Indian nun who accused a bishop of rape launches a clothing brand",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMkNJTW1wZEpUSjlpalNYRWp1SVFETmlsZzQ4UllLNFI5eWI1bEgtX3ZfM1ZwRnk1cV9QRHpnWVF0cnZsQkNhbkdQNWhSZVJGZ2MtcmlUb3Nja3RHdHZ1MlRsMnhCTVVwd3ZvTDRlbndldG9UMm5RYWRub244akFWYUNjZnkyRlIzMnR0ZVJJQXdMaTl0T0VxeS1KOXVXY29RMXJadlF4ZFdXQnNKbi1z?oc=5",
+   "source": "NPR",
    "region": "UK",
-   "date": "2026-12-26T22:26:00Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Pinky Cole reportedly moves into $15,000-a-month Georgia mansion amid bankruptcy proceedings",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YMnZ0Qk5Zclc0ZjlBeXRON2VZUDlZSXJXb2dRSTR6TGZ0V1pxTmhRckFDNFJ6dkpRWkphcjk3cHZOT2p3M3RlRFVxWF9uT3ZZM2FTVHRydzFPWnNTUzg5bE51UldOWkRWVTFoWXc0ZU9xT2pyQXRr?oc=5",
-   "source": "TheGrio",
-   "region": "UK",
-   "date": "2026-12-27T02:08:39Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "'RHOA' Pinky Cole Moves Into Huge $15K-a-Month Rental Amid Bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFZmMHk4YzVxb0VZVkpxT0tsTWR0dFpPSFZRMnlCRzB6Umc5R2Z4azRLLXRSTzFqbENOSHI4UkdGeVlJZllnMnB0UVpzLTZQOE5VeGFheEktU3Z1bUgxM2RLN1RubG5OQ3Q3ZmxMRVVORzFtUWRmRDB0UmQwQm54NUZNazZIWkRDY0h2eg?oc=5",
-   "source": "TMZ",
-   "region": "UK",
-   "date": "2026-12-26T15:06:52Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Samson developer Liquid Swords confirms closure after bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOalRFd1FvdUZ3bEFjNTBydDNDZG9KZnhkN2xGMHhSZ0RwM1dvT3pzdzVnc3ZQTXhSbEdTVS0tZ0xOR2g4YnhMT3hIOVh6dVMyYjRfcVFUTzBVTzRNcFdKeHplOUZKaUp3ZWFZeDVEUkh1UU5IRnY4WGx6dVc5dGVHSnNGbGFJS1VMcWt3VmNZNVNXZ0loZkxKTnEwU3DSAaIBQVVfeXFMTVdoa3kxcHFWYVhBRnpsdktzUV9RNmxtNVJOSWVxWmRjc0UyWVhTU2NtN05iZUl1M0Vob01MOEFUQ3pEY3VPamE0SmtaTTJrd3J6bExKWEptbnhsaXA1T2E0bUV0NjU5SERtdkRzRlpsZ29lSm9rUThZal9JVUxDd1RLN2pLeFR2WnY3U2xRbHdRSUJKcXRVNktXTDZfUmlEQ3hR?oc=5",
-   "source": "Gagadget.com",
-   "region": "UK",
-   "date": "2026-12-26T17:37:42Z",
-   "score": 12,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Ernesto Colnago, Founder of the Italian Bike Brand, Dies at 94",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXWXU1T3k5U294Z3V2azNVRnBMM3hKTkF0UzZQNE40N3UzMEJLNk5SaXNnZk5RcDhsWW5vQXZPa2RmVnEybV96LS1tN3JncDUxV2ZoZjEtUkNwU2hSY3ZGUw?oc=5",
-   "source": "Road Bike Rider",
-   "region": "US",
-   "date": "2026-12-26T22:32:52Z",
-   "score": 11,
-   "why": [
-    "founder",
-    "brand"
-   ]
-  },
-  {
-   "title": "A brand-new Roma opponent to wrap up 2026 in Unipol Forum",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODljSWxMNDd0c2hFSHVRbVQwd0ZBUlRpOXhXSWk0OFk0ODVyb3B1MXJMTHJ6dTNWcTlqcGdlWmxXMk84SFIyWjUxMWVpbGZEVW5CWF93LXlKVUs5WmZxaFZ1aE9rZ2FmUzlYVmxRZDdBQXpESGtDcFlVYlF2TjFHVTBPczBJSC12cDJ6OUktZDA5ZFduWnc?oc=5",
-   "source": "Olimpia Milano",
-   "region": "UK",
-   "date": "2026-12-26T14:13:26Z",
-   "score": 11,
-   "why": [
-    "ipo",
-    "brand"
-   ]
-  },
-  {
-   "title": "Mercedes-Benz CEO says brand must adapt amid rising China competition",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUkhoLW5Oemk3N0tDUlM0cEJjTEFILU5sd2FfaERNT0dxdHFYTkxMaVJ4WDJoTTlmVkpLLVB1Z3BCMzdFUTlpM0tOQ1U3dzV2TC1KNFRJNVV2M2FrSGF0UTZGaXpMdU1DYWcyN0FEcXUyNTJtbzBSUmRkZUQ5Qk15Y2V5aEhtOXN0eUhkdTE3MDgxTHVsell5dE1MUGhaSjg0c3R5cg?oc=5",
-   "source": "The Supercar Blog",
-   "region": "UK",
-   "date": "2026-12-27T05:51:21Z",
-   "score": 11,
-   "why": [
-    "ceo",
-    "brand"
-   ]
-  },
-  {
-   "title": "Major aircraft maker files for bankruptcy after 19 years",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN21adDhONU0zZk5IV0ZVaVVYMUsweXRzOFBleWZOTldPLXN2OXJIZTZlLUZTeEFwV3pjVkhmOElvbDdGV19DMGJVamxlTlV2OUtuSlJGMnFUTWhycDROYmNzV1VQWm1ZSHlrLUZmQjNnM29SQ1Z0cUpxbHZLMmlfQVJ4R2ZReS1xS1FDR3lIenZqT2s?oc=5",
-   "source": "TheStreet",
-   "region": "US",
-   "date": "2026-12-25T18:37:45Z",
-   "score": 10,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "French Licensee Never Launched Your Brand, Patent or Product: End the Exclusive Licence, Take Your Rights Back and Claim Your Losses",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOF9OOVFvNFZJT3NidVdwMWJLeURRbzdaM0Nab1JEaDc2d1JnTGhvQWMzRHBLalIzUnJFejdaaDFQUTRCRUdiTlNWaVcxeFI5NjdsaGdBZV85VHBQMGRhUU05WXJvbjZPS1p0RjdvZlE2TF9WOHZfVDZNMG9qUEcyRHdOcVE0RTF6N2ZIb25abllVZGwxajR4cXRaUWtxcnpURHVQVTkwN1RNREJhS25fczZCdTdYblJsRzVzbUlCODVPbTg5dGZXbS1KaTA1emowZ3cyZDlRckZvZw?oc=5",
-   "source": "Reda KOHEN",
-   "region": "US",
-   "date": "2026-12-27T01:47:00Z",
+   "date": "2026-12-27T22:01:16Z",
    "score": 10,
    "why": [
     "brand",
@@ -225,84 +293,15 @@
    ]
   },
   {
-   "title": "Jeep® Brand Launches 'Jeep 4x4 Around and Find Out' Marketing Campaign – Company Announcement",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmJZdG13SnVONGoxUkpnV3dpRUlSNzNOU0xkNXdqSlVlc3RqVVBGNmljdWY2NjFxSHVuRVZ6Q3VpUzZIN25GeXJRX3RJNFdJUV9jX1VMb1Flb3BmNXVicUlKNkg5MXBoSnNqcC1rMGZuZ1kxUEx6dDRJWC14eVVXb2dMaW9qdFpQTUxYQVRLVmlra2hfVE95dA?oc=5",
-   "source": "Financial Times",
-   "region": "US",
-   "date": "2026-12-26T16:00:00Z",
-   "score": 10,
-   "why": [
-    "brand",
-    "launch"
-   ]
-  },
-  {
-   "title": "GS E&C faces criminal complaint from private equity fund over subsidiary's bankruptcy filing",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4aXpvY1g0VlhvbEtQLVFtZ2ZXdUJ4TlVrSDhzWDZZVmFUaXluQ2FsTnEwUnJKanpycjFPUXVKZV9rNkp6SlFJRlVUVG90ZXRGZ2xaRDZVdw?oc=5",
-   "source": "헤럴드경제",
-   "region": "US",
-   "date": "2026-12-25T22:40:00Z",
-   "score": 10,
-   "why": [
-    "bankruptcy",
-    "bank"
-   ]
-  },
-  {
-   "title": "Ford Faces Wrongful Death Lawsuits After 704K Vehicle Recall",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hN0k1SjV1ZTB2YlY2MmxTdzVBUUI2U1A2Ni1KRXBMMXBYNWVqZnZlc1ZESjlBWFNxR1NJb3BvNkpzS0syUGNiNEdCdW1TQW9FNl94WFdyWnZnb0FHTlhyN0dPV0k2S1E?oc=5",
-   "source": "Peradaban.id",
-   "region": "US",
-   "date": "2026-12-25T21:26:00Z",
-   "score": 10,
-   "why": [
-    "recall",
-    "lawsuit"
-   ]
-  },
-  {
-   "title": "Ford Faces Death Lawsuits After 704152 SUV Recall",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aSmtKeG9zRUstakpzRzliQmdueTQweFlpX21tU2NQSnRXeU1uRXJWR1hlTmZSZjhiUTk2eWdWOFpERmRHUThoUnJ4WE1DWm1QeUdpRkRXN0lYQVppeVFpcUVEbXpFRVdiVGd3?oc=5",
-   "source": "Limapagi",
-   "region": "US",
-   "date": "2026-12-25T21:28:00Z",
-   "score": 10,
-   "why": [
-    "recall",
-    "lawsuit"
-   ]
-  },
-  {
-   "title": "Emergency services rush to scene of building collapse in St Helens street",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjhULXdEbWQ4aVMtOXY1NTdaamprb3lXQzc1OTU2Y2Z1ek9XX2ZDeFJmUHdVcTdvOTZMOWFZa2VYSFBkeDZ0WndzaFYtUDN6OWhLbFZrb2RoNmNVc2pTdGhTRzYwbGlPc0hJMFplOGFsUDNaeVc0eDhsUVpUZjhoLTQzbTZFWEt3aUs1VFlYajhEMUFRX0lNc2tHLTlnT01CaVE?oc=5",
-   "source": "St Helens Star",
+   "title": "Intel Core Ultra 9 4970K BFC Shows Up at UK Retailer with £558 Price Tag",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOENHZ19LbGRnME9DVG53cm9pdm1ZeXhRM2YyYnFieDluWkZFa041VGJzLWlHNHQ2NE9sTEdscUlCNnozX3FlMUFmeWd6bnN2TnlHN3VXM2ZSZHA3dlRBcFFpNFY4SnRRbnJySTdJbmgtNU5jQ1pTS3JlbG1tMzNtd2RydU1WdDBfNnNpMTVWc1FoNjUwamRhRE0yajJGVlZtTjZEWlU1ZXJyYjhFUlB30gG0AUFVX3lxTE0zSU1hcDFjanBPMGxzSVBXLTdzbkRULWdmSmVHdGo5cEhlbUNaQjlyRTM2RFdTSnFiT25GWElkX2d5VnIzOW1VWU81WFFiSHE1X2RmaHdvaWhYWFBodEFZckFtMURNdU9Cc0xSTDhaQkxQZVVHbk8zbTFiMllMUFZab2o3cU9WeXFVTlNNYVVLLS0ySmU2MDdnREVsZng1WHpuc182enBRN3h1VW10dDZCOUJjRA?oc=5",
+   "source": "TechPowerUp",
    "region": "UK",
-   "date": "2026-12-26T23:33:18Z",
+   "date": "2026-12-28T03:52:03Z",
    "score": 10,
    "why": [
-    "collapse"
-   ]
-  },
-  {
-   "title": "Libya's slow slide towards collapse",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmNzdU1Mb2U1eGdVWUg5QXNKNFoxdWNJZTNySTBSWDZsNGNxR2VjRldjRVdXZnR6SVl0N0ZGcHBhd0xlUXNKcGFheUQ2cXJGUk10ajF0VFNaMllrNlZMdzdTNGFKcVBOVHNCX0o3azRWRk9pSkhaamN1N2V1VEpkbVA1S2o?oc=5",
-   "source": "Al Majalla",
-   "region": "UK",
-   "date": "2026-12-27T04:46:52Z",
-   "score": 10,
-   "why": [
-    "collapse"
-   ]
-  },
-  {
-   "title": "The Collapse of Industrial Europe",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16MFJfdkpPakRONmhuRG9TSl92X2YxMElSeGYyT2hHa09WWGhpWDNuZi1lRmFQTk1fVzBHNjhucHlGZlRqQTZ6MFVIdTdVN1p3ZGhoTlVfeWlYOUMwRWtVdHdqaHJORFNLakl3UEVjTkdLdw?oc=5",
-   "source": "Jacobin",
-   "region": "UK",
-   "date": "2026-12-26T13:54:27Z",
-   "score": 10,
-   "why": [
-    "collapse"
+    "retailer",
+    "price"
    ]
   }
  ],
